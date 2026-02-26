@@ -10,12 +10,14 @@
       "teams": [
         {"id": "MCY", "name": "Manchester City", "shortName": "MCI"},
         {"id": "MNU", "name": "Manchester United", "shortName": "MNU"},
-        {"id": "LFC", "name": "Liverpool", "shortName": "LIV"},
+        {"id": "LIV", "name": "Liverpool", "shortName": "LIV"},
         {"id": "CFC", "name": "Chelsea", "shortName": "CHE"},
         {"id": "ARS", "name": "Arsenal", "shortName": "ARS"},
         {"id": "NEW", "name": "Newcastle United", "shortName": "NEW"},
         {"id": "TOT", "name": "Tottenham", "shortName": "TOT"},
-        {"id": "BHA", "name": "Brighton", "shortName": "BHA"}
+        {"id": "BHA", "name": "Brighton", "shortName": "BHA"},
+        {"id": "WHU", "name": "West Ham", "shortName": "WHU"},
+        {"id": "AVL", "name": "Aston Villa", "shortName": "AVL"}
       ]
     },
     {
@@ -26,10 +28,16 @@
       "season": 2025,
       "enabled": false,
       "teams": [
-        {"id": "MFF", "name": "Middleborough", "shortName": "MID"},
+        {"id": "MFF", "name": "Middlesbrough", "shortName": "MID"},
         {"id": "BFC", "name": "Bristol City", "shortName": "BRI"},
         {"id": "LUT", "name": "Luton Town", "shortName": "LUT"},
-        {"id": "BPR", "name": "Blackburn", "shortName": "BLK"}
+        {"id": "BPR", "name": "Blackburn", "shortName": "BLK"},
+        {"id": "LEE", "name": "Leeds United", "shortName": "LEE"},
+        {"id": "SHU", "name": "Sheffield United", "shortName": "SHU"},
+        {"id": "NOR", "name": "Norwich City", "shortName": "NOR"},
+        {"id": "SUN", "name": "Sunderland", "shortName": "SUN"},
+        {"id": "WBA", "name": "West Brom", "shortName": "WBA"},
+        {"id": "SWA", "name": "Swansea City", "shortName": "SWA"}
       ]
     },
     {
@@ -42,10 +50,62 @@
       "teams": [
         {"id": "RMA", "name": "Real Madrid", "shortName": "RMA"},
         {"id": "FCB", "name": "FC Barcelona", "shortName": "BAR"},
-        {"id": "ATM", "name": "Atlético Madrid", "shortName": "ATM"},
+        {"id": "ATM", "name": "Atletico Madrid", "shortName": "ATM"},
         {"id": "RBS", "name": "Real Betis", "shortName": "BET"},
         {"id": "SFC", "name": "Sevilla FC", "shortName": "SEV"},
-        {"id": "VAL", "name": "Valencia", "shortName": "VAL"}
+        {"id": "VAL", "name": "Valencia", "shortName": "VAL"},
+        {"id": "RSO", "name": "Real Sociedad", "shortName": "RSO"},
+        {"id": "VIL", "name": "Villarreal", "shortName": "VIL"}
+      ]
+    },
+    {
+      "id": "SA",
+      "name": "Serie A",
+      "country": "Italy",
+      "region": "ITALY",
+      "season": 2025,
+      "enabled": false,
+      "teams": [
+        {"id": "INT", "name": "Inter", "shortName": "INT"},
+        {"id": "MIL", "name": "AC Milan", "shortName": "MIL"},
+        {"id": "JUV", "name": "Juventus", "shortName": "JUV"},
+        {"id": "NAP", "name": "Napoli", "shortName": "NAP"},
+        {"id": "ROM", "name": "Roma", "shortName": "ROM"},
+        {"id": "LAZ", "name": "Lazio", "shortName": "LAZ"},
+        {"id": "FIO", "name": "Fiorentina", "shortName": "FIO"},
+        {"id": "ATA", "name": "Atalanta", "shortName": "ATA"}
+      ]
+    },
+    {
+      "id": "L1",
+      "name": "Ligue 1",
+      "country": "France",
+      "region": "FRANCE",
+      "season": 2025,
+      "enabled": false,
+      "teams": [
+        {"id": "PSG", "name": "PSG", "shortName": "PSG"},
+        {"id": "MON", "name": "Monaco", "shortName": "MON"},
+        {"id": "OLY", "name": "Marseille", "shortName": "OM"},
+        {"id": "LYO", "name": "Lyon", "shortName": "LYO"},
+        {"id": "LIL", "name": "Lille", "shortName": "LIL"},
+        {"id": "REN", "name": "Rennes", "shortName": "REN"}
+      ]
+    },
+    {
+      "id": "BL",
+      "name": "Bundesliga",
+      "country": "Germany",
+      "region": "GERMANY",
+      "season": 2025,
+      "enabled": false,
+      "teams": [
+        {"id": "BAY", "name": "Bayern Munich", "shortName": "BAY"},
+        {"id": "BVB", "name": "Borussia Dortmund", "shortName": "BVB"},
+        {"id": "RBL", "name": "RB Leipzig", "shortName": "RBL"},
+        {"id": "B04", "name": "Bayer Leverkusen", "shortName": "B04"},
+        {"id": "WOL", "name": "Wolfsburg", "shortName": "WOL"},
+        {"id": "SGE", "name": "Eintracht Frankfurt", "shortName": "SGE"}
       ]
     },
     {
@@ -56,12 +116,14 @@
       "season": 2025,
       "enabled": false,
       "teams": [
-        {"id": "AME", "name": "Club América", "shortName": "AME"},
+        {"id": "AME", "name": "Club America", "shortName": "AME"},
         {"id": "GDL", "name": "Guadalajara", "shortName": "GDL"},
-        {"id": "MXC", "name": "México", "shortName": "MEX"},
+        {"id": "MXC", "name": "Cruz Azul", "shortName": "CRU"},
         {"id": "MTY", "name": "Monterrey", "shortName": "MTY"},
         {"id": "PUM", "name": "Pumas", "shortName": "PUM"},
-        {"id": "TIG", "name": "Tigres", "shortName": "TIG"}
+        {"id": "TIG", "name": "Tigres", "shortName": "TIG"},
+        {"id": "TOL", "name": "Toluca", "shortName": "TOL"},
+        {"id": "PAC", "name": "Pachuca", "shortName": "PAC"}
       ]
     },
     {
@@ -72,22 +134,28 @@
       "season": 2025,
       "enabled": false,
       "teams": [
-        {"id": "emelec", "name": "Emelec", "shortName": "EME"},
-        {"id": "barcelona", "name": "Barcelona SC", "shortName": "BAR"},
-        {"id": "ligadef", "name": "Liga de Quito", "shortName": "LDQ"},
-        {"id": "olmedo", "name": "Olmedo", "shortName": "OLM"}
+        {"id": "EME", "name": "Emelec", "shortName": "EME"},
+        {"id": "BSC", "name": "Barcelona SC", "shortName": "BSC"},
+        {"id": "LDQ", "name": "Liga de Quito", "shortName": "LDQ"},
+        {"id": "IDV", "name": "Independiente del Valle", "shortName": "IDV"},
+        {"id": "OLM", "name": "Olmedo", "shortName": "OLM"},
+        {"id": "DEP", "name": "Deportivo Cuenca", "shortName": "DEP"}
       ]
     },
     {
       "id": "SB",
-      "name": "Serie B",
+      "name": "Serie B Ecuador",
       "country": "Ecuador",
       "region": "ECUADOR",
       "season": 2025,
       "enabled": false,
       "teams": [
-        {"id": "aucas", "name": "Aucas", "shortName": "AUC"},
-        {"id": "norte", "name": "Sociedad Norte", "shortName": "NOR"}
+        {"id": "AUC", "name": "Aucas", "shortName": "AUC"},
+        {"id": "NOR", "name": "Sociedad Norte", "shortName": "NOR"},
+        {"id": "MAC", "name": "Macara", "shortName": "MAC"},
+        {"id": "MUS", "name": "Mushuc Runa", "shortName": "MUS"},
+        {"id": "GAL", "name": "Gualaceo", "shortName": "GUA"},
+        {"id": "CUM", "name": "Cumbaya", "shortName": "CUM"}
       ]
     }
   ],
@@ -113,12 +181,6 @@
     {
       "id": "CDSU",
       "name": "Copa Sudamericana",
-      "type": "international",
-      "enabled": false
-    },
-    {
-      "id": "RS",
-      "name": "Recopa Sudamericana",
       "type": "international",
       "enabled": false
     }

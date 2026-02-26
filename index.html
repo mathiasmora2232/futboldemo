@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Global Football Manager v0.04 - Football Manager Game Demo">
+    <meta name="description" content="Global Football Manager v0.05 - Football Manager Game Demo">
     <meta name="keywords" content="football, manager, game, soccer, español, english">
-    <title>Global Football Manager v0.04</title>
+    <title>Global Football Manager v0.05</title>
     
     <!-- Estilos -->
     <link rel="stylesheet" href="assets/styles/main-v3.css">
@@ -17,7 +17,7 @@
     <div id="mainMenu" class="screen">
         <div class="main-menu-content">
             <h1 class="game-logo">⚽ GLOBAL<br>FOOTBALL<br>MANAGER</h1>
-            <p class="logo-subtitle">v0.04 - DEMO</p>
+            <p class="logo-subtitle">v0.05 - DEMO</p>
             
             <div class="menu-buttons">
                 <button class="btn" id="btn-new-game">
@@ -39,7 +39,7 @@
 
             <div style="margin-top: 60px; font-size: 0.85rem; color: var(--text-secondary); text-align: center;">
                 <p style="margin-bottom: 10px;">✨ Demo de Football Manager con Real Team Logos & Multiidioma</p>
-                <p>© 2026 Global Football Manager - v0.04</p>
+                <p>© 2026 Global Football Manager - v0.05</p>
             </div>
         </div>
     </div>
@@ -132,23 +132,16 @@
                     </div>
                 </div>
 
-                <div class="game-actions" style="margin-top: 30px;">
+                <div class="glass-card" id="game-summary" style="margin-top: 20px;"></div>
+
+                <div class="game-actions" style="margin-top: 30px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px;">
+                    <button class="btn btn-success" id="btn-simulate-gameweek">▶ Simular Jornada</button>
                     <button class="btn" id="btn-view-standings">📊 Ver Tabla</button>
                     <button class="btn" id="btn-view-team">👥 Ver Plantilla</button>
-                    <button class="btn btn-success" id="btn-simulate-gameweek">▶ Simular Jornada</button>
+                    <button class="btn" id="btn-transfer-market">💰 Mercado</button>
+                    <button class="btn" id="btn-training">🏋️ Entrenamiento</button>
+                    <button class="btn" id="btn-finances">💵 Finanzas</button>
                     <button class="btn btn-secondary" id="btn-return-to-menu">← Menú Principal</button>
-                </div>
-
-                <div class="glass-card" style="margin-top: 40px;">
-                    <h3 style="margin-bottom: 15px; color: var(--accent-primary);">ℹ Información de la Demo v0.04</h3>
-                    <ul style="margin-top: 15px; line-height: 2; color: var(--text-secondary);">
-                        <li>✓ Simulación realista de partidos entre todos los equipos</li>
-                        <li>✓ Tabla de posiciones en tiempo real</li>
-                        <li>✓ Logos reales de los equipos principales</li>
-                        <li>✓ Soporte multiidioma (Español e Inglés)</li>
-                        <li>✓ Guardado automático en LocalStorage</li>
-                        <li>⚠ Próximas versiones: mercado de fichajes, tácticas avanzadas, más ligas</li>
-                    </ul>
                 </div>
             </div>
         </div>
@@ -164,9 +157,9 @@
                 <div id="standings-content"></div>
             </div>
 
-            <button class="btn btn-secondary" id="btn-back-from-standings" style="margin-top: 20px;">
-                ← Atrás
-            </button>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-standings">← Atrás</button>
+            </div>
         </div>
     </div>
 
@@ -180,9 +173,9 @@
                 <div id="team-players-content"></div>
             </div>
 
-            <button class="btn btn-secondary" id="btn-back-from-team" style="margin-top: 20px;">
-                ← Atrás
-            </button>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-team">← Atrás</button>
+            </div>
         </div>
     </div>
 
@@ -223,7 +216,7 @@
 
                 <!-- Información -->
                 <div class="glass-card" style="margin-top: 30px; background: rgba(51, 56, 255, 0.1); border-color: rgba(51, 56, 255, 0.3);">
-                    <h3 style="margin-bottom: 15px; color: var(--accent-tertiary);">ℹ️ Acerca de v0.04</h3>
+                    <h3 style="margin-bottom: 15px; color: var(--accent-tertiary);">ℹ️ Acerca de v0.05</h3>
                     <p style="margin-bottom: 10px;">Demo de Football Manager con diseño moderno, soporte multiidioma, logos reales y traduccion completa.</p>
                     <p style="font-size: 0.9rem; color: var(--text-muted);">
                         Construido con HTML5 + CSS3 + ES6 JavaScript | Datos en JSON | LocalStorage Persistence
@@ -246,11 +239,24 @@
                 <h1>📝 Changelog</h1>
                 <div id="changelog-content" style="margin-top: 30px; max-height: 600px; overflow-y: auto;">
                     <div class="glass-card">
-                        <h3 style="margin-bottom: 15px;">v0.04 - Versión Actual</h3>
+                        <h3 style="margin-bottom: 15px;">v0.05 - Versión Actual</h3>
                         <ul style="line-height: 2; color: var(--text-secondary);">
-                            <li>✓ Actualización de versión a v0.04</li>
-                            <li>✓ Botón de Changelog agregado</li>
-                            <li>✓ Arreglo de funcionalidad de botones</li>
+                            <li>✓ Fix: Doble inicialización de UIController eliminada</li>
+                            <li>✓ Fix: Sistema i18n arreglado (traducciones funcionan correctamente)</li>
+                            <li>✓ Fix: Goles ya no generan decimales</li>
+                            <li>✓ Fix: Tabla de posiciones funciona sin crashes</li>
+                            <li>✓ Fix: Vista de plantilla funciona correctamente</li>
+                            <li>✓ Fix: Calendario persistente (no se regenera cada jornada)</li>
+                            <li>✓ Datos: 20 equipos con plantillas reales expandidas</li>
+                            <li>✓ Datos: IDs duplicados corregidos en leagues_real.json</li>
+                            <li>✓ Datos: Nuevas ligas añadidas (Serie A, Ligue 1, Bundesliga)</li>
+                            <li>✓ Nuevo: Mercado de Fichajes (comprar/vender jugadores)</li>
+                            <li>✓ Nuevo: Sistema de Entrenamiento (mejora automática por jornada)</li>
+                            <li>✓ Nuevo: Finanzas (presupuesto, salarios semanales)</li>
+                            <li>✓ Nuevo: Sistema de Moral de jugadores</li>
+                            <li>✓ Nuevo: Canteranos (generar juveniles por temporada)</li>
+                            <li>✓ Nuevo: Modal visual de resultados de jornada</li>
+                            <li>✓ UI: Pantalla principal mejorada con resumen del equipo</li>
                         </ul>
                     </div>
                     <div class="glass-card" style="margin-top: 20px;">
@@ -272,6 +278,52 @@
     </div>
 
     <!-- ========================================
+         PANTALLA 10: MERCADO DE FICHAJES
+         ======================================== -->
+    <div id="transferMarket" class="screen hidden">
+        <div class="container">
+            <div class="standings-content">
+                <h1 style="margin-bottom: 30px;">💰 Mercado de Fichajes</h1>
+                <div id="transfer-budget" style="margin-bottom: 20px;"></div>
+                <div id="transfer-content"></div>
+            </div>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-transfer">← Atrás</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         PANTALLA 11: ENTRENAMIENTO
+         ======================================== -->
+    <div id="training" class="screen hidden">
+        <div class="container">
+            <div class="standings-content">
+                <h1 style="margin-bottom: 30px;">🏋️ Entrenamiento</h1>
+                <div id="training-content"></div>
+            </div>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-training">← Atrás</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         PANTALLA 12: FINANZAS
+         ======================================== -->
+    <div id="finances" class="screen hidden">
+        <div class="container">
+            <div class="standings-content">
+                <h1 style="margin-bottom: 30px;">💵 Finanzas y Salarios</h1>
+                <div id="finances-content"></div>
+            </div>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-finances">← Atrás</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
          SCRIPTS
          ======================================== -->
     <!-- Config & Translations -->
@@ -285,6 +337,9 @@
     <script src="src/modules/DataManager.js"></script>
     <script src="src/modules/MatchEngine.js"></script>
     <script src="src/modules/LeagueManager.js"></script>
+    <script src="src/modules/TransferMarket.js"></script>
+    <script src="src/modules/Training.js"></script>
+    <script src="src/modules/FinanceManager.js"></script>
     <script src="src/modules/UIController.js"></script>
     
     <!-- App Initialization -->

@@ -39,9 +39,9 @@
           "shortName": "HAN"
         },
         {
-          "id": "HAN",
+          "id": "HRO",
           "name": "Hansa Rostock",
-          "shortName": "HAN"
+          "shortName": "HRO"
         },
         {
           "id": "HER",
@@ -89,9 +89,9 @@
           "shortName": "SCH"
         },
         {
-          "id": "ST",
+          "id": "STP",
           "name": "St Pauli",
-          "shortName": "ST"
+          "shortName": "STP"
         },
         {
           "id": "WEH",
@@ -240,9 +240,9 @@
           "shortName": "FEY"
         },
         {
-          "id": "FOR",
+          "id": "FRS",
           "name": "For Sittard",
-          "shortName": "FOR"
+          "shortName": "FRS"
         },
         {
           "id": "GO",
@@ -255,9 +255,9 @@
           "shortName": "HEE"
         },
         {
-          "id": "HER",
+          "id": "HRC",
           "name": "Heracles",
-          "shortName": "HER"
+          "shortName": "HRC"
         },
         {
           "id": "NIJ",
@@ -368,9 +368,9 @@
           "shortName": "ESP"
         },
         {
-          "id": "FER",
+          "id": "FRL",
           "name": "Ferrol",
-          "shortName": "FER"
+          "shortName": "FRL"
         },
         {
           "id": "HUE",
@@ -378,9 +378,9 @@
           "shortName": "HUE"
         },
         {
-          "id": "LEG",
+          "id": "LGN",
           "name": "Leganes",
-          "shortName": "LEG"
+          "shortName": "LGN"
         },
         {
           "id": "LEV",
@@ -446,24 +446,24 @@
           "shortName": "ATL"
         },
         {
-          "id": "ATL",
+          "id": "ATX",
           "name": "Atlas",
-          "shortName": "ATL"
+          "shortName": "ATX"
         },
         {
-          "id": "CLU",
+          "id": "CAM",
           "name": "Club America",
-          "shortName": "CLU"
+          "shortName": "CAM"
         },
         {
-          "id": "CLU",
+          "id": "CLE",
           "name": "Club Leon",
-          "shortName": "CLU"
+          "shortName": "CLE"
         },
         {
-          "id": "CLU",
+          "id": "CTJ",
           "name": "Club Tijuana",
-          "shortName": "CLU"
+          "shortName": "CTJ"
         },
         {
           "id": "CRU",
@@ -511,9 +511,9 @@
           "shortName": "QUE"
         },
         {
-          "id": "SAN",
+          "id": "SLG",
           "name": "Santos Laguna",
-          "shortName": "SAN"
+          "shortName": "SLG"
         },
         {
           "id": "TOL",
@@ -544,9 +544,9 @@
       "enabled": false,
       "teams": [
         {
-          "id": "AJA",
+          "id": "AJC",
           "name": "Ajaccio",
-          "shortName": "AJA"
+          "shortName": "AJC"
         },
         {
           "id": "AMI",
@@ -569,9 +569,9 @@
           "shortName": "AUX"
         },
         {
-          "id": "BAS",
+          "id": "BST",
           "name": "Bastia",
-          "shortName": "BAS"
+          "shortName": "BST"
         },
         {
           "id": "BOR",
@@ -594,9 +594,9 @@
           "shortName": "DUN"
         },
         {
-          "id": "GRE",
+          "id": "GRN",
           "name": "Grenoble",
-          "shortName": "GRE"
+          "shortName": "GRN"
         },
         {
           "id": "GUI",
@@ -609,9 +609,9 @@
           "shortName": "LAV"
         },
         {
-          "id": "PAR",
+          "id": "PFC",
           "name": "Paris FC",
-          "shortName": "PAR"
+          "shortName": "PFC"
         },
         {
           "id": "PAU",
@@ -619,9 +619,9 @@
           "shortName": "PAU"
         },
         {
-          "id": "QUE",
+          "id": "QRM",
           "name": "Quevilly Rouen",
-          "shortName": "QUE"
+          "shortName": "QRM"
         },
         {
           "id": "ROD",
@@ -629,9 +629,9 @@
           "shortName": "ROD"
         },
         {
-          "id": "ST",
+          "id": "STE",
           "name": "St Etienne",
-          "shortName": "ST"
+          "shortName": "STE"
         },
         {
           "id": "TRO",
@@ -639,9 +639,9 @@
           "shortName": "TRO"
         },
         {
-          "id": "VAL",
+          "id": "VLN",
           "name": "Valenciennes",
-          "shortName": "VAL"
+          "shortName": "VLN"
         }
       ],
       "realData": true,
@@ -667,14 +667,14 @@
           "shortName": "ALT"
         },
         {
-          "id": "BAR",
+          "id": "BNT",
           "name": "Barnet",
-          "shortName": "BAR"
+          "shortName": "BNT"
         },
         {
-          "id": "BOR",
+          "id": "BWD",
           "name": "Boreham Wood",
-          "shortName": "BOR"
+          "shortName": "BWD"
         },
         {
           "id": "BRO",
@@ -820,9 +820,9 @@
           "shortName": "EST"
         },
         {
-          "id": "EST",
+          "id": "EAM",
           "name": "Estrela",
-          "shortName": "EST"
+          "shortName": "EAM"
         },
         {
           "id": "FAM",
@@ -840,9 +840,9 @@
           "shortName": "GIL"
         },
         {
-          "id": "GUI",
+          "id": "VGU",
           "name": "Guimaraes",
-          "shortName": "GUI"
+          "shortName": "VGU"
         },
         {
           "id": "MOR",
@@ -855,9 +855,9 @@
           "shortName": "POR"
         },
         {
-          "id": "POR",
+          "id": "FCP",
           "name": "Porto",
-          "shortName": "POR"
+          "shortName": "FCP"
         },
         {
           "id": "RIO",
@@ -865,14 +865,14 @@
           "shortName": "RIO"
         },
         {
-          "id": "SP",
+          "id": "SPB",
           "name": "Sp Braga",
-          "shortName": "SP"
+          "shortName": "SPB"
         },
         {
-          "id": "SP",
+          "id": "SPL",
           "name": "Sp Lisbon",
-          "shortName": "SP"
+          "shortName": "SPL"
         },
         {
           "id": "VIZ",
@@ -908,9 +908,9 @@
           "shortName": "DUM"
         },
         {
-          "id": "EAS",
+          "id": "EFI",
           "name": "East Fife",
-          "shortName": "EAS"
+          "shortName": "EFI"
         },
         {
           "id": "ELG",
@@ -918,9 +918,9 @@
           "shortName": "ELG"
         },
         {
-          "id": "FOR",
+          "id": "FRF",
           "name": "Forfar",
-          "shortName": "FOR"
+          "shortName": "FRF"
         },
         {
           "id": "PET",
@@ -928,14 +928,14 @@
           "shortName": "PET"
         },
         {
-          "id": "SPA",
+          "id": "SPT",
           "name": "Spartans",
-          "shortName": "SPA"
+          "shortName": "SPT"
         },
         {
-          "id": "STE",
+          "id": "STM",
           "name": "Stenhousemuir",
-          "shortName": "STE"
+          "shortName": "STM"
         },
         {
           "id": "STR",
@@ -961,9 +961,9 @@
           "shortName": "ASC"
         },
         {
-          "id": "BAR",
+          "id": "BAI",
           "name": "Bari",
-          "shortName": "BAR"
+          "shortName": "BAI"
         },
         {
           "id": "BRE",
@@ -1001,9 +1001,9 @@
           "shortName": "FER"
         },
         {
-          "id": "LEC",
+          "id": "LCC",
           "name": "Lecco",
-          "shortName": "LEC"
+          "shortName": "LCC"
         },
         {
           "id": "MOD",
@@ -1016,9 +1016,9 @@
           "shortName": "PAL"
         },
         {
-          "id": "PAR",
+          "id": "PMA",
           "name": "Parma",
-          "shortName": "PAR"
+          "shortName": "PMA"
         },
         {
           "id": "PIS",
@@ -1084,9 +1084,9 @@
           "shortName": "LAU"
         },
         {
-          "id": "LAU",
+          "id": "LAO",
           "name": "Lausanne Ouchy",
-          "shortName": "LAU"
+          "shortName": "LAO"
         },
         {
           "id": "LUG",
@@ -1202,9 +1202,9 @@
           "shortName": "IST"
         },
         {
-          "id": "KAR",
+          "id": "KGR",
           "name": "Karagumruk",
-          "shortName": "KAR"
+          "shortName": "KGR"
         },
         {
           "id": "KAS",
@@ -1232,9 +1232,9 @@
           "shortName": "RIZ"
         },
         {
-          "id": "SAM",
+          "id": "SMS",
           "name": "Samsunspor",
-          "shortName": "SAM"
+          "shortName": "SMS"
         },
         {
           "id": "SIV",

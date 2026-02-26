@@ -17,30 +17,23 @@ class DataManager {
   async loadAllData() {
     try {
       console.log('🔄 Cargando datos del juego (v3)...');
-      
-      // Intentar cargar datos reales primero
+
+      // Cargar leagues.json como fuente principal (tiene equipos correctos de primera división)
       let leagues, players;
       let dataSource = 'demo';
-      
+
       try {
-        console.log('🔍 Buscando datos reales...');
-        leagues = await this.loadJSON('src/data/leagues_real.json');
-        
+        leagues = await this.loadJSON('src/data/leagues.json');
         if (this.validateLeaguesData(leagues)) {
-          console.log('✅ Datos reales encontrados y validados!');
-          dataSource = 'real';
+          console.log('✅ Datos de ligas cargados correctamente');
+          dataSource = 'main';
         } else {
-          console.warn('⚠️ Datos reales inválidos, usando datos demo');
-          leagues = await this.loadJSON('src/data/leagues.json');
-        }
-      } catch (e) {
-        console.log('ℹ️ Datos reales no disponibles, usando datos demo');
-        try {
-          leagues = await this.loadJSON('src/data/leagues.json');
-        } catch (e2) {
-          console.error('❌ Error crítico: No se pudieron cargar ligas');
+          console.error('❌ Error crítico: leagues.json inválido');
           return false;
         }
+      } catch (e) {
+        console.error('❌ Error crítico: No se pudieron cargar ligas', e);
+        return false;
       }
       
       // Cargar jugadores

@@ -96,6 +96,46 @@ const i18n = {
       'common.cancel': 'Cancelar',
       'common.close': 'Cerrar',
       'common.loading': 'Cargando...',
+
+      // Transfer Market
+      'transfer.title': 'Mercado de Fichajes',
+      'transfer.budget': 'Presupuesto',
+      'transfer.buy': 'Comprar',
+      'transfer.sell': 'Vender',
+      'transfer.value': 'Valor',
+      'transfer.sellPlayers': 'Vender Jugadores',
+      'transfer.youth': 'Cantera',
+      'transfer.youthUsed': 'Ya has generado un canterano esta temporada.',
+      'transfer.generateYouth': 'Generar Canterano',
+      'transfer.noPlayers': 'No hay jugadores disponibles en el mercado.',
+
+      // Training
+      'training.title': 'Entrenamiento',
+      'training.progress': 'Progreso',
+      'training.morale': 'Moral',
+      'training.description': 'El entrenamiento se ejecuta automáticamente cada jornada. Los jugadores jóvenes con mayor diferencia OVR-POT mejoran más rápido.',
+      'training.moraleHigh': 'Alta',
+      'training.moraleMedium': 'Media',
+      'training.moraleLow': 'Baja',
+
+      // Finances
+      'finance.title': 'Finanzas',
+      'finance.weeklySalary': 'Salario Semanal',
+      'finance.annualCost': 'Gasto Anual',
+      'finance.budget': 'Presupuesto',
+      'finance.weeklySalaries': 'Salarios Semanales',
+      'finance.salaryByPlayer': 'Salarios por Jugador',
+
+      // Common extras
+      'common.select': 'Seleccionar',
+      'common.teams': 'equipos',
+      'common.age': 'Edad',
+      'common.player': 'Jugador',
+      'common.position': 'Pos',
+      'common.overall': 'OVR',
+      'common.potential': 'POT',
+      'common.team': 'Equipo',
+      'common.saleValue': 'Valor Venta',
     },
     en: {
       // Main Menu
@@ -186,6 +226,46 @@ const i18n = {
       'common.cancel': 'Cancel',
       'common.close': 'Close',
       'common.loading': 'Loading...',
+
+      // Transfer Market
+      'transfer.title': 'Transfer Market',
+      'transfer.budget': 'Budget',
+      'transfer.buy': 'Buy',
+      'transfer.sell': 'Sell',
+      'transfer.value': 'Value',
+      'transfer.sellPlayers': 'Sell Players',
+      'transfer.youth': 'Youth Academy',
+      'transfer.youthUsed': 'You have already generated a youth player this season.',
+      'transfer.generateYouth': 'Generate Youth Player',
+      'transfer.noPlayers': 'No players available in the market.',
+
+      // Training
+      'training.title': 'Training',
+      'training.progress': 'Progress',
+      'training.morale': 'Morale',
+      'training.description': 'Training runs automatically each gameweek. Younger players with a higher OVR-POT gap improve faster.',
+      'training.moraleHigh': 'High',
+      'training.moraleMedium': 'Medium',
+      'training.moraleLow': 'Low',
+
+      // Finances
+      'finance.title': 'Finances',
+      'finance.weeklySalary': 'Weekly Salary',
+      'finance.annualCost': 'Annual Cost',
+      'finance.budget': 'Budget',
+      'finance.weeklySalaries': 'Weekly Salaries',
+      'finance.salaryByPlayer': 'Salary by Player',
+
+      // Common extras
+      'common.select': 'Select',
+      'common.teams': 'teams',
+      'common.age': 'Age',
+      'common.player': 'Player',
+      'common.position': 'Pos',
+      'common.overall': 'OVR',
+      'common.potential': 'POT',
+      'common.team': 'Team',
+      'common.saleValue': 'Sale Value',
     }
   },
 
@@ -194,14 +274,7 @@ const i18n = {
    */
   t(key) {
     const lang = this.currentLanguage;
-    const keys = key.split('.');
-    let value = this.translations[lang];
-    
-    for (let k of keys) {
-      value = value?.[k];
-    }
-    
-    return value || `[${key}]`;
+    return this.translations[lang]?.[key] || `[${key}]`;
   },
 
   /**

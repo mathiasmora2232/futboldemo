@@ -1,6 +1,6 @@
 /**
  * MatchEngine.js
- * Simula partidos basados en la calidad de los equipos y factor aleatorio
+ * Simula partidos con resultados realistas basados en calidad de equipos
  */
 
 class MatchEngine {
@@ -16,26 +16,26 @@ class MatchEngine {
     const awayTeam = this.dataManager.getTeamById(awayTeamId);
 
     if (!homeTeam || !awayTeam) {
-      console.error('Equipos no encontrados');
+      console.error('Equipos no encontrados:', homeTeamId, awayTeamId);
       return null;
     }
 
-    // Calcular calidad de los equipos
     const homeQuality = this.dataManager.calculateTeamAverage(homeTeamId);
     const awayQuality = this.dataManager.calculateTeamAverage(awayTeamId);
 
-    // Factor local (ventaja de jugar en casa)
-    const homeAdvantage = 1.1;
+    // Ventaja local: +5 puntos de calidad efectiva
+    const homeEffective = homeQuality + 5;
+    const awayEffective = awayQuality;
 
-    // Generar goles basados en calidad
-    const homeGoals = this.generateGoals(homeQuality * homeAdvantage);
-    const awayGoals = this.generateGoals(awayQuality);
+    // Generar goles con distribución realista tipo Poisson
+    const homeGoals = this.generateGoals(homeEffective, awayEffective);
+    const awayGoals = this.generateGoals(awayEffective, homeEffective);
 
     return {
       homeTeam: homeTeam.name,
-      homeTeamId: homeTeamId,
+      homeTeamId,
       awayTeam: awayTeam.name,
-      awayTeamId: awayTeamId,
+      awayTeamId,
       homeGoals,
       awayGoals,
       date: new Date().toISOString(),
@@ -46,21 +46,29 @@ class MatchEngine {
   }
 
   /**
-   * Genera el número de goles para un equipo
+   * Genera goles usando distribución Poisson simulada
+   * attackQuality: calidad atacante (50-99)
+   * defenseQuality: calidad del rival/defensa (50-99)
    */
-  generateGoals(quality) {
-    // Normalizar quality a escala 0-100
-    const normalizedQuality = Math.min(Math.max(quality, 50), 90) / 100;
-    
-    // Base de goles según calidad
-    const baseGoals = normalizedQuality * 3.5;
-    
-    // Factor aleatorio (±30%)
-    const randomFactor = (Math.random() - 0.5) * 0.6;
-    const goals = Math.max(0, baseGoals + randomFactor);
+  generateGoals(attackQuality, defenseQuality) {
+    // Lambda (media esperada de goles) basada en diferencia de calidad
+    // Un equipo promedio (75) contra otro promedio marca ~1.3 goles
+    const qualityDiff = (attackQuality - defenseQuality) / 100;
+    const lambda = Math.max(0.3, 1.3 + qualityDiff * 2.5);
 
-    // Retorna goles con distribución más realista
-    return Math.round(goals * 10) / 10;
+    // Poisson simulado: generar número de goles
+    let goals = 0;
+    let p = Math.exp(-lambda);
+    let cumulative = p;
+    const rand = Math.random();
+
+    while (cumulative < rand && goals < 8) {
+      goals++;
+      p *= lambda / goals;
+      cumulative += p;
+    }
+
+    return goals;
   }
 
   /**
@@ -77,14 +85,10 @@ class MatchEngine {
    */
   getPoints(result) {
     switch (result) {
-      case 'HOME_WIN':
-        return { home: 3, away: 0 };
-      case 'AWAY_WIN':
-        return { home: 0, away: 3 };
-      case 'DRAW':
-        return { home: 1, away: 1 };
-      default:
-        return { home: 0, away: 0 };
+      case 'HOME_WIN': return { home: 3, away: 0 };
+      case 'AWAY_WIN': return { home: 0, away: 3 };
+      case 'DRAW': return { home: 1, away: 1 };
+      default: return { home: 0, away: 0 };
     }
   }
 
@@ -92,11 +96,10 @@ class MatchEngine {
    * Simula múltiples partidos (jornada)
    */
   simulateGameweek(matchups) {
-    return matchups.map(matchup => 
+    return matchups.map(matchup =>
       this.simulateMatch(matchup.homeTeamId, matchup.awayTeamId)
-    );
+    ).filter(Boolean);
   }
 }
 
-// Exportar para uso global
 window.MatchEngine = MatchEngine;
