@@ -1,161 +1,224 @@
 {
-  "leagues": [
+  "continents": [
     {
-      "id": "PL",
-      "name": "Premier League",
-      "country": "England",
-      "region": "ENGLAND",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "MCY", "name": "Manchester City", "shortName": "MCI"},
-        {"id": "MNU", "name": "Manchester United", "shortName": "MNU"},
-        {"id": "LIV", "name": "Liverpool", "shortName": "LIV"},
-        {"id": "CFC", "name": "Chelsea", "shortName": "CHE"},
-        {"id": "ARS", "name": "Arsenal", "shortName": "ARS"},
-        {"id": "NEW", "name": "Newcastle United", "shortName": "NEW"},
-        {"id": "TOT", "name": "Tottenham", "shortName": "TOT"},
-        {"id": "BHA", "name": "Brighton", "shortName": "BHA"},
-        {"id": "WHU", "name": "West Ham", "shortName": "WHU"},
-        {"id": "AVL", "name": "Aston Villa", "shortName": "AVL"}
+      "id": "europe",
+      "name": { "es": "Europa", "en": "Europe" },
+      "countries": [
+        {
+          "code": "EN",
+          "name": { "es": "Inglaterra", "en": "England" },
+          "leagues": [
+            {
+              "id": "PL",
+              "name": "Premier League",
+              "tier": 1,
+              "region": "ENGLAND",
+              "country": "England",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "MCY", "name": "Manchester City", "shortName": "MCI", "stadium": {"name": "Etihad Stadium", "capacity": 55097}},
+                {"id": "MNU", "name": "Manchester United", "shortName": "MNU", "stadium": {"name": "Old Trafford", "capacity": 74310}},
+                {"id": "LIV", "name": "Liverpool", "shortName": "LIV", "stadium": {"name": "Anfield", "capacity": 61294}},
+                {"id": "CFC", "name": "Chelsea", "shortName": "CHE", "stadium": {"name": "Stamford Bridge", "capacity": 60260}},
+                {"id": "ARS", "name": "Arsenal", "shortName": "ARS", "stadium": {"name": "Emirates Stadium", "capacity": 60704}},
+                {"id": "NEW", "name": "Newcastle United", "shortName": "NEW", "stadium": {"name": "St James' Park", "capacity": 52405}},
+                {"id": "TOT", "name": "Tottenham", "shortName": "TOT", "stadium": {"name": "Tottenham Hotspur Stadium", "capacity": 62850}},
+                {"id": "BHA", "name": "Brighton", "shortName": "BHA", "stadium": {"name": "Amex Stadium", "capacity": 31895}},
+                {"id": "WHU", "name": "West Ham", "shortName": "WHU", "stadium": {"name": "London Stadium", "capacity": 62500}},
+                {"id": "AVL", "name": "Aston Villa", "shortName": "AVL", "stadium": {"name": "Villa Park", "capacity": 42785}}
+              ]
+            },
+            {
+              "id": "CH",
+              "name": "Championship",
+              "tier": 2,
+              "region": "ENGLAND",
+              "country": "England",
+              "season": 2025,
+              "enabled": false,
+              "teams": [
+                {"id": "MFF", "name": "Middlesbrough", "shortName": "MID", "stadium": {"name": "Riverside Stadium", "capacity": 34742}},
+                {"id": "BFC", "name": "Bristol City", "shortName": "BRI", "stadium": {"name": "Ashton Gate", "capacity": 27000}},
+                {"id": "LUT", "name": "Luton Town", "shortName": "LUT", "stadium": {"name": "Kenilworth Road", "capacity": 10356}},
+                {"id": "BPR", "name": "Blackburn", "shortName": "BLK", "stadium": {"name": "Ewood Park", "capacity": 31367}},
+                {"id": "LEE", "name": "Leeds United", "shortName": "LEE", "stadium": {"name": "Elland Road", "capacity": 37890}},
+                {"id": "SHU", "name": "Sheffield United", "shortName": "SHU", "stadium": {"name": "Bramall Lane", "capacity": 32050}},
+                {"id": "NOR", "name": "Norwich City", "shortName": "NOR", "stadium": {"name": "Carrow Road", "capacity": 27244}},
+                {"id": "SUN", "name": "Sunderland", "shortName": "SUN", "stadium": {"name": "Stadium of Light", "capacity": 42788}},
+                {"id": "WBA", "name": "West Brom", "shortName": "WBA", "stadium": {"name": "The Hawthorns", "capacity": 26850}},
+                {"id": "SWA", "name": "Swansea City", "shortName": "SWA", "stadium": {"name": "Swansea.com Stadium", "capacity": 20520}}
+              ]
+            }
+          ]
+        },
+        {
+          "code": "ES",
+          "name": { "es": "España", "en": "Spain" },
+          "leagues": [
+            {
+              "id": "LL",
+              "name": "La Liga",
+              "tier": 1,
+              "region": "SPAIN",
+              "country": "Spain",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "RMA", "name": "Real Madrid", "shortName": "RMA", "stadium": {"name": "Santiago Bernabéu", "capacity": 85454}},
+                {"id": "FCB", "name": "FC Barcelona", "shortName": "BAR", "stadium": {"name": "Camp Nou", "capacity": 99354}},
+                {"id": "ATM", "name": "Atletico Madrid", "shortName": "ATM", "stadium": {"name": "Wanda Metropolitano", "capacity": 68456}},
+                {"id": "RBS", "name": "Real Betis", "shortName": "BET", "stadium": {"name": "Benito Villamarín", "capacity": 60721}},
+                {"id": "SFC", "name": "Sevilla FC", "shortName": "SEV", "stadium": {"name": "Ramón Sánchez-Pizjuán", "capacity": 42114}},
+                {"id": "VAL", "name": "Valencia", "shortName": "VAL", "stadium": {"name": "Estadio Mestalla", "capacity": 55000}},
+                {"id": "RSO", "name": "Real Sociedad", "shortName": "RSO", "stadium": {"name": "Anoeta", "capacity": 39500}},
+                {"id": "VIL", "name": "Villarreal", "shortName": "VIL", "stadium": {"name": "La Cerámica", "capacity": 24890}}
+              ]
+            }
+          ]
+        },
+        {
+          "code": "IT",
+          "name": { "es": "Italia", "en": "Italy" },
+          "leagues": [
+            {
+              "id": "SA",
+              "name": "Serie A",
+              "tier": 1,
+              "region": "ITALY",
+              "country": "Italy",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "INT", "name": "Inter", "shortName": "INT", "stadium": {"name": "San Siro", "capacity": 80018}},
+                {"id": "MIL", "name": "AC Milan", "shortName": "MIL", "stadium": {"name": "San Siro", "capacity": 80018}},
+                {"id": "JUV", "name": "Juventus", "shortName": "JUV", "stadium": {"name": "Allianz Stadium", "capacity": 41507}},
+                {"id": "NAP", "name": "Napoli", "shortName": "NAP", "stadium": {"name": "San Paolo", "capacity": 54726}},
+                {"id": "ROM", "name": "Roma", "shortName": "ROM", "stadium": {"name": "Stadio Olimpico", "capacity": 70634}},
+                {"id": "LAZ", "name": "Lazio", "shortName": "LAZ", "stadium": {"name": "Stadio Olimpico", "capacity": 70634}},
+                {"id": "FIO", "name": "Fiorentina", "shortName": "FIO", "stadium": {"name": "Stadio Artemio Franchi", "capacity": 43887}},
+                {"id": "ATA", "name": "Atalanta", "shortName": "ATA", "stadium": {"name": "Gewiss Stadium", "capacity": 26638}}
+              ]
+            }
+          ]
+        },
+        {
+          "code": "FR",
+          "name": { "es": "Francia", "en": "France" },
+          "leagues": [
+            {
+              "id": "L1",
+              "name": "Ligue 1",
+              "tier": 1,
+              "region": "FRANCE",
+              "country": "France",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "PSG", "name": "PSG", "shortName": "PSG", "stadium": {"name": "Parc des Princes", "capacity": 47929}},
+                {"id": "MON", "name": "Monaco", "shortName": "MON", "stadium": {"name": "Stade Louis II", "capacity": 18523}},
+                {"id": "OLY", "name": "Marseille", "shortName": "OM", "stadium": {"name": "Stade Vélodrome", "capacity": 63541}},
+                {"id": "LYO", "name": "Lyon", "shortName": "LYO", "stadium": {"name": "Parc Olympique Lyonnais", "capacity": 59286}},
+                {"id": "LIL", "name": "Lille", "shortName": "LIL", "stadium": {"name": "Stade Lille Métropole", "capacity": 49079}},
+                {"id": "REN", "name": "Rennes", "shortName": "REN", "stadium": {"name": "Stade de la Route de Lorient", "capacity": 29778}}
+              ]
+            }
+          ]
+        },
+        {
+          "code": "DE",
+          "name": { "es": "Alemania", "en": "Germany" },
+          "leagues": [
+            {
+              "id": "BL",
+              "name": "Bundesliga",
+              "tier": 1,
+              "region": "GERMANY",
+              "country": "Germany",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "BAY", "name": "Bayern Munich", "shortName": "BAY", "stadium": {"name": "Allianz Arena", "capacity": 75024}},
+                {"id": "BVB", "name": "Borussia Dortmund", "shortName": "BVB", "stadium": {"name": "Signal Iduna Park", "capacity": 81365}},
+                {"id": "RBL", "name": "RB Leipzig", "shortName": "RBL", "stadium": {"name": "Red Bull Arena", "capacity": 47306}},
+                {"id": "B04", "name": "Bayer Leverkusen", "shortName": "B04", "stadium": {"name": "BayArena", "capacity": 30846}},
+                {"id": "WOL", "name": "Wolfsburg", "shortName": "WOL", "stadium": {"name": "Volkswagen Arena", "capacity": 30000}},
+                {"id": "SGE", "name": "Eintracht Frankfurt", "shortName": "SGE", "stadium": {"name": "Deutsche Bank Park", "capacity": 59695}}
+              ]
+            }
+          ]
+        }
       ]
     },
     {
-      "id": "CH",
-      "name": "Championship",
-      "country": "England",
-      "region": "ENGLAND",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "MFF", "name": "Middlesbrough", "shortName": "MID"},
-        {"id": "BFC", "name": "Bristol City", "shortName": "BRI"},
-        {"id": "LUT", "name": "Luton Town", "shortName": "LUT"},
-        {"id": "BPR", "name": "Blackburn", "shortName": "BLK"},
-        {"id": "LEE", "name": "Leeds United", "shortName": "LEE"},
-        {"id": "SHU", "name": "Sheffield United", "shortName": "SHU"},
-        {"id": "NOR", "name": "Norwich City", "shortName": "NOR"},
-        {"id": "SUN", "name": "Sunderland", "shortName": "SUN"},
-        {"id": "WBA", "name": "West Brom", "shortName": "WBA"},
-        {"id": "SWA", "name": "Swansea City", "shortName": "SWA"}
-      ]
-    },
-    {
-      "id": "LL",
-      "name": "La Liga",
-      "country": "Spain",
-      "region": "SPAIN",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "RMA", "name": "Real Madrid", "shortName": "RMA"},
-        {"id": "FCB", "name": "FC Barcelona", "shortName": "BAR"},
-        {"id": "ATM", "name": "Atletico Madrid", "shortName": "ATM"},
-        {"id": "RBS", "name": "Real Betis", "shortName": "BET"},
-        {"id": "SFC", "name": "Sevilla FC", "shortName": "SEV"},
-        {"id": "VAL", "name": "Valencia", "shortName": "VAL"},
-        {"id": "RSO", "name": "Real Sociedad", "shortName": "RSO"},
-        {"id": "VIL", "name": "Villarreal", "shortName": "VIL"}
-      ]
-    },
-    {
-      "id": "SA",
-      "name": "Serie A",
-      "country": "Italy",
-      "region": "ITALY",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "INT", "name": "Inter", "shortName": "INT"},
-        {"id": "MIL", "name": "AC Milan", "shortName": "MIL"},
-        {"id": "JUV", "name": "Juventus", "shortName": "JUV"},
-        {"id": "NAP", "name": "Napoli", "shortName": "NAP"},
-        {"id": "ROM", "name": "Roma", "shortName": "ROM"},
-        {"id": "LAZ", "name": "Lazio", "shortName": "LAZ"},
-        {"id": "FIO", "name": "Fiorentina", "shortName": "FIO"},
-        {"id": "ATA", "name": "Atalanta", "shortName": "ATA"}
-      ]
-    },
-    {
-      "id": "L1",
-      "name": "Ligue 1",
-      "country": "France",
-      "region": "FRANCE",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "PSG", "name": "PSG", "shortName": "PSG"},
-        {"id": "MON", "name": "Monaco", "shortName": "MON"},
-        {"id": "OLY", "name": "Marseille", "shortName": "OM"},
-        {"id": "LYO", "name": "Lyon", "shortName": "LYO"},
-        {"id": "LIL", "name": "Lille", "shortName": "LIL"},
-        {"id": "REN", "name": "Rennes", "shortName": "REN"}
-      ]
-    },
-    {
-      "id": "BL",
-      "name": "Bundesliga",
-      "country": "Germany",
-      "region": "GERMANY",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "BAY", "name": "Bayern Munich", "shortName": "BAY"},
-        {"id": "BVB", "name": "Borussia Dortmund", "shortName": "BVB"},
-        {"id": "RBL", "name": "RB Leipzig", "shortName": "RBL"},
-        {"id": "B04", "name": "Bayer Leverkusen", "shortName": "B04"},
-        {"id": "WOL", "name": "Wolfsburg", "shortName": "WOL"},
-        {"id": "SGE", "name": "Eintracht Frankfurt", "shortName": "SGE"}
-      ]
-    },
-    {
-      "id": "LMX",
-      "name": "Liga MX",
-      "country": "Mexico",
-      "region": "MEXICO",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "AME", "name": "Club America", "shortName": "AME"},
-        {"id": "GDL", "name": "Guadalajara", "shortName": "GDL"},
-        {"id": "MXC", "name": "Cruz Azul", "shortName": "CRU"},
-        {"id": "MTY", "name": "Monterrey", "shortName": "MTY"},
-        {"id": "PUM", "name": "Pumas", "shortName": "PUM"},
-        {"id": "TIG", "name": "Tigres", "shortName": "TIG"},
-        {"id": "TOL", "name": "Toluca", "shortName": "TOL"},
-        {"id": "PAC", "name": "Pachuca", "shortName": "PAC"}
-      ]
-    },
-    {
-      "id": "LP",
-      "name": "LigaPro",
-      "country": "Ecuador",
-      "region": "ECUADOR",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "EME", "name": "Emelec", "shortName": "EME"},
-        {"id": "BSC", "name": "Barcelona SC", "shortName": "BSC"},
-        {"id": "LDQ", "name": "Liga de Quito", "shortName": "LDQ"},
-        {"id": "IDV", "name": "Independiente del Valle", "shortName": "IDV"},
-        {"id": "OLM", "name": "Olmedo", "shortName": "OLM"},
-        {"id": "DEP", "name": "Deportivo Cuenca", "shortName": "DEP"}
-      ]
-    },
-    {
-      "id": "SB",
-      "name": "Serie B Ecuador",
-      "country": "Ecuador",
-      "region": "ECUADOR",
-      "season": 2025,
-      "enabled": false,
-      "teams": [
-        {"id": "AUC", "name": "Aucas", "shortName": "AUC"},
-        {"id": "NOR", "name": "Sociedad Norte", "shortName": "NOR"},
-        {"id": "MAC", "name": "Macara", "shortName": "MAC"},
-        {"id": "MUS", "name": "Mushuc Runa", "shortName": "MUS"},
-        {"id": "GAL", "name": "Gualaceo", "shortName": "GUA"},
-        {"id": "CUM", "name": "Cumbaya", "shortName": "CUM"}
+      "id": "americas",
+      "name": { "es": "Américas", "en": "Americas" },
+      "countries": [
+        {
+          "code": "MX",
+          "name": { "es": "México", "en": "Mexico" },
+          "leagues": [
+            {
+              "id": "LMX",
+              "name": "Liga MX",
+              "tier": 1,
+              "region": "MEXICO",
+              "country": "Mexico",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "AME", "name": "Club America", "shortName": "AME", "stadium": {"name": "Estadio Azteca", "capacity": 87506}},
+                {"id": "GDL", "name": "Guadalajara", "shortName": "GDL", "stadium": {"name": "Estadio Akron", "capacity": 46334}},
+                {"id": "MXC", "name": "Cruz Azul", "shortName": "CRU", "stadium": {"name": "Estadio Azul", "capacity": 33378}},
+                {"id": "MTY", "name": "Monterrey", "shortName": "MTY", "stadium": {"name": "BBVA Stadium", "capacity": 51044}},
+                {"id": "PUM", "name": "Pumas", "shortName": "PUM", "stadium": {"name": "Estadio Olímpico", "capacity": 68954}},
+                {"id": "TIG", "name": "Tigres", "shortName": "TIG", "stadium": {"name": "Estadio Universitario", "capacity": 41615}},
+                {"id": "TOL", "name": "Toluca", "shortName": "TOL", "stadium": {"name": "Estadio Nemesio Díez", "capacity": 31152}},
+                {"id": "PAC", "name": "Pachuca", "shortName": "PAC", "stadium": {"name": "Estadio Hidalgo", "capacity": 30000}}
+              ]
+            }
+          ]
+        },
+        {
+          "code": "EC",
+          "name": { "es": "Ecuador", "en": "Ecuador" },
+          "leagues": [
+            {
+              "id": "LP",
+              "name": "LigaPro",
+              "tier": 1,
+              "region": "ECUADOR",
+              "country": "Ecuador",
+              "season": 2025,
+              "enabled": true,
+              "teams": [
+                {"id": "EME", "name": "Emelec", "shortName": "EME", "stadium": {"name": "Estadio George Capwell", "capacity": 40120}},
+                {"id": "BSC", "name": "Barcelona SC", "shortName": "BSC", "stadium": {"name": "Estadio Monumental", "capacity": 56000}},
+                {"id": "LDQ", "name": "Liga de Quito", "shortName": "LDQ", "stadium": {"name": "Estadio de la Liga Deportiva", "capacity": 41855}},
+                {"id": "IDV", "name": "Independiente del Valle", "shortName": "IDV", "stadium": {"name": "Estadio Banco Pichincha", "capacity": 23816}},
+                {"id": "OLM", "name": "Olmedo", "shortName": "OLM", "stadium": {"name": "Estadio Olimpico", "capacity": 15000}},
+                {"id": "DEP", "name": "Deportivo Cuenca", "shortName": "DEP", "stadium": {"name": "Estadio Banco Pichincha", "capacity": 12000}}
+              ]
+            },
+            {
+              "id": "SB",
+              "name": "Serie B Ecuador",
+              "tier": 2,
+              "region": "ECUADOR",
+              "country": "Ecuador",
+              "season": 2025,
+              "enabled": false,
+              "teams": [
+                {"id": "AUC", "name": "Aucas", "shortName": "AUC", "stadium": {"name": "Estadio de Aucas", "capacity": 8000}},
+                {"id": "NOR", "name": "Sociedad Norte", "shortName": "NOR", "stadium": {"name": "Estadio del Norte", "capacity": 6000}},
+                {"id": "MAC", "name": "Macara", "shortName": "MAC", "stadium": {"name": "Estadio de Macara", "capacity": 5000}},
+                {"id": "MUS", "name": "Mushuc Runa", "shortName": "MUS", "stadium": {"name": "Estadio Indígena", "capacity": 12000}},
+                {"id": "GAL", "name": "Gualaceo", "shortName": "GUA", "stadium": {"name": "Estadio de Gualaceo", "capacity": 4000}},
+                {"id": "CUM", "name": "Cumbaya", "shortName": "CUM", "stadium": {"name": "Estadio de Cumbaya", "capacity": 3500}}
+              ]
+            }
+          ]
+        }
       ]
     }
   ],

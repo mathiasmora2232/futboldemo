@@ -63,29 +63,38 @@ class DataManager {
   }
 
   /**
-   * Valida estructura de datos de ligas
+   * Valida estructura de datos de ligas (nueva estructura por continentes)
    */
   validateLeaguesData(data) {
-    if (!data || !data.leagues || !Array.isArray(data.leagues)) {
-      this.validationErrors.push('Estructura de ligas inválida');
+    if (!data || !data.continents || !Array.isArray(data.continents)) {
+      this.validationErrors.push('Estructura de continentes inválida');
       return false;
     }
 
-    for (let league of data.leagues) {
-      if (!league.id || !league.name || !league.country) {
-        this.validationErrors.push(`Liga inválida: ${league.name || 'desconocida'}`);
-        return false;
-      }
-      
-      if (!Array.isArray(league.teams) || league.teams.length === 0) {
-        this.validationErrors.push(`Liga sin equipos: ${league.name}`);
+    for (let continent of data.continents) {
+      if (!continent.id || !continent.countries || !Array.isArray(continent.countries)) {
+        this.validationErrors.push(`Continente inválido: ${continent.id}`);
         return false;
       }
 
-      for (let team of league.teams) {
-        if (!team.id || !team.name) {
-          this.validationErrors.push(`Equipo inválido en ${league.name}`);
+      for (let country of continent.countries) {
+        if (!country.code || !country.leagues || !Array.isArray(country.leagues)) {
+          this.validationErrors.push(`País inválido en continente: ${continent.id}`);
           return false;
+        }
+
+        for (let league of country.leagues) {
+          if (!league.id || !league.name || !Array.isArray(league.teams) || league.teams.length === 0) {
+            this.validationErrors.push(`Liga inválida: ${league.name || 'desconocida'}`);
+            return false;
+          }
+
+          for (let team of league.teams) {
+            if (!team.id || !team.name) {
+              this.validationErrors.push(`Equipo inválido en ${league.name}`);
+              return false;
+            }
+          }
         }
       }
     }
@@ -119,10 +128,22 @@ class DataManager {
   }
 
   /**
-   * Obtiene todas las ligas
+   * Obtiene todas las ligas (navega estructura de continentes)
    */
   getLeagues() {
-    return this.leaguesData?.leagues || [];
+    const leagues = [];
+    if (!this.leaguesData?.continents) return leagues;
+    
+    this.leaguesData.continents.forEach(continent => {
+      if (continent.countries && Array.isArray(continent.countries)) {
+        continent.countries.forEach(country => {
+          if (country.leagues && Array.isArray(country.leagues)) {
+            leagues.push(...country.leagues);
+          }
+        });
+      }
+    });
+    return leagues;
   }
 
   /**
@@ -137,6 +158,17 @@ class DataManager {
    */
   getLeagueById(leagueId) {
     return this.getLeagues().find(league => league.id === leagueId);
+  }
+
+  /**
+   * Obtiene stadium de un equipo
+   */
+  getTeamStadium(teamId) {
+    const team = this.getTeamById(teamId);
+    if (team && team.stadium) {
+      return team.stadium;
+    }
+    return { name: 'Estadio', capacity: 50000 };
   }
 
   /**

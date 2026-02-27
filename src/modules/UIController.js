@@ -14,7 +14,13 @@ class UIController {
     this.transferMarket = null;
     this.training = null;
     this.financeManager = null;
+    this.statsManager = null;
+    this.formationManager = null;
     this.saveSystem = new SaveSystem();
+    this.currentFormation = '4-3-3';
+    this.currentStatsTab = 'scorers';
+    this.transferFilters = {};
+    this.activeNegotiation = null;
   }
 
   /**
@@ -42,6 +48,8 @@ class UIController {
     this.transferMarket = new TransferMarket(this.dataManager);
     this.training = new Training(this.dataManager);
     this.financeManager = new FinanceManager(this.dataManager);
+    this.statsManager = new StatsManager(this.dataManager);
+    this.formationManager = new FormationManager(this.dataManager);
 
     // Inicializar idioma
     document.documentElement.lang = i18n.getLanguage();
@@ -81,6 +89,8 @@ class UIController {
         setTimeout(() => this.renderTraining(), 100);
       } else if (screenName === 'finances') {
         setTimeout(() => this.renderFinances(), 100);
+      } else if (screenName === 'statsScreen') {
+        setTimeout(() => this.renderStats(), 100);
       } else if (screenName === 'mainGame') {
         setTimeout(() => this.updateMainGameUI(), 100);
       }
@@ -179,6 +189,10 @@ class UIController {
 
     // Team View
     document.getElementById('btn-back-from-team')?.addEventListener('click', () => this.showScreen('mainGame'));
+
+    // Stats
+    document.getElementById('btn-stats')?.addEventListener('click', () => this.showScreen('statsScreen'));
+    document.getElementById('btn-back-from-stats')?.addEventListener('click', () => this.showScreen('mainGame'));
 
     // Transfer Market
     document.getElementById('btn-transfer-market')?.addEventListener('click', () => this.showScreen('transferMarket'));
@@ -454,6 +468,90 @@ class UIController {
   }
 
   /**
+   * Muestra detalle de un jugador en una card modal
+   */
+  showPlayerDetailCard(player) {
+    // Crear modal si no existe
+    let modal = document.getElementById('player-detail-modal');
+    if (!modal) {
+      const modalHTML = `
+        <div id="player-detail-modal" class="modal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.7); backdrop-filter: blur(4px); z-index: 1000; display: flex; align-items: center; justify-content: center;">
+          <div class="modal-content" style="background: var(--bg-secondary); border: 1px solid var(--accent-primary); border-radius: 12px; padding: 30px; max-width: 500px; width: 90%; max-height: 80vh; overflow-y: auto;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+              <h3 id="player-detail-name" style="margin: 0; color: var(--accent-primary);"></h3>
+              <button id="close-player-modal" style="background: none; border: none; font-size: 24px; color: var(--text-secondary); cursor: pointer;" onclick="document.getElementById('player-detail-modal').style.display='none';">&times;</button>
+            </div>
+            <div id="player-detail-content"></div>
+          </div>
+        </div>
+      `;
+      document.body.insertAdjacentHTML('beforeend', modalHTML);
+      modal = document.getElementById('player-detail-modal');
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.style.display = 'none';
+      });
+    }
+
+    // Llenar contenido
+    const potentialDiff = player.potential - player.overall;
+    const statusColor = player.overall >= 80 ? '#2ecc71' : player.overall >= 70 ? '#f39c12' : '#e74c3c';
+    const potentialColor = potentialDiff > 5 ? '#3498db' : potentialDiff > 0 ? '#f39c12' : '#7f8c8d';
+    
+    const salary = this.financeManager.calculateWeeklySalary(player);
+    const annualSalary = salary * 52;
+
+    const html = `
+      <div style="display: grid; gap: 15px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+          <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+            <p style="margin: 0 0 5px 0; color: var(--text-secondary); font-size: 0.9em;">Posición</p>
+            <p style="margin: 0; font-weight: bold; font-size: 1.2em;">${this.getPositionEmoji(player.position)} ${player.position}</p>
+          </div>
+          <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+            <p style="margin: 0 0 5px 0; color: var(--text-secondary); font-size: 0.9em;">Edad</p>
+            <p style="margin: 0; font-weight: bold; font-size: 1.2em;">${player.age} años</p>
+          </div>
+        </div>
+        
+        <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+          <p style="margin: 0 0 8px 0; color: var(--text-secondary); font-size: 0.9em;">Overall</p>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <div style="flex: 1; background: var(--bg-secondary); border-radius: 4px; height: 8px; position: relative;">
+              <div style="background: ${statusColor}; height: 100%; border-radius: 4px; width: ${player.overall}%;" ></div>
+            </div>
+            <span style="color: ${statusColor}; font-weight: bold; min-width: 40px;">${player.overall}/100</span>
+          </div>
+        </div>
+        
+        <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+          <p style="margin: 0 0 8px 0; color: var(--text-secondary); font-size: 0.9em;">Potencial de Crecimiento</p>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <div style="flex: 1; background: var(--bg-secondary); border-radius: 4px; height: 8px; position: relative;">
+              <div style="background: ${potentialColor}; height: 100%; border-radius: 4px; width: ${player.potential}%;" ></div>
+            </div>
+            <span style="color: ${potentialColor}; font-weight: bold; min-width: 60px;">${player.potential}/100 (+${potentialDiff})</span>
+          </div>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+            <p style="margin: 0 0 5px 0; color: var(--text-secondary); font-size: 0.85em;">Salario Semanal</p>
+            <p style="margin: 0; font-weight: bold; color: var(--accent-primary);">£${(salary).toLocaleString()}</p>
+          </div>
+          <div style="background: var(--bg-tertiary); padding: 12px; border-radius: 8px;">
+            <p style="margin: 0 0 5px 0; color: var(--text-secondary); font-size: 0.85em;">Salario Anual</p>
+            <p style="margin: 0; font-weight: bold; color: var(--accent-primary);">£${(annualSalary).toLocaleString()}</p>
+          </div>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('player-detail-name').textContent = player.name;
+    document.getElementById('player-detail-content').innerHTML = html;
+    modal.style.display = 'flex';
+  }
+
+  /**
    * Obtiene emoji para posición de jugador
    */
   getPositionEmoji(position) {
@@ -568,6 +666,9 @@ class UIController {
       youthUsedThisSeason: false
     };
 
+    // Generate sponsor offers for the season
+    this.financeManager.generateSponsorOffers(teamId, leagueId);
+
     // Guardar automáticamente
     this.saveSystem.saveGame(1, this.gameState);
 
@@ -641,11 +742,17 @@ class UIController {
       allResults.push({ league, matches });
     });
 
+    // Process stats for all matches
+    this.statsManager.processGameweekStats(allResults);
+
     // Process training
     this.training.trainTeam(this.gameState.playerTeamId);
 
-    // Process salaries
-    this.financeManager.processWeeklySalaries(this.gameState);
+    // Get team form for finance calculations
+    const teamForm = this.statsManager.getTeamForm(this.gameState.playerTeamId);
+
+    // Process salaries with attendance based on form
+    this.financeManager.processWeeklySalaries(this.gameState, teamForm);
 
     // Update morale based on player team results
     this.updateMorale(allResults);
@@ -836,68 +943,6 @@ class UIController {
   }
 
   /**
-   * Renderiza la plantilla del equipo del jugador
-   */
-  renderTeamView() {
-    const container = document.getElementById('team-players-content');
-    if (!container) return;
-
-    if (!this.gameState) {
-      container.innerHTML = '<p>No hay partida activa</p>';
-      return;
-    }
-
-    const teamId = this.gameState.playerTeamId;
-    const team = this.dataManager.getTeamById(teamId);
-    const players = this.dataManager.getTeamPlayers(teamId);
-    const teamOverall = this.dataManager.calculateTeamAverage(teamId);
-
-    const teamLogo = this.logoManager.getLogoHTML(team?.name, 'lg');
-    let html = `<div>
-      <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
-        ${teamLogo}
-        <div>
-          <h2 style="margin: 0;">${team?.name || teamId}</h2>
-          <p style="color: var(--text-secondary); margin: 0;">Rating: <strong style="color: var(--accent-primary);">${teamOverall}/100</strong> | ${players.length} ${i18n.t('team.players')}</p>
-        </div>
-      </div>
-
-      <table class="players-table">
-        <thead>
-          <tr>
-            <th>Pos</th>
-            <th>${i18n.t('team.players')}</th>
-            <th>Edad</th>
-            <th>OVR</th>
-            <th>POT</th>
-          </tr>
-        </thead>
-        <tbody>`;
-
-    const positionOrder = ['GK', 'CB', 'RB', 'LB', 'CM', 'RW', 'LW', 'ST'];
-    const sortedPlayers = [...players].sort((a, b) => {
-      const aIdx = positionOrder.indexOf(a.position);
-      const bIdx = positionOrder.indexOf(b.position);
-      return (aIdx === -1 ? 99 : aIdx) - (bIdx === -1 ? 99 : bIdx);
-    });
-
-    sortedPlayers.forEach(player => {
-      const statusColor = player.overall >= 80 ? '#2ecc71' : player.overall >= 70 ? '#f39c12' : '#e74c3c';
-      html += `<tr>
-        <td>${this.getPositionEmoji(player.position)} ${player.position}</td>
-        <td style="font-weight: bold;">${player.name}</td>
-        <td style="text-align: center;">${player.age}</td>
-        <td style="text-align: center; color: ${statusColor}; font-weight: bold;">${player.overall}</td>
-        <td style="text-align: center; color: var(--text-secondary);">${player.potential}</td>
-      </tr>`;
-    });
-
-    html += `</tbody></table></div>`;
-
-    container.innerHTML = html;
-  }
-
-  /**
    * Updates player morale based on match results
    */
   updateMorale(allResults) {
@@ -921,76 +966,6 @@ class UIController {
         }
       });
     });
-  }
-
-  /**
-   * Renderiza la pantalla del mercado de fichajes
-   */
-  renderTransferMarket() {
-    const container = document.getElementById('transfer-content');
-    const budgetEl = document.getElementById('transfer-budget');
-    if (!container || !this.gameState) return;
-
-    const budget = this.gameState.budget || 0;
-    budgetEl.innerHTML = `<p style="font-size: 1.2rem; color: var(--success);">${i18n.t('transfer.budget')}: <strong>$${(budget / 1000000).toFixed(1)}M</strong></p>`;
-
-    const marketPlayers = this.transferMarket.generateMarketPlayers(this.gameState.playerTeamId);
-
-    if (marketPlayers.length === 0) {
-      container.innerHTML = `<p style="color: var(--text-secondary);">${i18n.t('transfer.noPlayers')}</p>`;
-      return;
-    }
-
-    let html = `<table class="players-table">
-      <thead><tr>
-        <th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.age')}</th><th>${i18n.t('common.overall')}</th><th>${i18n.t('common.potential')}</th><th>${i18n.t('common.team')}</th><th>${i18n.t('transfer.value')}</th><th></th>
-      </tr></thead><tbody>`;
-
-    marketPlayers.forEach((player, idx) => {
-      const statusColor = player.overall >= 80 ? '#2ecc71' : player.overall >= 70 ? '#f39c12' : '#e74c3c';
-      const teamLogo = this.logoManager.getLogoHTML(player.teamName, 'xs');
-      html += `<tr>
-        <td style="font-weight: bold;">${player.name}</td>
-        <td>${this.getPositionEmoji(player.position)} ${player.position}</td>
-        <td style="text-align: center;">${player.age}</td>
-        <td style="text-align: center; color: ${statusColor}; font-weight: bold;">${player.overall}</td>
-        <td style="text-align: center;">${player.potential}</td>
-        <td><span class="team-name-with-logo compact">${teamLogo} ${player.teamName}</span></td>
-        <td style="color: var(--success);">$${(player.value / 1000000).toFixed(1)}M</td>
-        <td><button class="btn btn-small btn-success" onclick="uiController.handleBuyPlayer(${idx})">${i18n.t('transfer.buy') || 'Comprar'}</button></td>
-      </tr>`;
-    });
-
-    html += '</tbody></table>';
-
-    // Sell section
-    const myPlayers = this.dataManager.getTeamPlayers(this.gameState.playerTeamId);
-    html += `<h3 style="margin-top: 30px; color: var(--accent-primary);">${i18n.t('transfer.sellPlayers')}</h3>`;
-    html += `<table class="players-table"><thead><tr><th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.overall')}</th><th>${i18n.t('common.saleValue')}</th><th></th></tr></thead><tbody>`;
-
-    myPlayers.forEach(p => {
-      const value = Math.round(this.transferMarket.calculatePlayerValue(p) * 0.8);
-      html += `<tr>
-        <td style="font-weight: bold;">${p.name}</td>
-        <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
-        <td style="text-align: center;">${p.overall}</td>
-        <td style="color: var(--warning);">$${(value / 1000000).toFixed(1)}M</td>
-        <td><button class="btn btn-small btn-danger" onclick="uiController.handleSellPlayer(${p.id})">${i18n.t('transfer.sell')}</button></td>
-      </tr>`;
-    });
-
-    html += '</tbody></table>';
-
-    // Youth Academy
-    html += `<h3 style="margin-top: 30px; color: var(--accent-primary);">${i18n.t('transfer.youth')}</h3>`;
-    if (this.gameState.youthUsedThisSeason) {
-      html += `<p style="color: var(--text-secondary);">${i18n.t('transfer.youthUsed')}</p>`;
-    } else {
-      html += `<button class="btn btn-success" onclick="uiController.handleGenerateYouth()">${i18n.t('transfer.generateYouth')}</button>`;
-    }
-
-    container.innerHTML = html;
-    this._currentMarketPlayers = marketPlayers;
   }
 
   handleBuyPlayer(idx) {
@@ -1064,46 +1039,584 @@ class UIController {
   }
 
   /**
-   * Renderiza la pantalla de finanzas
+   * Renderiza la pantalla de finanzas mejorada
    */
   renderFinances() {
     const container = document.getElementById('finances-content');
     if (!container || !this.gameState) return;
 
     const data = this.financeManager.getFinanceData(this.gameState);
+    const lang = i18n.getLanguage();
+    const health = data.financialHealth;
+    const healthLabel = health.label[lang] || health.label.es;
 
     let html = `
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-bottom: 30px;">
-        <div class="glass-card" style="text-align: center; padding: 20px;">
-          <label style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">${i18n.t('finance.budget')}</label>
-          <p style="font-size: 1.8rem; font-weight: bold; color: ${data.budget >= 0 ? 'var(--success)' : '#e74c3c'};">$${(data.budget / 1000000).toFixed(1)}M</p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; margin-bottom: 25px;">
+        <div class="glass-card" style="text-align: center; padding: 18px;">
+          <label style="color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;">${i18n.t('finance.budget')}</label>
+          <p style="font-size: 1.6rem; font-weight: bold; color: ${data.budget >= 0 ? 'var(--success)' : '#e74c3c'};">$${(data.budget / 1000000).toFixed(1)}M</p>
         </div>
-        <div class="glass-card" style="text-align: center; padding: 20px;">
-          <label style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">${i18n.t('finance.weeklySalaries')}</label>
-          <p style="font-size: 1.8rem; font-weight: bold; color: var(--warning);">$${(data.totalWeeklySalary / 1000).toFixed(0)}K</p>
+        <div class="glass-card" style="text-align: center; padding: 18px;">
+          <label style="color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;">${i18n.t('finance.weeklySalaries')}</label>
+          <p style="font-size: 1.6rem; font-weight: bold; color: var(--warning);">$${(data.totalWeeklySalary / 1000).toFixed(0)}K</p>
         </div>
-        <div class="glass-card" style="text-align: center; padding: 20px;">
-          <label style="color: var(--text-muted); font-size: 0.8rem; text-transform: uppercase;">${i18n.t('finance.annualCost')}</label>
-          <p style="font-size: 1.8rem; font-weight: bold; color: var(--text-secondary);">$${(data.annualSalaryCost / 1000000).toFixed(1)}M</p>
+        <div class="glass-card" style="text-align: center; padding: 18px;">
+          <label style="color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;">${i18n.t('finance.annualCost')}</label>
+          <p style="font-size: 1.6rem; font-weight: bold; color: var(--text-secondary);">$${(data.annualSalaryCost / 1000000).toFixed(1)}M</p>
+        </div>
+        <div class="glass-card" style="text-align: center; padding: 18px;">
+          <label style="color: var(--text-muted); font-size: 0.75rem; text-transform: uppercase;">${i18n.t('finance.financialHealth')}</label>
+          <p style="font-size: 1.4rem; font-weight: bold; color: ${health.color};">${healthLabel}</p>
         </div>
       </div>
 
-      <h3 style="margin-bottom: 15px; color: var(--accent-primary);">${i18n.t('finance.salaryByPlayer')}</h3>
+      <!-- Stadium Info -->
+      <div class="glass-card" style="padding: 18px; margin-bottom: 20px;">
+        <h3 style="margin-bottom: 10px; color: var(--accent-primary);">${i18n.t('finance.stadium')}: ${data.stadium.name}</h3>
+        <p style="color: var(--text-secondary);">${i18n.t('finance.capacity')}: ${(data.stadium.capacity || 30000).toLocaleString()}</p>
+      </div>`;
+
+    // Sponsors section
+    if (data.sponsors && data.sponsors.length > 0) {
+      html += `<h3 style="margin-bottom: 15px; color: var(--accent-primary);">${i18n.t('finance.sponsors')}</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-bottom: 25px;">`;
+
+      data.sponsors.forEach(s => {
+        const typeLabel = s.typeLabel[lang] || s.typeLabel.es;
+        const statusHTML = s.accepted
+          ? `<span style="color: var(--success); font-weight: bold;">✓ Activo</span>`
+          : `<button class="btn btn-small btn-success" onclick="uiController.handleAcceptSponsor('${s.id}')" style="margin-right: 5px;">${i18n.t('finance.acceptSponsor')}</button>
+             <button class="btn btn-small btn-danger" onclick="uiController.handleRejectSponsor('${s.id}')">${i18n.t('finance.rejectSponsor')}</button>`;
+
+        html += `<div class="glass-card" style="padding: 15px;">
+          <p style="font-weight: bold; margin-bottom: 5px;">${s.sponsorName}</p>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">${typeLabel}</p>
+          <p style="color: var(--success); font-weight: bold; margin: 8px 0;">$${(s.annualValue / 1000000).toFixed(1)}M / ${i18n.t('game.season')}</p>
+          <div>${statusHTML}</div>
+        </div>`;
+      });
+
+      html += `</div>`;
+    }
+
+    // Revenue breakdown
+    const revenue = this.financeManager.getRevenueBreakdown();
+    if (revenue.matchday > 0 || revenue.sponsors > 0 || revenue.salaries > 0) {
+      html += `<h3 style="margin-bottom: 15px; color: var(--accent-primary);">${i18n.t('finance.revenueBreakdown')}</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 25px;">
+          <div class="glass-card" style="text-align: center; padding: 12px;">
+            <label style="color: var(--text-muted); font-size: 0.7rem;">${i18n.t('finance.matchDayRevenue')}</label>
+            <p style="color: var(--success); font-weight: bold;">$${(revenue.matchday / 1000000).toFixed(1)}M</p>
+          </div>
+          <div class="glass-card" style="text-align: center; padding: 12px;">
+            <label style="color: var(--text-muted); font-size: 0.7rem;">${i18n.t('finance.sponsors')}</label>
+            <p style="color: var(--success); font-weight: bold;">$${(revenue.sponsors / 1000000).toFixed(1)}M</p>
+          </div>
+          <div class="glass-card" style="text-align: center; padding: 12px;">
+            <label style="color: var(--text-muted); font-size: 0.7rem;">${i18n.t('finance.weeklySalaries')}</label>
+            <p style="color: #e74c3c; font-weight: bold;">-$${(revenue.salaries / 1000000).toFixed(1)}M</p>
+          </div>
+        </div>`;
+    }
+
+    // Recent transactions
+    if (data.recentTransactions && data.recentTransactions.length > 0) {
+      html += `<h3 style="margin-bottom: 15px; color: var(--accent-primary);">${i18n.t('finance.transactions')}</h3>
+        <div style="max-height: 200px; overflow-y: auto; margin-bottom: 20px;">`;
+      data.recentTransactions.forEach(t => {
+        const color = t.type === 'income' ? 'var(--success)' : '#e74c3c';
+        const sign = t.type === 'income' ? '+' : '';
+        html += `<div style="display: flex; justify-content: space-between; padding: 8px 12px; border-bottom: 1px solid var(--glass-border);">
+          <span style="color: var(--text-secondary); font-size: 0.85rem;">${t.description} (GW ${t.gameweek})</span>
+          <span style="color: ${color}; font-weight: bold;">${sign}$${(Math.abs(t.amount) / 1000).toFixed(0)}K</span>
+        </div>`;
+      });
+      html += `</div>`;
+    }
+
+    // Salary table
+    html += `<h3 style="margin-bottom: 15px; color: var(--accent-primary);">${i18n.t('finance.salaryByPlayer')}</h3>
       <table class="players-table">
-        <thead><tr><th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.overall')}</th><th>${i18n.t('finance.weeklySalary')}</th></tr></thead>
-        <tbody>`;
+        <thead><tr>
+          <th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.overall')}</th>
+          <th>${i18n.t('finance.weeklySalary')}</th><th>${i18n.t('finance.annualCost')}</th><th>${i18n.t('finance.contract')}</th>
+        </tr></thead><tbody>`;
 
     data.players.forEach(p => {
+      const loanBadge = p.isLoan ? ' <span style="color: var(--accent-tertiary); font-size: 0.7rem;">[LOAN]</span>' : '';
       html += `<tr>
-        <td style="font-weight: bold;">${p.name}</td>
+        <td style="font-weight: bold;">${p.name}${loanBadge}</td>
         <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
         <td style="text-align: center;">${p.overall}</td>
         <td style="text-align: center; color: var(--warning);">$${(p.weeklySalary / 1000).toFixed(0)}K</td>
+        <td style="text-align: center; color: var(--text-secondary);">$${(p.annualSalary / 1000000).toFixed(1)}M</td>
+        <td style="text-align: center;">${p.contractYears} ${i18n.t('finance.years')}</td>
       </tr>`;
     });
 
     html += '</tbody></table>';
     container.innerHTML = html;
+  }
+
+  handleAcceptSponsor(sponsorId) {
+    if (this.financeManager.acceptSponsor(sponsorId)) {
+      this.showNotification('Sponsor aceptado', 2000);
+      this.renderFinances();
+    }
+  }
+
+  handleRejectSponsor(sponsorId) {
+    if (this.financeManager.rejectSponsor(sponsorId)) {
+      this.showNotification('Sponsor rechazado', 2000);
+      this.renderFinances();
+    }
+  }
+
+  /**
+   * Renderiza la pantalla de estadísticas con tabs
+   */
+  renderStats() {
+    const tabsContainer = document.getElementById('stats-tabs');
+    const container = document.getElementById('stats-content');
+    if (!tabsContainer || !container || !this.gameState) return;
+
+    const tabs = [
+      { id: 'scorers', label: i18n.t('stats.topScorers'), icon: '⚽' },
+      { id: 'assists', label: i18n.t('stats.topAssists'), icon: '🅰️' },
+      { id: 'keepers', label: i18n.t('stats.topKeepers'), icon: '🧤' },
+      { id: 'form', label: i18n.t('stats.teamForm'), icon: '📊' }
+    ];
+
+    tabsContainer.innerHTML = tabs.map(tab => {
+      const active = this.currentStatsTab === tab.id;
+      return `<button class="btn ${active ? 'btn-success' : 'btn-secondary'}" onclick="uiController.switchStatsTab('${tab.id}')" style="font-size: 0.85rem; padding: 8px 16px;">
+        ${tab.icon} ${tab.label}
+      </button>`;
+    }).join('');
+
+    // Render active tab content
+    switch (this.currentStatsTab) {
+      case 'scorers': this._renderTopScorers(container); break;
+      case 'assists': this._renderTopAssists(container); break;
+      case 'keepers': this._renderTopKeepers(container); break;
+      case 'form': this._renderTeamForm(container); break;
+    }
+  }
+
+  switchStatsTab(tabId) {
+    this.currentStatsTab = tabId;
+    this.renderStats();
+  }
+
+  _renderTopScorers(container) {
+    const scorers = this.statsManager.getTopScorers(20);
+    if (scorers.length === 0) {
+      container.innerHTML = `<p style="color: var(--text-secondary); padding: 30px; text-align: center;">${i18n.t('stats.noData')}</p>`;
+      return;
+    }
+
+    let html = `<table class="players-table"><thead><tr>
+      <th>#</th><th>${i18n.t('common.player')}</th><th>${i18n.t('common.team')}</th>
+      <th>${i18n.t('common.position')}</th><th>${i18n.t('common.goals')}</th>
+      <th>${i18n.t('common.assists')}</th><th>${i18n.t('stats.motm')}</th>
+    </tr></thead><tbody>`;
+
+    scorers.forEach((p, i) => {
+      const isPlayer = p.teamId === this.gameState?.playerTeamId;
+      const bg = isPlayer ? 'background: rgba(51, 56, 255, 0.15);' : '';
+      const teamLogo = this.logoManager.getLogoHTML(p.teamName, 'xs');
+      html += `<tr style="${bg}">
+        <td style="text-align: center; font-weight: bold;">${i + 1}</td>
+        <td style="font-weight: bold;">${p.name}</td>
+        <td><span class="team-name-with-logo compact">${teamLogo} ${p.teamName}</span></td>
+        <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
+        <td style="text-align: center; font-weight: bold; color: var(--success); font-size: 1.1rem;">${p.goals}</td>
+        <td style="text-align: center;">${p.assists}</td>
+        <td style="text-align: center; color: var(--warning);">${p.motm}</td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+    container.innerHTML = html;
+  }
+
+  _renderTopAssists(container) {
+    const assists = this.statsManager.getTopAssists(20);
+    if (assists.length === 0) {
+      container.innerHTML = `<p style="color: var(--text-secondary); padding: 30px; text-align: center;">${i18n.t('stats.noData')}</p>`;
+      return;
+    }
+
+    let html = `<table class="players-table"><thead><tr>
+      <th>#</th><th>${i18n.t('common.player')}</th><th>${i18n.t('common.team')}</th>
+      <th>${i18n.t('common.position')}</th><th>${i18n.t('common.assists')}</th>
+      <th>${i18n.t('common.goals')}</th>
+    </tr></thead><tbody>`;
+
+    assists.forEach((p, i) => {
+      const teamLogo = this.logoManager.getLogoHTML(p.teamName, 'xs');
+      html += `<tr>
+        <td style="text-align: center; font-weight: bold;">${i + 1}</td>
+        <td style="font-weight: bold;">${p.name}</td>
+        <td><span class="team-name-with-logo compact">${teamLogo} ${p.teamName}</span></td>
+        <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
+        <td style="text-align: center; font-weight: bold; color: var(--accent-tertiary); font-size: 1.1rem;">${p.assists}</td>
+        <td style="text-align: center;">${p.goals}</td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+    container.innerHTML = html;
+  }
+
+  _renderTopKeepers(container) {
+    const keepers = this.statsManager.getTopKeepers(10);
+    if (keepers.length === 0) {
+      container.innerHTML = `<p style="color: var(--text-secondary); padding: 30px; text-align: center;">${i18n.t('stats.noData')}</p>`;
+      return;
+    }
+
+    let html = `<table class="players-table"><thead><tr>
+      <th>#</th><th>${i18n.t('common.player')}</th><th>${i18n.t('common.team')}</th>
+      <th>${i18n.t('stats.cleanSheets')}</th><th>${i18n.t('stats.matchesPlayed')}</th>
+    </tr></thead><tbody>`;
+
+    keepers.forEach((p, i) => {
+      const teamLogo = this.logoManager.getLogoHTML(p.teamName, 'xs');
+      html += `<tr>
+        <td style="text-align: center; font-weight: bold;">${i + 1}</td>
+        <td style="font-weight: bold;">${p.name}</td>
+        <td><span class="team-name-with-logo compact">${teamLogo} ${p.teamName}</span></td>
+        <td style="text-align: center; font-weight: bold; color: var(--success); font-size: 1.1rem;">${p.cleanSheets}</td>
+        <td style="text-align: center;">${p.matchesPlayed}</td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+    container.innerHTML = html;
+  }
+
+  _renderTeamForm(container) {
+    const enabledLeagues = this.dataManager.getEnabledLeagues();
+    let html = '';
+
+    enabledLeagues.forEach(league => {
+      const matches = this.gameState.matches[league.id] || [];
+      if (matches.length === 0) return;
+
+      const standings = this.leagueManager.getLeagueTable(league.id, matches);
+
+      html += `<h3 style="margin: 15px 0 10px; color: var(--accent-primary);">${this.getCountryEmoji(league.country)} ${league.name}</h3>`;
+      html += `<table class="players-table"><thead><tr>
+        <th>${i18n.t('standings.position')}</th><th>${i18n.t('standings.team')}</th>
+        <th>${i18n.t('common.form')}</th><th>${i18n.t('standings.points')}</th>
+      </tr></thead><tbody>`;
+
+      standings.forEach((team, idx) => {
+        const form = this.statsManager.getTeamForm(team.teamId);
+        const formHTML = form.map(r => {
+          const c = r === 'W' ? '#2ecc71' : r === 'D' ? '#f39c12' : '#e74c3c';
+          return `<span style="display: inline-block; width: 22px; height: 22px; border-radius: 4px; background: ${c}; color: white; text-align: center; line-height: 22px; font-size: 0.7rem; font-weight: bold; margin: 0 1px;">${r}</span>`;
+        }).join('');
+        const teamLogo = this.logoManager.getLogoHTML(team.teamName, 'xs');
+
+        html += `<tr>
+          <td style="text-align: center;">${idx + 1}</td>
+          <td><span class="team-name-with-logo compact">${teamLogo} ${team.teamName}</span></td>
+          <td>${formHTML || '-'}</td>
+          <td style="text-align: center; font-weight: bold;">${team.points}</td>
+        </tr>`;
+      });
+
+      html += '</tbody></table>';
+    });
+
+    if (!html) {
+      html = `<p style="color: var(--text-secondary); padding: 30px; text-align: center;">${i18n.t('stats.noData')}</p>`;
+    }
+
+    container.innerHTML = html;
+  }
+
+  /**
+   * Enhanced team view with formation display
+   */
+  renderTeamView() {
+    const container = document.getElementById('team-players-content');
+    if (!container) return;
+
+    if (!this.gameState) {
+      container.innerHTML = '<p>No hay partida activa</p>';
+      return;
+    }
+
+    const teamId = this.gameState.playerTeamId;
+    const team = this.dataManager.getTeamById(teamId);
+    const players = this.dataManager.getTeamPlayers(teamId);
+    const teamOverall = this.dataManager.calculateTeamAverage(teamId);
+    const teamLogo = this.logoManager.getLogoHTML(team?.name, 'lg');
+
+    // Formation selector
+    const formationNames = this.formationManager.getFormationNames();
+    const formSelect = formationNames.map(f =>
+      `<option value="${f}" ${f === this.currentFormation ? 'selected' : ''}>${f}</option>`
+    ).join('');
+
+    // Formation pitch
+    const pitchHTML = this.formationManager.renderFormationHTML(teamId, this.currentFormation, this.logoManager);
+
+    // Bench players
+    const bench = this.formationManager.getBenchPlayers(teamId, this.currentFormation);
+
+    // Squad depth
+    const depth = this.formationManager.getSquadDepth(teamId);
+
+    let html = `<div>
+      <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 25px;">
+        ${teamLogo}
+        <div>
+          <h2 style="margin: 0;">${team?.name || teamId}</h2>
+          <p style="color: var(--text-secondary); margin: 0;">Rating: <strong style="color: var(--accent-primary);">${teamOverall}/100</strong> | ${players.length} ${i18n.t('team.players')}</p>
+        </div>
+      </div>
+
+      <!-- Formation -->
+      <div class="glass-card" style="padding: 20px; margin-bottom: 20px;">
+        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 15px;">
+          <h3 style="margin: 0;">${i18n.t('formation.title')}</h3>
+          <select id="formation-select" onchange="uiController.changeFormation(this.value)" style="background: var(--tertiary-bg); color: white; border: 1px solid var(--glass-border); padding: 6px 12px; border-radius: 8px; font-size: 1rem;">
+            ${formSelect}
+          </select>
+        </div>
+        <div style="background: linear-gradient(180deg, #1a5e2a 0%, #237a36 50%, #1a5e2a 100%); border-radius: 12px; padding: 20px 10px; position: relative; min-height: 300px;">
+          <!-- Center circle -->
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 80px; border: 2px solid rgba(255,255,255,0.15); border-radius: 50%;"></div>
+          <div style="position: absolute; top: 50%; left: 0; right: 0; border-top: 2px solid rgba(255,255,255,0.15);"></div>
+          ${pitchHTML}
+        </div>
+      </div>
+
+      <!-- Bench -->
+      <div class="glass-card" style="padding: 15px; margin-bottom: 20px;">
+        <h3 style="margin-bottom: 10px;">${i18n.t('formation.bench')} (${bench.length})</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">`;
+
+    bench.forEach(p => {
+      const ovrColor = (p.overall || 70) >= 80 ? '#2ecc71' : (p.overall || 70) >= 70 ? '#f39c12' : '#e74c3c';
+      html += `<div style="background: var(--tertiary-bg); padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; display: flex; align-items: center; gap: 8px;">
+        <span style="color: ${ovrColor}; font-weight: bold;">${p.overall}</span>
+        <span>${p.name.split(' ').pop()}</span>
+        <span style="color: var(--text-muted); font-size: 0.75rem;">${p.position}</span>
+      </div>`;
+    });
+
+    html += `</div></div>
+
+      <!-- Squad Depth -->
+      <div class="glass-card" style="padding: 15px; margin-bottom: 20px;">
+        <h3 style="margin-bottom: 10px;">${i18n.t('formation.depth')}</h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 10px;">`;
+
+    depth.forEach(d => {
+      const statusColor = d.status === 'strong' ? '#2ecc71' : d.status === 'adequate' ? '#f39c12' : '#e74c3c';
+      const statusLabel = i18n.t(`formation.${d.status}`);
+      html += `<div style="text-align: center; padding: 10px; border-radius: 8px; background: rgba(255,255,255,0.05);">
+        <div style="font-weight: bold; font-size: 1.1rem;">${this.getPositionEmoji(d.position)} ${d.position}</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted);">${d.count} players</div>
+        <div style="font-size: 0.8rem; color: ${statusColor}; font-weight: bold;">${statusLabel}</div>
+        <div style="font-size: 0.75rem; color: var(--text-muted);">AVG: ${d.avgOverall}</div>
+      </div>`;
+    });
+
+    html += `</div></div>
+
+      <!-- Full squad table -->
+      <table class="players-table">
+        <thead>
+          <tr>
+            <th>Pos</th>
+            <th>${i18n.t('team.players')}</th>
+            <th>${i18n.t('common.age')}</th>
+            <th>OVR</th>
+            <th>POT</th>
+          </tr>
+        </thead>
+        <tbody>`;
+
+    const positionOrder = ['GK', 'CB', 'RB', 'LB', 'CM', 'RW', 'LW', 'ST'];
+    const sortedPlayers = [...players].sort((a, b) => {
+      const aIdx = positionOrder.indexOf(a.position);
+      const bIdx = positionOrder.indexOf(b.position);
+      return (aIdx === -1 ? 99 : aIdx) - (bIdx === -1 ? 99 : bIdx);
+    });
+
+    sortedPlayers.forEach(player => {
+      const statusColor = player.overall >= 80 ? '#2ecc71' : player.overall >= 70 ? '#f39c12' : '#e74c3c';
+      html += `<tr>
+        <td>${this.getPositionEmoji(player.position)} ${player.position}</td>
+        <td style="font-weight: bold;">${player.name}</td>
+        <td style="text-align: center;">${player.age}</td>
+        <td style="text-align: center; color: ${statusColor}; font-weight: bold;">${player.overall}</td>
+        <td style="text-align: center; color: var(--text-secondary);">${player.potential}</td>
+      </tr>`;
+    });
+
+    html += `</tbody></table></div>`;
+    container.innerHTML = html;
+  }
+
+  changeFormation(formation) {
+    this.currentFormation = formation;
+    this.renderTeamView();
+  }
+
+  /**
+   * Enhanced transfer market with filters, negotiations, free agents
+   */
+  renderTransferMarket() {
+    const container = document.getElementById('transfer-content');
+    const budgetEl = document.getElementById('transfer-budget');
+    if (!container || !this.gameState) return;
+
+    const budget = this.gameState.budget || 0;
+    budgetEl.innerHTML = `<p style="font-size: 1.2rem; color: var(--success);">${i18n.t('transfer.budget')}: <strong>$${(budget / 1000000).toFixed(1)}M</strong></p>`;
+
+    // Generate market players and cache
+    const allMarketPlayers = this.transferMarket.generateMarketPlayers(this.gameState.playerTeamId);
+    const marketPlayers = this.transferMarket.filterMarketPlayers(allMarketPlayers, this.transferFilters);
+
+    let html = '';
+
+    // Filters bar
+    html += `<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; align-items: center;">
+      <select onchange="uiController.updateTransferFilter('position', this.value)" style="background: var(--tertiary-bg); color: white; border: 1px solid var(--glass-border); padding: 6px 10px; border-radius: 6px;">
+        <option value="ALL">${i18n.t('common.position')}: ALL</option>
+        <option value="GK" ${this.transferFilters.position === 'GK' ? 'selected' : ''}>GK</option>
+        <option value="CB" ${this.transferFilters.position === 'CB' ? 'selected' : ''}>CB</option>
+        <option value="RB" ${this.transferFilters.position === 'RB' ? 'selected' : ''}>RB</option>
+        <option value="LB" ${this.transferFilters.position === 'LB' ? 'selected' : ''}>LB</option>
+        <option value="CM" ${this.transferFilters.position === 'CM' ? 'selected' : ''}>CM</option>
+        <option value="RW" ${this.transferFilters.position === 'RW' ? 'selected' : ''}>RW</option>
+        <option value="LW" ${this.transferFilters.position === 'LW' ? 'selected' : ''}>LW</option>
+        <option value="ST" ${this.transferFilters.position === 'ST' ? 'selected' : ''}>ST</option>
+      </select>
+      <select onchange="uiController.updateTransferFilter('sortBy', this.value)" style="background: var(--tertiary-bg); color: white; border: 1px solid var(--glass-border); padding: 6px 10px; border-radius: 6px;">
+        <option value="">Ordenar por...</option>
+        <option value="overall" ${this.transferFilters.sortBy === 'overall' ? 'selected' : ''}>OVR</option>
+        <option value="value" ${this.transferFilters.sortBy === 'value' ? 'selected' : ''}>${i18n.t('transfer.value')}</option>
+        <option value="age" ${this.transferFilters.sortBy === 'age' ? 'selected' : ''}>${i18n.t('common.age')}</option>
+        <option value="potential" ${this.transferFilters.sortBy === 'potential' ? 'selected' : ''}>POT</option>
+      </select>
+      <input type="text" placeholder="${i18n.t('transfer.search')}" oninput="uiController.updateTransferFilter('search', this.value)"
+        style="background: var(--tertiary-bg); color: white; border: 1px solid var(--glass-border); padding: 6px 10px; border-radius: 6px; flex: 1; min-width: 150px;"
+        value="${this.transferFilters.search || ''}">
+    </div>`;
+
+    // Market players table
+    if (marketPlayers.length === 0) {
+      html += `<p style="color: var(--text-secondary);">${i18n.t('transfer.noPlayers')}</p>`;
+    } else {
+      html += `<table class="players-table">
+        <thead><tr>
+          <th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.age')}</th>
+          <th>OVR</th><th>POT</th><th>${i18n.t('common.team')}</th><th>${i18n.t('transfer.value')}</th><th></th>
+        </tr></thead><tbody>`;
+
+      marketPlayers.forEach((player, idx) => {
+        const statusColor = player.overall >= 80 ? '#2ecc71' : player.overall >= 70 ? '#f39c12' : '#e74c3c';
+        const teamLogo = this.logoManager.getLogoHTML(player.teamName, 'xs');
+        const originalIdx = allMarketPlayers.findIndex(p => p.id === player.id);
+        html += `<tr>
+          <td style="font-weight: bold;">${player.name}</td>
+          <td>${this.getPositionEmoji(player.position)} ${player.position}</td>
+          <td style="text-align: center;">${player.age}</td>
+          <td style="text-align: center; color: ${statusColor}; font-weight: bold;">${player.overall}</td>
+          <td style="text-align: center;">${player.potential}</td>
+          <td><span class="team-name-with-logo compact">${teamLogo} ${player.teamName}</span></td>
+          <td style="color: var(--success);">$${(player.value / 1000000).toFixed(1)}M</td>
+          <td><button class="btn btn-small btn-success" onclick="uiController.handleBuyPlayer(${originalIdx})">${i18n.t('transfer.buy')}</button></td>
+        </tr>`;
+      });
+
+      html += '</tbody></table>';
+    }
+
+    // Free Agents
+    const freeAgents = this.transferMarket.generateFreeAgents();
+    if (freeAgents.length > 0) {
+      html += `<h3 style="margin-top: 30px; color: var(--accent-primary);">${i18n.t('transfer.freeAgents')}</h3>
+        <table class="players-table"><thead><tr>
+          <th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>${i18n.t('common.age')}</th>
+          <th>OVR</th><th>POT</th><th></th>
+        </tr></thead><tbody>`;
+
+      freeAgents.forEach((p, idx) => {
+        html += `<tr>
+          <td style="font-weight: bold;">${p.name}</td>
+          <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
+          <td style="text-align: center;">${p.age}</td>
+          <td style="text-align: center; font-weight: bold;">${p.overall}</td>
+          <td style="text-align: center;">${p.potential}</td>
+          <td><button class="btn btn-small btn-success" onclick="uiController.handleSignFreeAgent(${idx})">Gratis</button></td>
+        </tr>`;
+      });
+
+      html += '</tbody></table>';
+    }
+
+    // Sell section
+    const myPlayers = this.dataManager.getTeamPlayers(this.gameState.playerTeamId);
+    html += `<h3 style="margin-top: 30px; color: var(--accent-primary);">${i18n.t('transfer.sellPlayers')}</h3>`;
+    html += `<table class="players-table"><thead><tr>
+      <th>${i18n.t('common.player')}</th><th>${i18n.t('common.position')}</th><th>OVR</th>
+      <th>${i18n.t('common.saleValue')}</th><th></th>
+    </tr></thead><tbody>`;
+
+    myPlayers.forEach(p => {
+      const value = Math.round(this.transferMarket.calculatePlayerValue(p) * 0.8);
+      html += `<tr>
+        <td style="font-weight: bold;">${p.name}</td>
+        <td>${this.getPositionEmoji(p.position)} ${p.position}</td>
+        <td style="text-align: center;">${p.overall}</td>
+        <td style="color: var(--warning);">$${(value / 1000000).toFixed(1)}M</td>
+        <td><button class="btn btn-small btn-danger" onclick="uiController.handleSellPlayer(${p.id})">${i18n.t('transfer.sell')}</button></td>
+      </tr>`;
+    });
+
+    html += '</tbody></table>';
+
+    // Youth Academy
+    html += `<h3 style="margin-top: 30px; color: var(--accent-primary);">${i18n.t('transfer.youth')}</h3>`;
+    if (this.gameState.youthUsedThisSeason) {
+      html += `<p style="color: var(--text-secondary);">${i18n.t('transfer.youthUsed')}</p>`;
+    } else {
+      html += `<button class="btn btn-success" onclick="uiController.handleGenerateYouth()">${i18n.t('transfer.generateYouth')}</button>`;
+    }
+
+    container.innerHTML = html;
+    this._currentMarketPlayers = allMarketPlayers;
+  }
+
+  updateTransferFilter(key, value) {
+    if (value === 'ALL' || value === '') {
+      delete this.transferFilters[key];
+    } else {
+      this.transferFilters[key] = value;
+    }
+    if (!this.transferFilters.sortDir) this.transferFilters.sortDir = 'desc';
+    this.renderTransferMarket();
+  }
+
+  handleSignFreeAgent(idx) {
+    const freeAgents = this.transferMarket.freeAgents;
+    if (!freeAgents || !freeAgents[idx]) return;
+    const player = freeAgents[idx];
+    const result = this.transferMarket.buyPlayer(this.gameState, player);
+    this.showNotification(result.message, 3000);
+    if (result.success) {
+      this.saveSystem.saveGame(1, this.gameState);
+      this.renderTransferMarket();
+    }
   }
 }
 

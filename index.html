@@ -138,6 +138,7 @@
                     <button class="btn btn-success" id="btn-simulate-gameweek">▶ Simular Jornada</button>
                     <button class="btn" id="btn-view-standings">📊 Ver Tabla</button>
                     <button class="btn" id="btn-view-team">👥 Ver Plantilla</button>
+                    <button class="btn" id="btn-stats">📈 Estadísticas</button>
                     <button class="btn" id="btn-transfer-market">💰 Mercado</button>
                     <button class="btn" id="btn-training">🏋️ Entrenamiento</button>
                     <button class="btn" id="btn-finances">💵 Finanzas</button>
@@ -278,6 +279,22 @@
     </div>
 
     <!-- ========================================
+         PANTALLA 13: ESTADÍSTICAS
+         ======================================== -->
+    <div id="statsScreen" class="screen hidden">
+        <div class="container">
+            <div class="standings-content">
+                <h1 style="margin-bottom: 20px;">📈 Estadísticas</h1>
+                <div id="stats-tabs" style="display: flex; gap: 10px; margin-bottom: 20px; flex-wrap: wrap;"></div>
+                <div id="stats-content"></div>
+            </div>
+            <div class="sticky-back-btn">
+                <button class="btn btn-secondary" id="btn-back-from-stats">← Atrás</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
          PANTALLA 10: MERCADO DE FICHAJES
          ======================================== -->
     <div id="transferMarket" class="screen hidden">
@@ -340,6 +357,8 @@
     <script src="src/modules/TransferMarket.js"></script>
     <script src="src/modules/Training.js"></script>
     <script src="src/modules/FinanceManager.js"></script>
+    <script src="src/modules/StatsManager.js"></script>
+    <script src="src/modules/FormationManager.js"></script>
     <script src="src/modules/UIController.js"></script>
     
     <!-- App Initialization -->

@@ -922,3 +922,82 @@ body {
 .hidden {
   display: none !important;
 }
+
+/* ========================================
+   FORMATION PITCH
+   ======================================== */
+
+.formation-pitch {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.formation-row {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.formation-player {
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.formation-player:hover {
+  transform: scale(1.1);
+}
+
+/* ========================================
+   STATS & PLAYER TABLES
+   ======================================== */
+
+.players-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.players-table th {
+  padding: 10px 8px;
+  text-align: left;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  border-bottom: 2px solid var(--glass-border);
+}
+
+.players-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 0.9rem;
+}
+
+.players-table tbody tr:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+/* Small button */
+.btn-small {
+  padding: 5px 12px !important;
+  font-size: 0.8rem !important;
+  min-height: auto !important;
+}
+
+/* Responsive tables */
+@media (max-width: 768px) {
+  .players-table,
+  .standings-table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .formation-player {
+    min-width: 50px !important;
+  }
+  .game-actions {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
