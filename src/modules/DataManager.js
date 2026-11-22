@@ -7,7 +7,6 @@ class DataManager {
   constructor() {
     this.leaguesData = null;
     this.playersData = null;
-    this.logoManager = new LogoManager();
     this.validationErrors = [];
   }
 
@@ -183,8 +182,7 @@ class DataManager {
             ...team,
             leagueId: league.id,
             league: league.name,
-            country: league.country,
-            logo: this.logoManager.getTeamLogo(team.name)
+            country: league.country
           });
         });
       }

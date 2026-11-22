@@ -15,6 +15,15 @@ const i18n = {
       'menu.exit': 'Salir',
       'menu.version': 'VERSIÓN DEMO',
       'menu.copyright': '© 2026 Global Football Manager',
+      'menu.changelog': 'Novedades',
+      'menu.continue': 'Continuar partida',
+      'menu.tagline': 'Dirige a tu club, ficha estrellas y conquista la liga. Cada decisión cuenta.',
+      'menu.clubs': 'Clubes',
+      'menu.competitions': 'Competiciones',
+      'menu.players': 'Jugadores',
+      'menu.footer': 'Demo con datos y escudos reales',
+      'menu.season': 'Temporada',
+      'menu.manager': 'Mánager',
 
       // League Selection
       'league.selectLeagues': 'Selecciona las Ligas',
@@ -207,6 +216,15 @@ const i18n = {
       'menu.exit': 'Exit',
       'menu.version': 'DEMO VERSION',
       'menu.copyright': '© 2026 Global Football Manager',
+      'menu.changelog': 'What\'s New',
+      'menu.continue': 'Continue game',
+      'menu.tagline': 'Run your club, sign stars and conquer the league. Every decision counts.',
+      'menu.clubs': 'Clubs',
+      'menu.competitions': 'Competitions',
+      'menu.players': 'Players',
+      'menu.footer': 'Demo with real data and crests',
+      'menu.season': 'Season',
+      'menu.manager': 'Manager',
 
       // League Selection
       'league.selectLeagues': 'Select Leagues',

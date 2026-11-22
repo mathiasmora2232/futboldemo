@@ -1,0 +1,273 @@
+club,nombre,posicion,dorsal,nacionalidad
+Aucas,Iván Chaves,GK,1,Argentina
+Aucas,Santiago Morales,DF,2,Argentina
+Aucas,John Ontaneda,DF,3,Ecuador
+Aucas,Thiago Serpa,MF,5,Ecuador
+Aucas,Agostino Spina,MF,6,Argentina
+Aucas,Bruno Miranda,FW,7,Bolivia
+Aucas,Ayrton Preciado,FW,10,Ecuador
+Aucas,Romario Bolaños,MF,11,Ecuador
+Aucas,Jefferson Cabezas,GK,12,Ecuador
+Aucas,Hamilton Piedra,GK,13,Ecuador
+Aucas,Stiven Tapiero,MF,14,Colombia
+Aucas,Luis Gustavino,DF,16,Ecuador
+Aucas,Andrés Mena,MF,18,Ecuador
+Aucas,Carlos Cuero,DF,19,Ecuador
+Aucas,Piero Guzman,MF,21,Ecuador
+Aucas,Ederson Quiñónez,MF,28,Ecuador
+Aucas,Luis Arroyo,FW,29,Ecuador
+Aucas,Byron Carabali,DF,31,Ecuador
+Aucas,Snayder Porozo,FW,33,Ecuador
+Aucas,Michael Carcelén,MF,34,Ecuador
+Aucas,Alex Zova,DF,37,Ecuador
+Aucas,Virgilio Olaya,DF,55,Ecuador
+Aucas,Maverick Vera,FW,57,Ecuador
+Aucas,Alexander Sosa,FW,89,Argentina
+Aucas,Danny Luna,MF,91,Ecuador
+Aucas,Erick Japa,FW,99,Dominican Republic
+Delfín,Juan José Ortíz,GK,1,Ecuador
+Delfín,Darío Aimar,DF,3,Ecuador
+Delfín,Ober Medina,DF,5,Ecuador
+Delfín,Mateo Burdisso,DF,6,Argentina
+Delfín,Anthony Alvarez,MF,7,Ecuador
+Delfín,Iván Molinas,MF,8,Argentina
+Delfín,Franco Ayunta,FW,9,Argentina
+Delfín,Erick Mendoza,FW,10,Ecuador
+Delfín,Franco Perinciolo,MF,11,Argentina
+Delfín,Benjamín Cárdenas,GK,13,Ecuador
+Delfín,Erick Zuniga,FW,14,Ecuador
+Delfín,Luis Castro,MF,16,Ecuador
+Delfín,Enzo Rubio,DF,17,Argentina
+Delfín,Jonathan Morocho,MF,18,Ecuador
+Delfín,Juan Cavallaro,MF,19,Argentina
+Delfín,Brian Heras,GK,21,Ecuador
+Delfín,José Cárdenas,GK,22,Ecuador
+Delfín,Erik Yepez,FW,27,Ecuador
+Delfín,Franco Ratotti,FW,29,Argentina
+Delfín,Jefferson Valverde,MF,30,Ecuador
+Delfín,Anthony Bedoya,DF,32,Ecuador
+Delfín,Edilson Cabeza,DF,33,Ecuador
+Delfín,Geronimo Heredia,DF,34,Argentina
+Delfín,Luis Castillo,DF,40,Ecuador
+Delfín,Maikel Reyes,MF,55,Ecuador
+Delfín,Marcos Mejia,FW,70,Ecuador
+Delfín,Bryan Hernandez,DF,77,Ecuador
+Delfín,Kevin Ushiña,MF,78,Ecuador
+Delfín,Leao Tenorio,FW,99,Ecuador
+El Nacional,Leodán Chalá,GK,1,Ecuador
+El Nacional,Sander Mazamba,DF,2,Ecuador
+El Nacional,Rommel Cabezas,DF,4,Ecuador
+El Nacional,José Flor,DF,5,Ecuador
+El Nacional,Jeison Chalá,MF,7,Ecuador
+El Nacional,Bryan de Jesús,FW,9,Ecuador
+El Nacional,Jonathan Borja,MF,10,Ecuador
+El Nacional,Vilington Branda,FW,11,Ecuador
+El Nacional,David Cabezas,GK,12,Ecuador
+El Nacional,Adrian Cela,MF,15,Ecuador
+El Nacional,Jhon Cifuente,FW,16,Ecuador
+El Nacional,Charles Vélez,MF,17,Ecuador
+El Nacional,Bryan Rivera,DF,18,Ecuador
+El Nacional,Jawer Guisamano,MF,20,Ecuador
+El Nacional,Fernando Mora,MF,24,Ecuador
+El Nacional,Marco Montano,DF,25,Ecuador
+El Nacional,Andrés Mena,MF,26,Ecuador
+El Nacional,Franklin Carabalí,DF,30,Ecuador
+El Nacional,Anthony Bedoya,DF,32,Ecuador
+El Nacional,Fricson Borja,FW,59,Ecuador
+El Nacional,Jhoel Maya,MF,60,Ecuador
+El Nacional,Bryan Hernández,DF,77,Ecuador
+El Nacional,Djorkaeff Reasco,FW,99,Ecuador
+Emelec,Mario Valero,GK,1,Ecuador
+Emelec,Aníbal Leguizamón,DF,2,Argentina
+Emelec,Ignacio Guerrico,DF,3,Argentina
+Emelec,Estalin Segura,DF,4,Ecuador
+Emelec,Ángelo Mina,MF,5,Ecuador
+Emelec,Víctor Griffith,MF,6,Panama
+Emelec,Luca Klimowicz,FW,7,Argentina
+Emelec,Gonzalo Nápoli,MF,8,Uruguay
+Emelec,Ronie Carrillo,FW,9,Ecuador
+Emelec,Francisco Pizzini,FW,10,Argentina
+Emelec,Pedro Ortiz,GK,12,Ecuador
+Emelec,Romario Caicedo,DF,14,Ecuador
+Emelec,Luis Fragozo,FW,15,Ecuador
+Emelec,Sergio Quintero,MF,16,Ecuador
+Emelec,Jaime Ayoví,FW,17,Ecuador
+Emelec,Mathías Carabalí,DF,18,Ecuador
+Emelec,Milton Cagua,MF,19,Ecuador
+Emelec,Miller Bolaños,MF,23,Ecuador
+Emelec,Josué Palma,FW,25,Ecuador
+Emelec,Fernando León,DF,27,Ecuador
+Emelec,José Neris,FW,28,Uruguay
+Emelec,Ariel Mina,FW,30,Ecuador
+Emelec,Stalin Valencia,DF,51,Ecuador
+Emelec,José Cevallos,MF,55,Ecuador
+Emelec,Andrés Lara,FW,70,Ecuador
+Emelec,Jean Quiñónez,DF,79,Ecuador
+Libertad,Carlos Gruezo,DF,5,Ecuador
+Libertad,Bryan Caicedo,DF,6,Ecuador
+Libertad,Ivan Zambrano,MF,7,Ecuador
+Libertad,Stick Castro,DF,8,Ecuador
+Libertad,Enrique Caicedo,FW,9,Ecuador
+Libertad,Gabriel Cortez,MF,10,Ecuador
+Libertad,Hancel Batalla,FW,11,Ecuador
+Libertad,David Cabezas,GK,12,Ecuador
+Libertad,Jhon Cifuente,FW,16,Ecuador
+Libertad,Elvis Patta,MF,17,Ecuador
+Libertad,Bryan Corozo,MF,19,Ecuador
+Libertad,Jackson Rodriguez,DF,20,Ecuador
+Libertad,Felix Mina,GK,22,Ecuador
+Libertad,Jawer Guisamano,MF,23,Ecuador
+Libertad,Manuel Lucas,DF,25,Ecuador
+Libertad,Sander Bueno,MF,27,Ecuador
+Libertad,Rody Zambrano,DF,29,Ecuador
+Libertad,Jostin Bravo,MF,30,Ecuador
+Libertad,Antony Chere,FW,33,Ecuador
+Libertad,Ariel García,DF,36,Ecuador
+Libertad,Wagner Bardales,DF,54,Ecuador
+Libertad,Cristian Valencia,MF,63,Ecuador
+Libertad,Johan Estacio,GK,66,Ecuador
+Libertad,Vilington Branda,FW,70,Ecuador
+Manta,Wálter Chávez,GK,1,ECUADOR
+Manta,Jefferson Nazareno,DF,4,ECUADOR
+Manta,Braian Ramírez,MF,5,ARGENTINA
+Manta,Juan David Jimenez,MF,6,COLOMBIA
+Manta,Danny Cabezas,MF,7,ECUADOR
+Manta,Maikel Valencia,MF,8,ECUADOR
+Manta,Jean Carlos Blanco,FW,9,COLOMBIA
+Manta,Robert Burbano,MF,10,ECUADOR
+Manta,Feyiseitan Asagidigbi,MF,11,NIGERIA
+Manta,Felix Zambrano,GK,12,ECUADOR
+Manta,Jeremy Mina,DF,14,ECUADOR
+Manta,Dagner Quintero,DF,16,ECUADOR
+Manta,José Enrique Angulo,FW,17,Ecuador
+Manta,Exequiel Beltramone,MF,18,ARGENTINA
+Manta,Jostin Alman,FW,19,ECUADOR
+Manta,Josué Chalá,DF,20,ECUADOR
+Manta,Mateo Ortíz,MF,21,ECUADOR
+Manta,Alexander Medina,DF,23,ECUADOR
+Manta,Octavio Moscarelli,DF,24,ARGENTINA
+Manta,Glendys Mina,DF,31,ECUADOR
+Manta,Anderson Castillo,FW,33,ECUADOR
+Manta,Juan Nazareno,MF,70,ECUADOR
+Manta,Estefano Pico,GK,99,ECUADOR
+Mushuc Runa,Jose Flor,DF,2,ECUADOR
+Mushuc Runa,Nicolás Davila,MF,5,ECUADOR
+Mushuc Runa,Tomson Minda,MF,7,ECUADOR
+Mushuc Runa,Arnaldo Zambrano,MF,8,ECUADOR
+Mushuc Runa,Freddy Mina,MF,10,ECUADOR
+Mushuc Runa,Nicolás Dibble,FW,11,URUGUAY
+Mushuc Runa,Franklin Carabalí,DF,12,ECUADOR
+Mushuc Runa,Elian Caicedo,FW,14,ECUADOR
+Mushuc Runa,Jackson Gonzalez,MF,18,ECUADOR
+Mushuc Runa,Jamilton Carcelen,MF,19,ECUADOR
+Mushuc Runa,Lucas Lemos,DF,23,URUGUAY
+Mushuc Runa,Rodrigo Formento,GK,25,URUGUAY
+Mushuc Runa,Kevin Peralta,DF,26,ECUADOR
+Mushuc Runa,Carlos Orejuela,FW,32,ECUADOR
+Mushuc Runa,Jose Hernandez,DF,33,ECUADOR
+Mushuc Runa,José Luis Quiñones,DF,37,ECUADOR
+Mushuc Runa,Adonnis Pabón,GK,42,ECUADOR
+Mushuc Runa,Manuel Gamboa,DF,44,PANAMA
+Mushuc Runa,Jeremy Cusme,DF,50,ECUADOR
+Mushuc Runa,Elvis Velasco,MF,77,ECUADOR
+Mushuc Runa,Facundo Castelli,FW,81,Argentina
+Mushuc Runa,Cristopher Angulo,MF,99,ECUADOR
+Orense,Bryan Quiñónez,DF,2,Ecuador
+Orense,Sixto Mina,DF,3,Ecuador
+Orense,Alan Lorenzo,DF,5,Argentina
+Orense,Stefano Callegari,DF,6,Argentina
+Orense,Sergio Vasquez,MF,7,Ecuador
+Orense,Diego Armas,MF,8,Ecuador
+Orense,Paul Charpentier,FW,9,Argentina
+Orense,Valentín Burgoa,MF,10,Argentina
+Orense,Agustín Herrera,FW,11,Argentina
+Orense,Rolando Silva,GK,12,Ecuador
+Orense,Ángel Mena,MF,13,Ecuador
+Orense,Erick Plúas,MF,14,Ecuador
+Orense,Beder Caicedo,DF,15,Ecuador
+Orense,Bruno Caicedo,MF,17,Ecuador
+Orense,Michael Bermúdez,FW,19,Ecuador
+Orense,Gonzalo Rostagno,MF,21,Argentina
+Orense,Jordy Ortiz,GK,22,Ecuador
+Orense,Randy Meneses,DF,23,Ecuador
+Orense,Renny Jaramillo,MF,25,Ecuador
+Orense,Nixon Molina,MF,26,Ecuador
+Orense,Pedro Velasco,DF,31,Ecuador
+Orense,Óscar Quiñónez,DF,45,Ecuador
+Orense,Erick Zambrano,FW,54,Ecuador
+Orense,Ariel Suárez,MF,57,Ecuador
+Orense,Bryan Viñán,DF,77,Ecuador
+Técnico Universitario,Santiago Razzeto,GK,1,Argentina
+Técnico Universitario,Bryan Hernández,DF,2,ECUADOR
+Técnico Universitario,Roberto Luzarraga,DF,4,ECUADOR
+Técnico Universitario,Mauricio Cagua,DF,5,ECUADOR
+Técnico Universitario,Marcio Gómez,DF,6,Argentina
+Técnico Universitario,Luis Estupinan,MF,7,ECUADOR
+Técnico Universitario,Martín Cháves,MF,8,Argentina
+Técnico Universitario,Lucas Fernandez,FW,9,Uruguay
+Técnico Universitario,Johan Bocanegra,MF,10,Colombia
+Técnico Universitario,Ayrton Morales,GK,12,ECUADOR
+Técnico Universitario,Julian Anaya,DF,13,Colombia
+Técnico Universitario,Jose Caicedo,MF,16,ECUADOR
+Técnico Universitario,Johan Montes,FW,17,ECUADOR
+Técnico Universitario,Edwin Mesa,MF,23,ECUADOR
+Técnico Universitario,Bagner Delgado,FW,25,ECUADOR
+Técnico Universitario,Andres Copete,DF,27,Colombia
+Técnico Universitario,Miguel Perea,FW,28,ECUADOR
+Técnico Universitario,Kener Arce,MF,30,ECUADOR
+Técnico Universitario,Edison Carcelén,DF,31,ECUADOR
+Técnico Universitario,Jonathan Majao,MF,33,ECUADOR
+Técnico Universitario,Marco Carrasco,DF,67,ECUADOR
+Técnico Universitario,Matheo Castano,MF,70,COLOMBIA
+Técnico Universitario,Carlos Estupinan,MF,77,ECUADOR
+Técnico Universitario,Yorlin Arce,MF,85,ECUADOR
+Universidad Católica,Jhon Chancellor,DF,4,Venezuela
+Universidad Católica,Jerónimo Cacciabue,MF,5,Argentina
+Universidad Católica,Diego Palacios,DF,6,Ecuador
+Universidad Católica,José Fajardo,FW,7,Panama
+Universidad Católica,Emiliano Clavijo,FW,8,Ecuador
+Universidad Católica,Azarias Londoño,FW,9,Panama
+Universidad Católica,Facundo Martínez,MF,10,Argentina
+Universidad Católica,Johan Lara,GK,12,Ecuador
+Universidad Católica,Everardo Rose,FW,13,Panama
+Universidad Católica,Isaac Sánchez,FW,14,Ecuador
+Universidad Católica,Luis Moreno,DF,15,Ecuador
+Universidad Católica,Rooney Troya,MF,17,Ecuador
+Universidad Católica,Byron Palacios,FW,18,Ecuador
+Universidad Católica,Marcos Sevillano,DF,19,Ecuador
+Universidad Católica,Rafael Romo,GK,22,Venezuela
+Universidad Católica,Andrés Rodríguez,MF,23,Ecuador
+Universidad Católica,Darwin Nazareno,MF,24,Ecuador
+Universidad Católica,Saenddy Yanez,FW,26,Ecuador
+Universidad Católica,Mauro Díaz,MF,28,Argentina
+Universidad Católica,Gregori Anangonó,DF,29,Ecuador
+Universidad Católica,Eddy Mejía,DF,30,Ecuador
+Universidad Católica,Mauricio Alonso,FW,32,Uruguay
+Universidad Católica,Luis Cangá,DF,33,Ecuador
+Universidad Católica,Carlos Medina,DF,37,Ecuador
+Universidad Católica,Eric Valencia,DF,44,Ecuador
+Universidad Católica,José Juan Manríquez,DF,,Mexico
+Vinotinto,Joan López,GK,1,Ecuador
+Vinotinto,Iago Iriarte,DF,2,Argentina
+Vinotinto,Carlos Micolta,DF,3,Ecuador
+Vinotinto,Alan Aguirre,DF,4,Argentina
+Vinotinto,Kevin Coba,DF,5,Ecuador
+Vinotinto,Andrés Oña,MF,6,Ecuador
+Vinotinto,José Lugo,FW,7,Ecuador
+Vinotinto,Alexis Melo,MF,8,Ecuador
+Vinotinto,Nicolás Molina,FW,9,Argentina
+Vinotinto,Danny Luna,FW,10,Ecuador
+Vinotinto,Ariel Mina,FW,11,Ecuador
+Vinotinto,Mateo Santos,GK,12,Ecuador
+Vinotinto,Marco Carrasco,DF,13,Ecuador
+Vinotinto,Christian Larotonda,MF,15,Venezuela
+Vinotinto,Rafael Monti,FW,17,Argentina
+Vinotinto,Kevin Ushiña,FW,18,Ecuador
+Vinotinto,Edwin Rodríguez,DF,22,Ecuador
+Vinotinto,Luis Gómez,DF,23,Ecuador
+Vinotinto,Lisandro Mitre,GK,25,Argentina
+Vinotinto,Edison Hernández,DF,26,Ecuador
+Vinotinto,Gian Nardelli,DF,36,Argentina
+Vinotinto,Francisco Mera,MF,40,Ecuador
+Vinotinto,Alex Delgado,FW,53,Ecuador
+Vinotinto,Romario Ibarra,FW,77,Ecuador

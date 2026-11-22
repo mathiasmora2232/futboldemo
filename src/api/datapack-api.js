@@ -5,7 +5,7 @@
 
 const express = require('express');
 const path = require('path');
-const datapackManager = require('./modules/datapack');
+const datapackManager = require('../modules/datapack');
 
 const router = express.Router();
 const DATAPACK_BASE = path.join(__dirname, '../datapack all competitions logos');

@@ -1,0 +1,306 @@
+[
+ {
+  "club": "Barcelona SC",
+  "phase": "pre",
+  "questions": [
+   {
+    "journalist": "Martín Reyes",
+    "q": "Entrenador Mathias, ¿qué puede contarnos sobre la preparación del equipo para el partido contra Emelec?",
+    "player": "",
+    "answers": [
+     {
+      "t": "Estamos trabajando en varios aspectos tácticos y físicos, tratando de mantener la racha positiva y ajustar detalles que nos permitan obtener los tres puntos.",
+      "tone": "prudente"
+     },
+     {
+      "t": "Considero que hemos sido muy competitivos y entrenamos con intensidad. Estoy seguro de que si mantenemos este nivel, Emelec no tendrá muchas oportunidades.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "No podemos subestimar a Emelec, es un partido complicado que requiere de nuestra máxima concentración. Hemos cometido errores en el pasado que debemos evitar.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "Gabriela Mendoza",
+    "q": "Kendry Angulo ha tenido un desempeño destacado en los últimos partidos. ¿Cuál es su rol específico en el esquema del equipo?",
+    "player": "Kendry Angulo",
+    "answers": [
+     {
+      "t": "Kendry es un jugador clave en nuestra línea ofensiva. Su capacidad para asociarse y generar peligro es vital para nuestro estilo de juego.",
+      "tone": "cercana"
+     },
+     {
+      "t": "Él ha evolucionado mucho y ahora tiene más responsabilidades. Espero que continúe así, siendo decisivo y aportando goles y asistencias.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "Por supuesto, Kendry tiene cualidades excepcionales, pero también puede mejorar en ciertas áreas. Es fundamental que no se relaje y siga dando lo mejor.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "Pedro Zamora",
+    "q": "Jordy Bustos ha tenido altibajos en su rendimiento. ¿Cómo piensan manejar su estado emocional para que rinda al máximo?",
+    "player": "Jordy Bustos",
+    "answers": [
+     {
+      "t": "Estamos en comunicación constante con Jordy. Es importante que se sienta apoyado, y estamos trabajando en su confianza para que vuelva a ser el jugador que conocemos.",
+      "tone": "cercana"
+     },
+     {
+      "t": "La presión en el fútbol es alta, y sabemos que pasa por un momento difícil. Sin embargo, es un profesional, y espera que él mismo se ponga a la altura pronto.",
+      "tone": "prudente"
+     },
+     {
+      "t": "La calidad de un jugador no se mide solo por un par de partidos. Espero que Jordy entienda la importancia de su rol y no se esconda en los momentos difíciles.",
+      "tone": "exigente"
+     }
+    ]
+   }
+  ],
+  "at": 1793946898423
+ },
+ {
+  "club": "Barcelona SC",
+  "question": "Jordy Bustos no está en su mejor momento, ¿lo mantendrá de titular?",
+  "answer": "Bustos tiene que despertar ya, no puede seguir jugando así.",
+  "effects": {
+   "team": -2,
+   "player": -8,
+   "fans": -3,
+   "board": 0,
+   "rival": true,
+   "headline": "Mathias da un ultimátum a Jordy Bustos: 'Tiene que despertar ya'"
+  },
+  "at": 1793946899679
+ },
+ {
+  "club": "Barcelona SC",
+  "question": "Jordy Bustos no está en su mejor momento, ¿lo mantendrá de titular?",
+  "answer": "Confío plenamente en Jordy, es clave para nosotros y va a responder.",
+  "effects": {
+   "team": 3,
+   "player": 8,
+   "fans": 2,
+   "board": 1,
+   "rival": false,
+   "headline": "Mathias defiende la titularidad de Jordy Bustos: \"Confío plenamente en él\""
+  },
+  "at": 1793946900806
+ },
+ {
+  "club": "Emelec",
+  "phase": "post",
+  "questions": [
+   {
+    "journalist": "Fernando Morán, Diario El Universo",
+    "q": "¿Cómo calificaría la actuación de Kendry Hincapié en el partido?",
+    "player": "Kendry Hincapié",
+    "answers": [
+     {
+      "t": "Kendry mostró un gran nivel, su entrega y habilidades hicieron la diferencia hoy. Estamos contentos con su desempeño, pero siempre hay aspectos que mejorar.",
+      "tone": "prudente"
+     },
+     {
+      "t": "Hincapié es un jugador excepcional, está en una racha impresionante y su impacto en el equipo es crucial. Estoy seguro de que seguirá sorprendiéndonos.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "Si bien Hincapié tuvo un buen partido, no debemos caer en el conformismo. Hay que seguir trabajando para que su nivel sea constante y no sólo en momentos puntuales.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "María Luisa Gómez, diario La Prensa",
+    "q": "Emelec ha tenido un inicio impresionante en la liga, ¿cuál es su mensaje para los aficionados?",
+    "player": "",
+    "answers": [
+     {
+      "t": "Estamos muy agradecidos por el apoyo incondicional. Este es solo el comienzo; nuestro objetivo es mantenernos en la cima y brindarles más alegrías.",
+      "tone": "cercana"
+     },
+     {
+      "t": "La afición es fundamental para nosotros, y queremos demostrarles que podemos ser campeones. Debemos seguir así sin subestimar ningún partido.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "No podemos dormirnos en los laureles. El campeonato es largo y tenemos que tener los pies en la tierra. La temporada apenas empieza y aún falta mucho camino por recorrer.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "Carlos Andrade, canal Emelec TV",
+    "q": "¿Qué cambios tácticos implementó en el partido que contribuyeron a la victoria sobre Técnico Universitario?",
+    "player": "",
+    "answers": [
+     {
+      "t": "Hicimos ajustes clave en el medio campo para presionar más y recuperar la pelota rápido. También se priorizó la velocidad en ataque, lo cual dio resultado.",
+      "tone": "prudente"
+     },
+     {
+      "t": "Optamos por un esquema más ofensivo que sorprendió al rival. La estrategia fue acertada, y el equipo respondió de manera brillante en el campo.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "Los planteamientos son solo parte del juego. Si los jugadores no ejecutan lo que hablamos en la semana, nada sirve. La victoria es del equipo, no solo de la táctica.",
+      "tone": "polémica"
+     }
+    ]
+   }
+  ],
+  "at": 1793976173841
+ },
+ {
+  "club": "Emelec",
+  "question": "¿Cómo calificaría la actuación de Kendry Hincapié en el partido?",
+  "answer": "Kendry mostró un gran nivel, su entrega y habilidades hicieron la diferencia hoy. Estamos contentos con su desempeño, pero siempre hay aspectos que mejorar.",
+  "effects": {
+   "team": 4,
+   "player": 7,
+   "fans": 3,
+   "board": 2,
+   "rival": false,
+   "headline": "Mathías: \"Kendry Hincapié hizo la diferencia con su despliegue en el campo\""
+  },
+  "at": 1793976183400
+ },
+ {
+  "club": "Emelec",
+  "question": "Emelec ha tenido un inicio impresionante en la liga, ¿cuál es su mensaje para los aficionados?",
+  "answer": "Estamos muy agradecidos por el apoyo incondicional. Este es solo el comienzo; nuestro objetivo es mantenernos en la cima y brindarles más alegrías.",
+  "effects": {
+   "team": 4,
+   "player": 0,
+   "fans": 4,
+   "board": 3,
+   "rival": false,
+   "headline": "El mensaje de gratitud de Mathías fortalece la unión entre Emelec y su fiel afición"
+  },
+  "at": 1793976186629
+ },
+ {
+  "club": "Emelec",
+  "question": "¿Qué cambios tácticos implementó en el partido que contribuyeron a la victoria sobre Técnico Universitario?",
+  "answer": "Optamos por un esquema más ofensivo que sorprendió al rival. La estrategia fue acertada, y el equipo respondió de manera brillante en el campo.",
+  "effects": {
+   "team": 4,
+   "player": 0,
+   "fans": 3,
+   "board": 4,
+   "rival": false,
+   "headline": "Emelec demuestra su fortaleza ofensiva en aplastante victoria contra Técnico Universitario"
+  },
+  "at": 1793976189385
+ },
+ {
+  "club": "Emelec",
+  "phase": "post",
+  "questions": [
+   {
+    "journalist": "Javier Pérez (Marca Ecuador)",
+    "q": "Entrenador, ¿qué análisis hace del rendimiento de Gonzalo Nápoli en el partido?",
+    "player": "Gonzalo Nápoli",
+    "answers": [
+     {
+      "t": "Gonzalo tuvo un rendimiento sólido, como siempre. Su capacidad para mantener la calma bajo presión es fundamental en estos partidos.",
+      "tone": "prudente"
+     },
+     {
+      "t": "Nápoli mostró por qué es considerado uno de nuestros mejores jugadores. No solo es clave en defensa, sino también a la hora de iniciar el juego ofensivo.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "Debo decir que, aunque cumplió, esperaba un poco más de él en el aspecto ofensivo. Debemos trabajar para que aporte más en ataque.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "María Andrade (El Telégrafo)",
+    "q": "¿Cuál es su estrategia para enfrentar nuevamente a Barcelona SC en la próxima jornada?",
+    "player": "",
+    "answers": [
+     {
+      "t": "Sabemos que Barcelona es un rival complicado, pero tenemos confianza en nuestro juego y en nuestra preparación para este tipo de encuentros.",
+      "tone": "prudente"
+     },
+     {
+      "t": "La clave será mantener la intensidad y crecer en cada partido. Si jugamos como lo hicimos hoy, podemos superar cualquier obstáculo.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "No podemos subestimar a Barcelona. Necesitamos ser más contundentes en ataque y fortalecer algunas áreas defensivas que todavía nos preocupan.",
+      "tone": "exigente"
+     }
+    ]
+   },
+   {
+    "journalist": "Carlos Reyes (Diario Expreso)",
+    "q": "Además de la victoria, ¿cómo siente la evolución de Ignacio Guerrico en el equipo?",
+    "player": "Ignacio Guerrico",
+    "answers": [
+     {
+      "t": "Ignacio ha sido un líder en la cancha. Su experiencia se refleja no solo en su juego, sino también en cómo guía a los más jóvenes.",
+      "tone": "cercana"
+     },
+     {
+      "t": "Por supuesto, su evolución es evidente. Ha tomado responsabilidades importantes y eso se traduce en resultados positivos para el equipo.",
+      "tone": "ambiciosa"
+     },
+     {
+      "t": "Si bien ha tenido buenos momentos, necesita mantener la consistencia. A veces se dispersa y debemos trabajar en eso.",
+      "tone": "exigente"
+     }
+    ]
+   }
+  ],
+  "at": 1793985909309
+ },
+ {
+  "club": "Emelec",
+  "question": "Entrenador, ¿qué análisis hace del rendimiento de Gonzalo Nápoli en el partido?",
+  "answer": "Gonzalo tuvo un rendimiento sólido, como siempre. Su capacidad para mantener la calma bajo presión es fundamental en estos partidos.",
+  "effects": {
+   "team": 3,
+   "player": 6,
+   "fans": 4,
+   "board": 2,
+   "rival": false,
+   "headline": "Mathías elogia la calma de Nápoli en la victoria ante Barcelona SC"
+  },
+  "at": 1793985917210
+ },
+ {
+  "club": "Emelec",
+  "question": "¿Cuál es su estrategia para enfrentar nuevamente a Barcelona SC en la próxima jornada?",
+  "answer": "Sabemos que Barcelona es un rival complicado, pero tenemos confianza en nuestro juego y en nuestra preparación para este tipo de encuentros.",
+  "effects": {
+   "team": 4,
+   "player": 0,
+   "fans": 4,
+   "board": 3,
+   "rival": false,
+   "headline": "Mathías confía en el juego de Emelec para superar a Barcelona SC en el próximo enfrentamiento"
+  },
+  "at": 1793985927100
+ },
+ {
+  "club": "Emelec",
+  "question": "Además de la victoria, ¿cómo siente la evolución de Ignacio Guerrico en el equipo?",
+  "answer": "Por supuesto, su evolución es evidente. Ha tomado responsabilidades importantes y eso se traduce en resultados positivos para el equipo.",
+  "effects": {
+   "team": 4,
+   "player": 8,
+   "fans": 5,
+   "board": 4,
+   "rival": false,
+   "headline": "Mathías elogia la evolución de Guerrico: 'Ha tomado responsabilidades importantes'"
+  },
+  "at": 1793985933291
+ }
+]

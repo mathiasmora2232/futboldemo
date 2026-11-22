@@ -67,31 +67,33 @@ function updateLanguageButtons() {
 }
 
 /**
+ * Traduce los textos de la pantalla de inicio sin tocar la estructura de los botones
+ */
+function updateMainMenuTexts() {
+  const setText = (selector, key) => {
+    const el = document.querySelector(selector);
+    if (el) el.textContent = i18n.t(key);
+  };
+  setText('#btn-new-game .mm-label', 'menu.newGame');
+  setText('#btn-load-game .mm-label', 'menu.loadGame');
+  setText('#btn-settings .mm-label', 'menu.settings');
+  setText('#btn-changelog .mm-label', 'menu.changelog');
+  setText('#mm-continue-label', 'menu.continue');
+  setText('#mm-tagline', 'menu.tagline');
+  setText('#mm-footer-text', 'menu.footer');
+  setText('[data-i18n-stat="clubs"]', 'menu.clubs');
+  setText('[data-i18n-stat="comps"]', 'menu.competitions');
+  setText('[data-i18n-stat="players"]', 'menu.players');
+  const season = document.getElementById('mm-season');
+  if (season) season.textContent = `${i18n.t('menu.season')} 2025/26`;
+}
+
+/**
  * Actualiza todos los textos de UI (called from language change)
  */
 function updateAllUITexts() {
-  // Botones del menú
-  const btnNewGame = document.getElementById('btn-new-game');
-  if (btnNewGame) btnNewGame.innerHTML = `<span>▶ ${i18n.t('menu.newGame')}</span>`;
-
-  const btnLoadGame = document.getElementById('btn-load-game');
-  if (btnLoadGame) btnLoadGame.innerHTML = `<span>📂 ${i18n.t('menu.loadGame')}</span>`;
-
-  const btnSettings = document.getElementById('btn-settings');
-  if (btnSettings) btnSettings.innerHTML = `<span>⚙ ${i18n.t('menu.settings')}</span>`;
-
-  const btnExit = document.getElementById('btn-exit');
-  if (btnExit) btnExit.innerHTML = `<span>🔴 ${i18n.t('menu.exit')}</span>`;
-
-  // Selección de ligas
-  const leagueTitle = document.getElementById('league-title');
-  if (leagueTitle) leagueTitle.textContent = i18n.t('league.selectLeagues');
-
-  const leagueSubtitle = document.getElementById('league-subtitle');
-  if (leagueSubtitle) leagueSubtitle.textContent = i18n.t('league.chooseCompetencies');
-
-  const btnConfirmLeagues = document.getElementById('btn-confirm-leagues');
-  if (btnConfirmLeagues) btnConfirmLeagues.textContent = `✓ ${i18n.t('league.confirm')}`;
+  // Menú principal
+  updateMainMenuTexts();
 
   console.log(`✅ UI actualizado a ${i18n.getLanguage().toUpperCase()}`);
 }

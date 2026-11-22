@@ -18,6 +18,7 @@
 47,ASO Chlef
 49,CA Batna
 51,Belouizdad
+52,CR Témouchent
 53,CS Constantine
 54,ESM Mostaganem
 55,ES Sétif
@@ -48,7 +49,7 @@
 102,Aldosivi
 103,All Boys
 104,Banfield
-105,CA Belgrano
+105,Belgrano
 106,Boca Juniors
 107,Deportivo Merlo
 108,Huracán
@@ -70,7 +71,7 @@
 126,Defensa y Justicia
 127,Estudiantes (LP)
 128,Ferro Carril Oeste
-129,Gimnasia (JU)
+129,Gimnasia (J)
 130,Gimnasia (LP)
 131,Godoy Cruz
 132,Atlanta
@@ -87,9 +88,10 @@
 144,Vélez Sarsfield
 145,Ararat-Armenia
 151,Gandzasar
+154,MIKA
 156,Pyunik
 158,Shirak
-171,Adelaide
+171,Adelaide United
 172,C. Coast Mariners
 173,W. Sydney Wanderers
 174,Melbourne Victory
@@ -100,8 +102,9 @@
 179,Sydney
 180,Wellington Phoenix
 182,Leoben
-189,Salzburg
+189,RB Salzburg
 190,Liefering
+191,Wacker Innsbruck
 192,Admira
 193,Austria Vienna
 195,First Vienna
@@ -112,10 +115,10 @@
 203,Rapid Wien
 204,Sturm Graz
 205,St. Pölten
-209,Ried
+209,SV Ried
 211,Hartberg
 212,Blau-Weiß
-216,Qarabag
+216,Qarabağ
 217,Karvan
 221,Qäbälä
 223,Sumgayit
@@ -172,7 +175,7 @@
 312,Zulte Waregem
 313,Charleroi
 314,Lokeren
-315,Standard Liège
+315,Standard Liège
 316,KAS Eupen
 317,Union Saint-Gilloise
 321,Westerlo
@@ -180,8 +183,8 @@
 336,Aurora
 337,Blooming
 338,Bolívar
-339,Nacional Potosi
-340,San José
+339,Nacional Potosí
+340,GV San José
 343,Oriente Petrolero
 345,Real Potosí
 346,The Strongest
@@ -228,6 +231,7 @@
 428,Corinthians
 429,Santa Cruz
 431,Santos
+432,Gama
 433,Sport Recife
 435,São Paulo
 436,Vasco da Gama
@@ -240,6 +244,7 @@
 446,Ludogorets
 447,CSKA Sofia
 450,Cherno More
+451,Chernomorets Balchik
 452,Chernomorets Burgas
 453,Dunav
 454,Marek Dupnitsa
@@ -247,6 +252,7 @@
 460,Botev Vratsa
 461,Lokomotiv Plovdiv
 462,Lokomotiv Sofia
+464,Lyubimetz
 467,Minyor Pernik
 471,Montana
 472,Nesebar
@@ -257,20 +263,20 @@
 481,Svoge
 490,Inter Toronto
 491,London City
-494,CF Montreal
+494,CF Montréal
 503,Vancouver WC
 504,Victoria
 505,Dep. Antofagasta
 506,Audax Italiano
 507,Cobresal
 508,Ñublense
-509,Rangers
+509,Rangers de Talca
 510,Cobreloa
 511,Colo Colo
-512,Coquimbo
+512,Coquimbo Unido
 513,Curicó Unido
 515,Copiapó
-516,La Serena
+516,Dep. La Serena
 517,Magallanes
 518,Temuco
 519,Everton
@@ -282,7 +288,7 @@
 525,Palestino
 526,San Marcos
 527,Puerto Montt
-528,San Luis
+528,San Luis Quillota
 529,Santiago Morning
 530,Santiago Wanderers
 531,Univ. Católica
@@ -300,12 +306,12 @@
 560,Shanghai Shenhua
 568,Yanbian Longding
 570,América de Cali
-571,Atlético Huila
+571,Indep. Yumbo
 572,Real Cartagena
 573,Junior
 574,Atlético Nacional
 575,Boyacá Chicó
-576,Internacional Bogotá
+576,Inter Bogotá
 577,Millonarios
 579,Deportes Quindío
 580,Deportes Tolima
@@ -328,6 +334,7 @@
 602,Dinamo Zagreb
 603,Šibenik
 604,Rijeka
+606,Segesta
 607,Hajduk Split
 609,Istra 1961
 611,Lokomotiva
@@ -345,16 +352,17 @@
 639,Akritas Chloraka
 643,Anorthosis
 644,Apollon Limassol
+649,Doxa
 650,EN Paralimni
 652,Ermis Aradippou
 653,Ethnikos
 656,MEAP Nisou
 657,Nea Salamina
-658,Olympiakos Nic.
+658,Olympiakos Nicosia
 660,Omonia Aradippou
 661,Omonia Nicosia
 663,PAEEK
-664,Brno
+664,Zbrojovka Brno
 665,Slovácko
 666,Příbram
 667,Karvina
@@ -366,7 +374,7 @@
 673,Varnsdorf
 674,Dukla
 676,Hlučín
-678,Jablonec
+678,FK Jablonec
 679,Mladá Boleslav
 680,Teplice
 681,Vlasim
@@ -420,7 +428,8 @@
 769,Imbabura
 770,Emelec
 772,Manta
-773,Cuenca
+773,Dep. Cuenca
+774,Dep. Quito
 775,LDU Quito
 776,Moqaouloun
 777,El-Entag
@@ -437,7 +446,7 @@
 789,El Gaish
 790,El Gouna
 791,Zamalek
-792,Metapán
+792,Isidro Metapán
 793,Alianza
 794,Atlético Balboa
 797,FAS
@@ -463,10 +472,10 @@
 821,Blackpool
 822,Blyth Spartans
 823,Bognor Regis
-824,Bolton
+824,Bolton Wanderers
 825,Boston
 826,Brackley
-827,Bradford
+827,Bradford City
 828,Braintree
 829,Brentford
 830,Brighton & Hove
@@ -479,7 +488,7 @@
 840,Cambridge Utd
 841,Cardiff City
 842,Carlisle
-843,Charlton
+843,Charlton Athletic
 844,Chelmsford
 845,Chelsea
 846,Cheltenham
@@ -494,7 +503,7 @@
 857,Dag and Red
 858,Darlington
 859,Derby County
-860,Doncaster
+860,Doncaster Rovers
 862,Dover
 864,Eastbourne Boro
 865,Eastleigh
@@ -513,6 +522,7 @@
 886,Hampton & Richmond
 887,Harrogate
 889,Hartlepool
+892,Hednesford
 893,Hemel Hempstead
 895,Hereford
 898,Horsham
@@ -526,14 +536,14 @@
 909,Leeds United
 910,Leicester City
 913,Leyton Orient
-914,Lincoln
+914,Lincoln City
 915,Liverpool
-916,Luton
+916,Luton Town
 917,Macclesfield
 918,Maidenhead
 919,Manchester City
 920,Manchester United
-921,Mansfield
+921,Mansfield Town
 922,Margate
 924,Middlesbrough
 925,Millwall
@@ -545,7 +555,7 @@
 932,Norwich City
 933,Nottingham Forest
 934,Notts County
-936,Oldham
+936,Oldham Athletic
 937,Oxford City
 938,Oxford United
 939,Peterborough Utd
@@ -556,10 +566,10 @@
 944,Queens Park Rangers
 946,Reading
 948,Rochdale
-949,Rotherham
+949,Rotherham United
 951,Salisbury
 952,Scarborough
-953,Scunthorpe
+953,Scunthorpe United
 954,Sheffield United
 955,Sheffield Wednesday
 956,Shrewsbury
@@ -571,12 +581,12 @@
 962,St Albans
 966,Tonbridge
 967,Stevenage
-968,Stockport
+968,Stockport County
 969,Stoke City
 970,Sunderland
 971,Sutton United
 972,Swansea City
-973,Swindon
+973,Swindon Town
 974,Tamworth
 975,Truro
 976,Torquay
@@ -585,15 +595,15 @@
 979,Spennymoor
 980,Walsall
 981,Watford
-983,West Bromwich Albion
+983,West Bromwich
 984,West Ham United
 986,Weymouth
-987,Wigan
+987,Wigan Athletic
 989,Woking
 990,Wolverhampton
 993,Worksop
 994,Wrexham
-995,Wycombe
+995,Wycombe Wanderers
 996,Yeovil
 999,Elva
 1000,Flora
@@ -612,13 +622,15 @@
 1033,Pelister
 1034,Pobeda
 1035,Rabotnički
+1036,Skopje
 1046,KF Shkëndija
 1047,Sileks
 1048,Shkupi
 1051,Vardar Skopje
 1056,B36
+1059,B68
 1064,HB
-1066,KÍ
+1066,KÍ Klaksvík
 1070,NSÍ
 1078,Víkingur Gøta
 1081,ÍF
@@ -626,6 +638,7 @@
 1086,Haka
 1087,Honka
 1089,Inter Turku
+1091,Lahti
 1093,Jaro
 1096,HJK Helsinki
 1097,SJK Seinäjoki
@@ -633,6 +646,7 @@
 1102,KPV Kokkola
 1103,KuPS
 1109,Gnistan
+1113,TPS
 1114,VPS Vaasa
 1115,HIFK Helsinki
 1116,Ajaccio
@@ -688,7 +702,7 @@
 1171,Colmar
 1172,Toulon
 1173,Brest
-1174,Stade Lavallois
+1174,Laval
 1175,Rennes
 1176,Reims
 1177,Athlético Marseille
@@ -726,7 +740,7 @@
 1222,Dynamo Dresden
 1223,Eint. Braunschweig
 1224,Eintracht Frankfurt
-1225,Energie
+1225,Energie Cottbus
 1226,Erzgebirge Aue
 1227,Augsburg
 1228,Ingolstadt
@@ -734,23 +748,23 @@
 1232,St. Pauli
 1236,Fortuna Düsseldorf
 1238,Hamburg
-1240,Hannover
+1240,Hannover 96
 1241,Hansa Rostock
 1242,Hertha BSC
 1244,Holstein Kiel
-1246,Karlsruhe
-1247,Munster
+1246,Karlsruher
+1247,Preußen Münster
 1250,MSV Duisburg
 1253,Rot-Weiss Essen
 1255,Freiburg
 1256,Paderborn
 1258,Verl
 1259,Jahn Regensburg
-1262,Darmstadt
+1262,Darmstadt 98
 1264,Elversberg
 1265,Sandhausen
 1266,Waldhof Mannheim
-1267,Wiesbaden
+1267,Wehen Wiesbaden
 1268,Werder Bremen
 1269,Heidenheim
 1271,Greuther Fürth
@@ -770,6 +784,7 @@
 1302,Agrotikos Asteras
 1304,Aiolikos
 1308,Anagennisi Karditsa
+1309,Apollon Kalamarias
 1310,Aris
 1312,AO Kavala
 1313,Atromitos
@@ -806,6 +821,7 @@
 1370,Veria
 1373,Malacateco
 1374,Marquense
+1375,Suchitepéquez
 1377,Comunicaciones
 1378,Municipal
 1379,Xinabajul
@@ -820,7 +836,7 @@
 1392,Real España
 1396,Eastern SC
 1401,HK Rangers
-1402,Kitchee SC
+1402,Kitchee
 1407,Tai Po
 1411,Siófok
 1416,Honvéd
@@ -883,6 +899,7 @@
 1542,H. Ramat-Gan
 1543,Hapoel Tel Aviv
 1546,H. Ramat HaSharon
+1547,M. Ahi Nazareth
 1550,Maccabi Haifa
 1554,M. Kafr Kanna
 1555,M. Netanya
@@ -894,12 +911,12 @@
 1564,Mantova
 1566,Milan
 1570,Reggiana
-1571,AC Carpi
+1571,Carpi
 1572,Siena
 1573,Fiorentina
 1574,Bari
 1575,Cittadella
-1576,US Livorno
+1576,Livorno
 1577,Lucchese
 1578,Roma
 1579,Spezia
@@ -933,14 +950,16 @@
 1612,Reggina
 1613,Rimini
 1614,Trapani
-1615,Ferrara Calcio
+1615,Ferrara
 1616,Latina
 1617,Juve Stabia
 1618,Lazio
+1619,Barletta Calcio
 1620,Sambenedettese
 1622,Napoli
 1624,Salernitana
 1625,Sorrento
+1626,Taranto
 1628,Torino
 1629,Siracusa
 1630,AlbinoLeffe
@@ -955,24 +974,24 @@
 1640,Sassuolo
 1641,Triestina
 1642,Udinese
-1643,LR Vicenza
-1660,Albirex
+1643,Vicenza
+1660,Albirex Niigata
 1661,Avispa Fukuoka
 1662,Cerezo Osaka
-1663,Consadole
+1663,Consadole Sapporo
 1664,Ehime FC
 1667,FC Tokyo
 1668,Fagiano Okayama
 1669,Gainare Tottori
 1670,Gamba Osaka
-1672,JEF Utd.
+1672,JEF United Chiba
 1673,Júbilo Iwata
 1674,Kashima Antlers
 1675,Kashiwa Reysol
 1677,Kawasaki Frontale
 1678,Kyoto Sanga
-1679,Mito Hollyhock
-1680,Montedio
+1679,Mito HollyHock
+1680,Montedio Yamagata
 1681,Nagoya Grampus
 1682,Kitakyushu
 1683,Oita Trinita
@@ -980,7 +999,7 @@
 1685,Roasso Kumamoto
 1687,Sagan Tosu
 1690,Sanfrecce Hiroshima
-1691,Shimizu Pulse
+1691,Shimizu S-Pulse
 1692,Shonan Bellmare
 1697,Tokushima Vortis
 1698,Tokyo Verdy
@@ -989,22 +1008,23 @@
 1701,Ventforet Kofu
 1702,Vissel Kobe
 1704,Yokohama FM
-1705,Yokohama FC
+1705,Yokohama
 1706,Aktobe
 1707,Taraz
 1708,Astana
 1709,FC Atyrau
 1710,Ekibastuz
+1713,Irtysh Pavlodar
 1715,Kaisar Kyzylorda
 1717,Ordabasy Shymkent
 1718,Shakhter Karaganda
 1719,Tobol Kostanay
 1720,Kyzylzhar
 1721,Zhetysu
-1722,Busan I Park
+1722,Busan IPark
 1724,Daegu
-1725,Daejeon Hana Ctz
-1726,FC Seoul
+1725,Daejeon Hana Citizen
+1726,Seoul
 1728,Gyeongnam
 1729,Incheon United
 1730,Jeju SK
@@ -1012,7 +1032,7 @@
 1732,Pohang Steelers
 1733,Seongnam
 1734,Gangwon
-1735,Suwon SB
+1735,Suwon Samsung
 1736,Ulsan HD
 1739,Auda
 1741,RFS
@@ -1046,8 +1066,10 @@
 1834,Selangor
 1837,Terengganu
 1840,Birkirkara FC
+1842,Floriana
 1843,Hamrun Spartans
 1844,Paola Hibernians
+1846,Marsaxlokk
 1848,Mosta FC
 1856,Sliema Wanderers
 1857,St. Andrews
@@ -1063,7 +1085,7 @@
 1873,Tigres UANL
 1874,Necaxa
 1875,Santos Laguna
-1876,Pumas de la UNAM
+1876,Pumas UNAM
 1877,Toluca
 1878,Puebla
 1879,Atlético San Luis
@@ -1072,11 +1094,14 @@
 1889,Milsami
 1893,Sheriff
 1895,Zimbru
+1899,Bokelj
 1901,Buducnost
 1903,Dečić
 1911,Jezero
+1916,Mornar
 1921,Sutjeska Nikšić
 1924,Zeta
+1927,Petrovac
 1928,Wydad Fes
 1929,Y. Berrechid
 1930,Chabab Houara
@@ -1115,18 +1140,18 @@
 1966,De Graafschap
 1967,Den Bosch
 1968,Dordrecht
-1969,FC Eindhoven
+1969,Eindhoven
 1970,Emmen
 1971,Groningen
 1972,Lisse
-1973,Almere
+1973,Almere City
 1974,Twente
 1975,Utrecht
 1976,Volendam
 1977,PEC Zwolle
 1978,Feyenoord
 1979,Fortuna Sittard
-1980,GA Eagles
+1980,Go Ahead Eagles
 1983,Helmond Sport
 1984,Heracles Almelo
 1985,Ijsselmeervogels
@@ -1136,13 +1161,13 @@
 1989,NEC Nijmegen
 1990,PSV
 1992,RKC Waalwijk
-1993,Roda JC
+1993,Roda
 1994,Excelsior
 1995,Cambuur
 1996,Heerenveen
 1997,Spakenburg
 1998,Sparta Rotterdam
-1999,Oss
+1999,TOP Oss
 2000,Telstar
 2003,VVV-Venlo
 2004,Vitesse
@@ -1151,6 +1176,7 @@
 2055,Cliftonville
 2057,Coleraine
 2059,Crusaders
+2065,Dungannon
 2069,Glentoran
 2075,Larne
 2077,Linfield
@@ -1186,13 +1212,13 @@
 2126,Vålerenga
 2127,Alianza
 2130,Plaza Amador
-2131,Sporting
+2131,Sporting SM
 2132,Árabe Unido
 2134,Chorrillo
 2135,San Francisco
 2136,Tauro
-2137,G. Caballero JLM
-2138,2 de Mayo (PJC)
+2137,General Caballero
+2138,2 de Mayo
 2139,3 de Febrero
 2140,Cerro Porteño
 2141,Independiente (CG)
@@ -1203,7 +1229,7 @@
 2147,Sol de América
 2148,Olimpia
 2150,Sportivo Luqueño
-2151,Trinidense
+2151,Sportivo Trinidense
 2152,Tacuary
 2156,Colegio Comercio
 2158,Alianza Lima
@@ -1211,21 +1237,22 @@
 2165,Carlos A. Mannucci
 2168,Atlético Grau
 2169,Alianza Atlético
-2173,Coopsol
+2173,Deportivo Coopsol
 2174,Sport Huancayo
 2178,Deportivo Municipal
-2181,FBC Melgar
+2181,Melgar
 2185,Juan Aurich
 2188,León de Huánuco
 2192,Sport Boys
 2193,Sport Áncash
 2194,Sporting Cristal
 2195,Racing Huamachuco
-2197,CD UCV
+2197,Univ. César Vallejo
 2199,CD USMP
-2200,Club UTC
+2200,UTC
 2201,Universitario
 2203,Unión Comercio
+2204,Minas
 2208,ŁKS Łódź
 2214,Arka Gdynia
 2219,Chrobry
@@ -1239,6 +1266,7 @@
 2240,Jag. Białystok
 2241,Bruk-Bet Termalica
 2244,Puszcza N.
+2250,Olimpia Grudziądz
 2251,Korona Kielce
 2256,Lech Poznań
 2257,Lechia Gdańsk
@@ -1253,7 +1281,7 @@
 2281,Polonia B.
 2283,Polonia Warszawa
 2285,Radomiak
-2286,R. Częstochowa
+2286,Raków Częstochowa
 2288,Resovia
 2291,Ruch Chorzów
 2296,Stal Głowno
@@ -1309,7 +1337,7 @@
 2392,Al-Sailiya
 2393,Al-Duhail
 2394,Al-Shamal
-2395,Al-Wakra
+2395,Al-Wakrah
 2396,Qatar SC
 2397,Umm-Salal
 2398,Athlone
@@ -1331,11 +1359,13 @@
 2430,Olimpia Satu Mare
 2431,UTA Arad
 2436,CFR Cluj
+2437,SS Poli Timişoara
 2438,Aerostar Bacău
 2440,Concordia Chiajna
 2443,Slobozia
 2447,Focşani
 2448,Astra
+2449,Râmnicu Vâlcea
 2450,Ceahlăul
 2451,Suceava
 2453,Mioveni
@@ -1362,6 +1392,7 @@
 2507,Krasnodar
 2508,Rostov
 2514,Lokomotiv Moscow
+2523,Rubin Kazan
 2530,Spartak Moscow
 2540,Zenit
 2551,Juvenes
@@ -1380,7 +1411,7 @@
 2564,San Giovanni
 2565,Virtus
 2566,Abha
-2567,Al-Hazm
+2567,Al-Hazem
 2568,Al-Ahli
 2569,Al-Ettifaq
 2570,Al-Hilal
@@ -1391,7 +1422,7 @@
 2575,Al-Raed
 2576,Al-Riyadh
 2577,Al-Shabab
-2578,Al-Taawon
+2578,Al-Taawoun
 2579,Al-Wehda
 2580,Al-Fateh
 2582,Aberdeen
@@ -1399,17 +1430,17 @@
 2585,Alloa Athletic
 2586,Annan
 2587,Arbroath
-2588,Ayr Utd
+2588,Ayr United
 2594,Celtic
 2595,Clyde
 2596,Cove Rangers
 2601,Dumbarton
 2602,Dundee
-2603,Dundee Utd
+2603,Dundee United
 2604,Dunfermline
 2608,Falkirk
 2611,Greenock Morton
-2613,Hamilton Acd
+2613,Hamilton Academical
 2614,Hearts
 2616,Hibernian
 2618,Inverness CT
@@ -1425,6 +1456,7 @@
 2636,Ross County
 2637,St. Johnstone
 2638,St. Mirren
+2639,Stenhousemuir
 2640,Stirling Albion
 2645,Železničar
 2646,Čukarički
@@ -1442,6 +1474,7 @@
 2675,Sloboda Užice
 2677,Sloven Ruma
 2678,Smederevo
+2681,Teleoptik
 2682,Voždovac
 2683,Zemun
 2688,Metalac
@@ -1450,10 +1483,11 @@
 2696,Partizan
 2698,Radnički Niš
 2699,Radnički Obrenovac
+2700,Radnički Pirot
 2704,Spartak Subotica
 2705,Vlasina
 2706,Vojvodina
-2708,Albirex
+2708,Albirex Jurong
 2709,Balestier
 2710,Geylang
 2718,Tampines
@@ -1510,6 +1544,7 @@
 2837,Som Maresme
 2838,Barakaldo
 2839,Barça Atlètic
+2840,La Unión
 2842,Burgos
 2843,Badajoz
 2844,Osasuna
@@ -1551,10 +1586,13 @@
 2892,UD Logroñés
 2896,UD Melilla
 2898,Málaga
+2899,Mallorca B
 2901,Orihuela
-2902,Reus FC Reddis
+2902,Reus Reddis
+2904,Peña Sport
 2906,Ponferradina
 2907,Pontevedra
+2908,CS Puertollano
 2909,Espanyol
 2910,Espanyol B
 2911,Mallorca
@@ -1568,6 +1606,7 @@
 2920,Real Jaén
 2921,Real Madrid
 2923,Real Murcia
+2924,Murcia Imperial
 2925,Real Oviedo
 2926,Real Sociedad
 2927,Real Sociedad B
@@ -1579,7 +1618,7 @@
 2935,Amorebieta
 2936,Eibar
 2937,Huesca
-2939,UD Ibiza
+2939,Ibiza
 2942,Sevilla Atlético
 2943,Sevilla
 2944,Talavera
@@ -1588,6 +1627,7 @@
 2947,Almería
 2948,Almería B
 2951,Las Palmas
+2952,Las Palmas Atl.
 2953,Marbella
 2955,Salamanca
 2959,Lleida CF
@@ -1625,6 +1665,7 @@
 3024,Jönköping
 3025,Kalmar
 3029,Landskrona
+3033,Ljungskile
 3034,Lunds BK
 3036,Malmö
 3037,Mjällby
@@ -1658,7 +1699,7 @@
 3085,Vaduz
 3086,Wil
 3087,Winterthur
-3089,FC Zürich
+3089,Zürich
 3090,Grasshopper
 3092,NE Xamax
 3093,Cham
@@ -1668,6 +1709,7 @@
 3097,St. Gallen
 3099,Yverdon
 3110,AS Marsa
+3111,Hammam-Lif
 3112,Sfaxien
 3113,Club Africain
 3114,CA Bizertin
@@ -1727,31 +1769,31 @@
 3224,Chornomorets
 3225,Desna
 3230,Dynamo Kyiv
-3237,SC Poltava
+3237,Poltava
 3238,Prykarpattya
 3242,Hirnyk-Sport
 3243,Mariupol
 3245,Karpaty Lviv
 3249,Kremin
 3251,Kryvbas
-3253,Metalist 1925 K
+3253,Kharkiv
 3255,Metalurh Z.
 3258,Nyva Ternopil
 3259,Nyva Vinnytsia
-3260,Obolon
+3260,Obolon Kyiv
 3262,Olimpik Donetsk
-3264,Oleksandria
+3264,Oleksandriya
 3266,Podillya-Khmelnytskyi
 3268,Shakhtar Donetsk
 3273,Tavriya
-3275,Veres
+3275,Veres Rivne
 3277,Vorskla
 3281,Zorya
 3282,Ajman
 3283,Shabab Al-Ahli
 3284,Al-Ain
 3285,Al-Jazira
-3286,Al-Naasr
+3286,Al-Nasr
 3289,Al-Wahda
 3290,Al-Wasl
 3291,Al-Dhafra
@@ -1762,30 +1804,30 @@
 3299,San Antonio
 3300,New York City
 3301,North Carolina
-3302,Charleston
+3302,Charleston Battery
 3303,Charlotte
 3304,Chicago Fire
 3305,Orange County
 3306,Colorado Rapids
 3307,Columbus Crew
 3309,D.C. United
-3310,FC Dallas
+3310,Dallas
 3312,Houston Dynamo
 3313,Kansas City
 3314,LA Galaxy
 3315,Inter Miami II
-3316,Minnesota Utd
-3317,New England
+3316,Minnesota United
+3317,NE Revolution
 3318,New York RB
 3319,Pittsburgh River
 3320,Portland Timbers
 3321,Atlanta United
 3322,Real Salt Lake
 3323,Richmond Kickers
-3325,San Jose
+3325,SJ Earthquakes
 3326,Seattle Sounders
 3327,Toronto FC
-3328,Tampa Bay
+3328,Tampa Bay Rowdies
 3330,Bella Vista
 3331,CA Cerro
 3332,Peñarol
@@ -1796,11 +1838,11 @@
 3337,Danubio
 3338,Defensor Sporting
 3340,Liverpool
-3341,Wanderers
+3341,Montevideo Wanderers
 3342,Racing Montevideo
 3343,Rampla Jnrs
 3344,Rentistas
-3345,Fenix
+3345,Fénix
 3346,Bunyodkor
 3347,Pakhtakor Tashkent
 3349,Buxoro
@@ -1818,9 +1860,9 @@
 3364,Carabobo
 3365,Caracas
 3367,Dep. Miranda
-3368,Dep. Táchira
-3369,Deportivo La Guaira
-3370,Estud. Mérida
+3368,Deportivo Táchira
+3369,Dep. La Guaira
+3370,Estudiantes Mérida
 3371,Deportivo Lara
 3372,Upata FC
 3373,Mineros de Guayana
@@ -1830,6 +1872,7 @@
 3378,Zamora
 3379,Zulia
 3383,Airbus UK
+3384,Ammanford
 3385,Bala
 3387,Barry Town
 3392,Pen-y-Bont
@@ -1838,13 +1881,14 @@
 3402,Connah's Quay
 3408,Flint Town Utd
 3415,Haverfordwest
+3418,Llandudno
 3420,Llanelli
 3429,Newtown
 3436,Prestatyn
 3439,Ruthin
 3444,Boreham Wood
 3445,Dartford
-3446,Philadelphia
+3446,Philadelphia Union
 3447,Dessel
 3466,Tijuana
 3469,Esteghlal
@@ -1870,6 +1914,7 @@
 3503,Sriwijaya
 3504,Aduana
 3505,Asante Kotoko
+3506,Ashanti Gold
 3507,B. Chelsea
 3511,Heart of Lions
 3512,Hearts of Oak
@@ -1882,6 +1927,7 @@
 3525,Petro de Luanda
 3526,Interclube
 3527,1º de Agosto
+3528,Caála
 3530,Sagrada
 3532,Progresso
 3533,Bravos
@@ -1912,15 +1958,18 @@
 3613,Ocean Boys
 3614,Zamfara
 3615,Plateau United
+3618,Al-Ahli
 3620,Pikine
 3643,Virtus Entella
 3645,Lecco
 3648,Pro Patria
 3649,Renate
+3654,Treviso
 3660,Catanzaro
 3679,Austin
 3685,Lida
 3691,Zakakiou
+3694,Billericay
 3702,Tondela
 3704,Utsikten
 3712,Horn
@@ -1945,10 +1994,12 @@
 3754,Pro Vercelli
 3755,León
 3756,Celaya
+3757,Cruz Azul Hidalgo
 3758,Dorados
 3760,Irapuato
 3761,La Piedad
 3766,Correcaminos
+3768,Piratas
 3769,Viktoria Sumy
 3770,Apollon Smyrni
 3779,Südtirol
@@ -1962,6 +2013,7 @@
 3835,Chonburi
 3840,Chainat
 3841,Chiangrai United
+3842,Sisaket
 3843,Muangthong
 3848,Thai Port
 3851,Songkhla
@@ -1969,14 +2021,14 @@
 3853,Sporting Cabinda
 3856,Saoura
 3857,Matsumoto
-3858,Machida
+3858,Machida Zelvia
 3861,Changwon
 3862,Cheonan City
 3864,Gyeongju
-3866,Gimhae City
+3866,Gimhae
 3868,Daejeon Korail
-3870,Suwon FC
-3872,Yongin City
+3870,Suwon
+3872,Yongin
 3874,Ansan Greeners
 3875,C. Tonglianglong
 3878,Persebaya Surabaya
@@ -1996,24 +2048,31 @@
 3906,Jorge Wilstermann
 3908,Joinville
 3909,CRB
+3911,América-RJ
 3912,Barnechea
 3913,Patriotas
 3914,Deportivo Pasto
-3915,Técnico Univ
+3915,Técnico Univ.
 3916,Macará
 3918,Los Caimanes
 3919,Pacífico
 3922,Central Español
 3923,Juventud
+3924,Huracán
 3926,Portuguesa
 3930,Carmelita
 3934,Real Sociedad
+3954,Gaborone
+3957,Mochudi Centre
 3961,Police XI
+3962,TAFIC
 3963,Township Rollers
+3968,AFC Leopards
 3970,Gor Mahia
 3972,KCB SC
 3981,Tusker FC
 3982,Ulinzi Stars
+3984,Bandari
 4000,Coastal Union
 4005,Mtibwa Sugar
 4008,Simba SC
@@ -2041,13 +2100,19 @@
 4045,Kristiansund
 4047,Ordino
 4049,Phoenix Rising
+4052,AS Bamako
 4055,CO Bamako
 4056,Réal Bamako
 4060,Djoliba
+4064,Onze Créaturs
 4065,Stade Malien
+4066,USFAS Bamako
 4067,Forest Rangers
+4069,Kabwe Warriors
 4074,NAPSA Stars
 4076,Nkana
+4078,Power Dynamos
+4079,Red Arrows
 4082,ZESCO United
 4083,Green Eagles
 4088,Alashkert
@@ -2063,12 +2128,13 @@
 4106,RB Leipzig
 4108,Dinamo-Auto
 4111,Dunkerque
-4116,V-Varen
+4115,H. Afula
+4116,V-Varen Nagasaki
 4117,Jong Ajax
 4121,Hoogstraten
 4122,Villa San Carlos
 4123,Brown (A)
-4126,Bucheon FC
+4126,Bucheon
 4127,Anyang
 4128,Huila
 4129,Porcelana
@@ -2076,6 +2142,7 @@
 4136,Bra
 4142,Torres
 4148,Digenis Oroklinis
+4149,Karmiotissa
 4154,Fostiras
 4155,Episkopis
 4156,Chania
@@ -2088,7 +2155,7 @@
 4184,Guadalupe
 4189,Arbaa
 4190,Chaouia
-4192,Alianza FC
+4192,Alianza Valledupar
 4196,Jong PSV
 4198,Deportivo Capiatá
 4199,Univ. Católica
@@ -2098,16 +2165,19 @@
 4227,Alamal Atbara
 4229,Sacramento Rep
 4231,Indy Eleven
+4233,NY Cosmos
 4234,Ilves
 4239,Glacis United
 4240,Europa FC
 4241,Lions Gibraltar
 4242,Lynx FC
+4243,Manchester 62
 4244,Lincoln Red Imps
 4245,St. Joseph's
 4253,Benfica Lubango
 4254,Uige
 4255,Loko Gomel
+4257,Altay Oskemen
 4268,Air Force
 4271,Nakhon Ratchasima
 4272,Al-Shahaniya
@@ -2117,7 +2187,7 @@
 4289,Bayelsa United
 4290,Nasarawa United
 4291,Araz PFK
-4292,CD Dragón
+4292,Inter FA
 4293,Luverdense
 4294,Sampaio Corrêa
 4300,Comerciantes Unidos
@@ -2138,15 +2208,19 @@
 4335,AFC Fylde
 4336,Chorley
 4341,Iberia
+4342,Mondorf-les-Bains
 4345,Honduras Progreso
+4346,Bul
 4357,URA
 4359,Villa
 4361,Vipers
 4370,Sozopol
 4371,Lokomotiv Mezdra
+4372,Fortuna Köln
 4375,LASK
 4377,Guastatoya
 4378,Ironi Tiberias
+4379,M. Kiryat Gat
 4380,Shukura
 4384,Voluntari
 4389,Enosi Ermionidas
@@ -2170,6 +2244,7 @@
 4456,Giana Erminio
 4463,Casertana
 4464,Cosenza
+4467,Savoia
 4468,Kolín
 4469,Pardubice
 4470,Táborsko
@@ -2183,6 +2258,7 @@
 4487,Yugo Socuéllamos
 4490,Compostela
 4494,Mold Alexandra
+4951,Ilicitano
 4954,Stal Mielec
 4958,Chennaiyin
 4959,Delhi
@@ -2190,19 +2266,20 @@
 4961,Kerala United
 4962,Mumbai City
 4963,NorthEast United
-4970,FC Tulsa
+4969,Jacksonville
+4970,Tulsa
 4971,Switchbacks
 4972,Louisville City
 4975,Real Monarchs
 4982,Becamex
-4985,Dong Thap
+4985,Aurora Saigon
 4986,Hanoi FC
 4987,Hai Phong
 4988,Hoang Anh Gia Lai
 4990,Khatoco Khanh Hoa
 4991,SHB Da Nang
 4992,Song Lam Nghe An
-4994,Dong A Thanh Hoa
+4994,Thanh Hoa
 4997,Jerv
 4999,Åsane
 5000,Eskilsminne
@@ -2215,6 +2292,7 @@
 5019,Ratchaburi
 5021,Curzon Ashton
 5022,Maidstone United
+5023,Strassen
 5026,Austria Salzburg
 5027,H. Jerusalem
 5031,Jwaneng Galaxy
@@ -2223,9 +2301,9 @@
 5035,Petrocub
 5036,Cimarrones Sonora
 5045,Jaguares Córdoba
-5046,Internacional FC
+5046,Inter Palmira
 5047,Aucas
-5049,Santaní
+5049,Deportivo Santaní
 5050,Sport. San Lorenzo
 5051,Villa Española
 5052,Oriental
@@ -2238,7 +2316,7 @@
 5073,Belfort
 5075,Les Herbiers
 5076,Zweigen Kanazawa
-5078,Würzburger
+5078,Würzburger Kickers
 5084,Skalica
 5085,Okzhetpes
 5086,Kokand-1912
@@ -2254,18 +2332,19 @@
 5112,Villa Dálmine
 5113,Atlético Paraná
 5114,Los Andes
-5115,Gimnasia y Esgrima (M)
+5115,Gimnasia (M)
 5116,Olympique Marrakesh
-5118,FC Iberia 1999
+5118,Iberia 1999
 5121,Arezzo
 5125,Fidelis Andria
+5126,Hilal Al-Sahil
 5128,Hilal El Obeid
 5131,Lokomotiv GO
 5133,Ludogorets II
 5134,Juventud Unida
 5135,C. Córdoba SdE
 5137,Estudiantes (SL)
-5140,Olimpia Zambrów
+5140,Zawisza Bydgoszcz
 5145,Pafos
 5150,Aizawl
 5153,Aswan
@@ -2277,12 +2356,13 @@
 5170,Linares Deportivo
 5172,Mensajero
 5173,Mérida AD
+5176,Holywell Town
 5178,Bali United
 5179,Panelefsiniakos
 5184,KFUM Oslo
 5185,Raufoss
-5188,Miami FC
-5192,FC Cincinnati
+5188,Miami
+5192,Cincinnati
 5197,Salford City
 5202,4 de Abril
 5204,Edinburgh City
@@ -2293,7 +2373,7 @@
 5214,Dep. Valdivia
 5215,Londrina
 5220,Cantolao
-5223,Los Chankas CYC
+5223,Los Chankas
 5227,Ironi Nesher
 5232,River Plate Asunción
 5234,Fafe
@@ -2302,13 +2382,14 @@
 5242,Monopoli
 5244,AP Brera Strumica
 5247,Ikorodu United
-5251,Tampico Madero
+5251,Jaiba Brava
 5254,GC Mascara
 5260,Meizhou Hakka
 5262,Mons Calpe
-5264,Antigua GFC
+5264,Antigua
 5268,Ungheni
 5269,Magesi
+5271,Hatta
 5272,Ümraniyespor
 5274,Bavois
 5276,Pau
@@ -2320,6 +2401,7 @@
 5288,Navalcarnero
 5291,Sepsi OSK
 5293,Afumati
+5298,Magpies
 5307,Flandria
 5308,Prostejov
 5316,Tanta
@@ -2333,8 +2415,10 @@
 5339,Inhulets Petrove
 5341,Atlántico
 5343,Vega Real
-5345,Cibao
-5348,Delfines de Este
+5345,Cibao FC
+5346,Pantoja
+5348,Delfines del Este
+5349,Moca
 5350,Universidad O&M
 5353,Kafr Al-Sheikh
 5355,El Minya
@@ -2360,6 +2444,7 @@
 5422,Kaya
 5423,Loyola
 5424,Stallion Laguna
+5425,Nordic United
 5431,Strumska Slava
 5434,Grecia
 5443,Struga
@@ -2375,7 +2460,7 @@
 5476,Aguilas-UMak
 5478,Hermannstadt
 5480,Metaloglobus
-5483,Al-Feiha
+5483,Al-Fayha
 5484,Ohod Club
 5485,Sinđelić Beograd
 5487,Bačka Topola
@@ -2392,18 +2477,20 @@
 5516,Gjilani
 5518,Llapi
 5519,Prishtina
+5523,Ferizaj
 5527,Aïn M'lila
 5528,Agropecuario
 5529,Deportivo Morón
 5531,Kustošija
 5533,Ben Guerir
-5534,Dep. Riestra
+5534,Deportivo Riestra
 5535,Unión Adarve
 5536,Formentera
 5538,Lorca Deportiva
 5539,Eibar B
+5541,Deportivo Fabril
 5548,Juazeirense
-5549,Operário
+5549,Operário-PR
 5550,Melipilla
 5551,Cuando Cubango
 5552,Royal Pari
@@ -2412,16 +2499,17 @@
 5556,Dingnan United
 5560,KTP Kotka
 5561,Karela
+5562,Eleven Wonders
 5570,Tvååkers
 5571,Torns IF
-5574,Deportivo Binacional
+5574,Dep. Binacional
 5575,Albion
 5576,Academia PC
 5578,PSIS Semarang
 5579,Blaublitz Akita
 5582,Prachuap
 5583,Los Angeles FC
-5584,Nashville SC
+5584,Nashville
 5585,Las Vegas Lights
 5594,Mbeya City
 5599,Altay
@@ -2435,7 +2523,7 @@
 5611,Kastamonuspor
 5613,Bodrumspor
 5614,Beykoz AŞ
-5617,Defensores de Belgrano
+5617,Defensores Belgrano
 6001,Casa Pia
 6002,WSG Tirol
 6004,Western United
@@ -2464,7 +2552,7 @@
 6061,Noordwijk
 6062,SV TEC
 6064,Minai
-6065,A. Volochysk
+6065,Ahrobiznes Volochysk
 6068,Dinaz Vyshhorod
 6070,Polissya Zhytomyr
 6078,1461 Trabzon
@@ -2478,7 +2566,7 @@
 6094,The New Saints
 6095,Kaspiy Aktau
 6096,Rukh Brest
-6097,Sabah FK
+6097,Sabah
 6099,Sabail
 6100,Arda Kardzhali
 6101,FCSB
@@ -2504,6 +2592,7 @@
 6130,Guayaquil City
 6131,Zlaté Moravce
 6132,Telavi
+6133,LDU Portoviejo
 6134,Guaireña
 6135,Ayacucho
 6136,Carlos Stein
@@ -2511,7 +2600,7 @@
 6138,Llacuabamba
 6139,Alianza Universidad
 6142,Always Ready
-6144,Santa Cruz
+6144,Real Santa Cruz
 6145,Al-Adalah
 6146,Inter Miami
 6147,Vendsyssel
@@ -2529,6 +2618,7 @@
 6167,Birmingham Legion
 6168,Hartford Athletic
 6169,Loudoun United
+6170,Memphis 901
 6177,NC Magra
 6187,BDF XI
 6191,Cavalry
@@ -2539,6 +2629,7 @@
 6197,Jicaral
 6198,Pyramids
 6202,Iztapa
+6203,Santa Lucía
 6204,Mixco
 6214,Odisha
 6215,Jamshedpur
@@ -2581,7 +2672,7 @@
 6319,Jeonnam Dragons
 6320,Chungnam Asan
 6322,Al-Ain
-6323,Al-Bukayriyah
+6323,Al-Bukiryah
 6324,Al-Nahdha
 6326,Al-Jabalain
 6327,Jeddah
@@ -2599,9 +2690,9 @@
 6346,Sanjoanense
 6348,Maria da Fonte
 6350,Chaco For Ever
-6351,Atlético Güemes
+6351,Güemes
 6352,Sarmiento (R)
-6353,Las Parejas
+6353,Sportivo Las Parejas
 6354,Deportivo Maipú
 6355,Huracán Las Heras
 6356,Deportivo Madryn
@@ -2623,6 +2714,7 @@
 6407,Hillerød
 6408,Artis Brno
 6409,Chrudim
+6410,Achyronas
 6412,OF Ierapetra
 6416,Thesprotos
 6417,Almopos
@@ -2651,17 +2743,17 @@
 6458,Orsomarso
 6459,Indep. Juniors
 6461,Gualaceo
-6463,Atl. Santo Domingo
+6463,Atl. Rojiblanco
 6464,Chacaritas
-6468,Vargas Torres
+6468,Santo Domingo
 6471,Atyrá
 6472,Resistencia
-6473,F. De la Mora
-6475,Titanes
+6473,F. de la Mora
+6475,Zamora B
 6476,Angostura
 6477,Real Frontera
-6478,UCV
-6479,Inter de Barinas
+6478,Universidad Central
+6479,Atlético Barinas
 6480,AIFI de Guayana
 6483,Vaca Díez
 6484,Real Tomayapo
@@ -2684,21 +2776,23 @@
 6517,FC Khujand
 6518,Al-Shorta
 6519,Al-Quwa Al-Jawiya
+6520,Al Wihdat
 6521,Al-Jazeera
-6522,Al Faisaly
+6522,Al-Faisaly
 6523,Al-Ramtha
 6524,Shabab Al Ordon
 6526,Al-Qadsia
 6528,Al-Zawra'a
 6529,Al-Naft
 6530,Shan United
-6532,Al-Ta'ee
+6532,Al-Tai
 6533,Al-Kawkab
+6534,Al Jeel
 6535,Hetten
 6536,El Paso Locomotive
 6537,New Mexico United
 6538,OKC Energy
-6539,San Diego FC
+6539,San Diego
 6540,Tacoma Defiance
 6542,Forward Madison
 6543,Greenville Triumph
@@ -2722,6 +2816,7 @@
 6581,Zagłębie Sosnowiec
 6587,Schweinfurt
 6596,Grobničan Čavle
+6599,Louletano
 6604,Viterbese 1908
 6605,Virtus Verona
 6606,Blois
@@ -2741,7 +2836,7 @@
 6636,Hapoel Kaukab
 6637,Hapoel Kfar Shalem
 6639,Tira
-6645,Gimpo Citizen
+6645,Gimpo
 6648,Al-Taqdom
 6652,Real Cundinamarca
 6653,Brasiliense
@@ -2752,17 +2847,20 @@
 6658,Manaus
 6659,Colchagua
 6660,Central Norte
-6666,D. Puerto La Cruz
+6666,Dynamo Puerto
 6681,Grótta
 6682,Thór
 6689,Ovetense
 6692,Allerheiligen
 6695,Schwarz-Weiß Bregenz
-6696,Hertha
-6699,Recoleta
+6696,Hertha Wels
+6699,Deportes Recoleta
 6700,General Velásquez
+6703,Jacuipense
 6704,Ituano
 6705,Altos
+6707,CEOV Operário
+6708,Atlético Alagoinhas
 6709,Bangu
 6713,América-RN
 6714,Venados
@@ -2776,6 +2874,7 @@
 6738,Jadran LP
 6742,Francs Borains
 6743,Knokke
+6746,Vitória de Sernache
 6747,Torreense
 6748,Estrela
 6751,Sertanense
@@ -2811,19 +2910,21 @@
 6837,Mazatlán
 6838,Atlético Morelia
 6839,Tepatitlán
-6840,Cancún
+6840,Cancún FC
 6842,Tapatío
 6844,Durango
-6845,Cheongju FC
-6852,Al-Diraiyah
+6845,Chungbuk Cheongju
+6851,Lusail City
+6852,Al-Diriyah
 6854,Arar
-6855,Al-Akhdoud
+6855,Al-Okhdood
 6858,Águilas Doradas
 6859,Goianésia
+6860,Galvez
 6861,Floresta
 6862,Lautaro de Buin
 6863,Defensores Belgrano VR
-6864,Indep. Del Valle
+6864,Indep. del Valle
 6865,9 de Octubre
 6871,JS Soualem
 6875,Regar-TadAZ
@@ -2847,6 +2948,7 @@
 6909,Vis Pesaro
 6910,Pro Sesto
 6911,Cavese
+6914,Omonia 29is Maiou
 6919,Turan Túrkistan
 6920,Akademiya Ontustik
 6922,Sputnik
@@ -2858,7 +2960,7 @@
 6932,Hebar
 6933,Lovech
 6934,Septemvri Sofia
-6936,Yantra 2019
+6936,Yantra
 6937,Sevlievo
 6938,Belasitsa
 6939,Vihar Slavyanovo
@@ -2873,7 +2975,9 @@
 6952,Yantra Polski Trambesh
 6953,Rozova Dolina
 6956,Szentlőrinc SE
+6957,Tiszakécske
 6961,MTE 1904
+6965,Real Noroeste
 6969,Aparecidense
 6971,Ferroviária
 6972,São Luiz
@@ -2899,10 +3003,11 @@
 7005,Zhejiang Pro
 7007,Viettel
 7012,Inter de Limeira
-7013,Boavista
+7013,Boavista-RJ
 7014,Madureira
 7016,São José-RS
 7020,Cascavel
+7021,Atlético-CE
 7028,Egnatia
 7030,Macarthur
 7032,Sergipe
@@ -2916,7 +3021,7 @@
 7055,Austria Lustenau
 7056,Búhos ULVR
 7058,Başakşehir
-7062,Estudiantes Caseros
+7062,Estudiantes (BA)
 7063,Ararat Yerevan
 7064,Shamakhi FK
 7065,Club Brugge II
@@ -2933,6 +3038,7 @@
 7098,Nanjing City
 7100,Monagas B
 7101,Bolívar
+7104,Bouaké
 7105,Vakhsh Bokhtar
 7106,Ravshan
 7107,Namungo
@@ -2949,20 +3055,25 @@
 7125,Tersana
 7126,Brasil de Pelotas
 7132,Deportivo Kivón
+7563,Dakar Sacré-Coeur
 7564,Diambars de Saly
+7566,Gorée
 7567,Génération Foot
 7568,Jaraaf
 7571,Teungueth
 7574,Céleste FC
 7575,Deportivo Garcilaso
-7576,Vinotinto Ecuador
+7576,Vinotinto
 7577,Dunedin City Royals
 7578,Manurewa
+7583,CRAC
 7586,Iguatu
 7587,Maranhão
+7588,Nacional-AM
 7590,Parnahyba
 7591,São Joseense
 7592,Vitória-ES
+7593,XV de Piracicaba
 7606,Germinal
 7607,El Linqueño
 7608,Sol de América (F)
@@ -2982,7 +3093,7 @@
 7623,Kampaniakos
 7624,68 Aksaray Belediy.
 7625,Igdir
-7626,Beledi. Derincespor
+7626,G. Gebzespor
 7627,Y. M. Idmanyurdu
 7628,Karaman
 7629,Beyoğlu Yeni Çarşı
@@ -2996,13 +3107,13 @@
 7640,Encarnación
 7641,Atlético Tembetary
 7642,San Antonio BB
-7643,ADA
+7643,ADA Jaén
 7644,San Marcos
 7645,Juan Pablo II
 7646,CD Moquegua
 7647,Leones del Norte
 7648,San Antonio
-7649,Rhode Island FC
+7649,Rhode Island
 7650,Spokane Velocity
 7651,TransINVEST
 7652,Zhenis
@@ -3011,6 +3122,7 @@
 7655,Tauranga City
 7656,Island Bay United
 7657,Univ Canterbury
+7658,Estudiantil CNI
 7660,Mashujaa
 7661,Aigles du Congo
 7662,Nations
@@ -3023,15 +3135,17 @@
 7676,TRA United
 7677,Itabirito
 7679,Andraus
+7681,Galo Maringá
 7685,Ario Eslamshahr
 7686,Deportivo Rincón
 7687,Gutiérrez SC
 7688,Sarmiento (LB)
 7689,Kimberley
 7690,Voitsberg
-7692,UCSA
+7692,UCSA Tarasivka
 7693,PFC Zviahel
 7694,Metalul Buzău
+7695,Câmpulung Muscel
 7696,Unirea Ungheni
 7698,Fratria
 7699,CSKA Sofia II
@@ -3040,7 +3154,7 @@
 7703,Adana 01 FK
 7704,SC Lusitânia
 7705,Auckland FC
-7706,Malut United
+7706,Java United
 7708,Neom
 7709,Al-Jubail
 7710,Olympique Akbou
@@ -3066,7 +3180,7 @@
 7731,Wuxi Wugo
 7732,Guangxi Hengchen
 7733,Guangdong GZ
-7734,Barquisimento SC
+7734,Barquisimeto SC
 7735,Marítimo La Guaira
 7736,San Marino U22
 7737,Punaruu
@@ -3119,9 +3233,9 @@
 8036,Posušje
 8037,Željezničar
 8048,Atlético Ottawa
-8053,Vancouver FC
+8053,Vancouver
 8061,Guanacasteca
-8062,Sporting San José
+8062,Sporting SJ
 8065,Cofutpa
 8071,Municipal Liberia
 8074,Santa Ana
@@ -3137,6 +3251,8 @@
 8113,SJK Akatemia
 8172,Gareji
 8179,Kolkheti Poti
+8180,Spaeri
+8181,Meshakhte
 8184,Gokulam
 8185,NEROCA
 8186,Punjab FC
@@ -3157,7 +3273,7 @@
 8215,Persekat Tegal
 8216,Perserang Serang
 8218,Persiba Balikpapan
-8220,Persijap
+8220,Persijap Jepara
 8221,Persis Solo
 8222,Bekasi City
 8237,Johor Darul Ta'zim
@@ -3165,12 +3281,12 @@
 8239,Kelantan
 8240,Kuching FA
 8244,Manjung City
-8246,Imigresen
+8246,Star City
 8256,Melaka
-8258,CSF Bălți
+8258,FC Bălți
 8260,Dacia-Buiucani
 8261,Olimp Comrat
-8262,Real Succes
+8262,FC Sireți
 8264,Spartanii Selemet
 8265,Speranța Drochia
 8276,EFA Visoca
@@ -3182,8 +3298,11 @@
 8286,Coastal Spirit
 8287,Christchurch United
 8288,Cashmere Technical
+8292,Northern AFC
 8293,North Wellington
 8295,Petone
+8299,Melville United
+8300,Manukau United
 8301,Mosgiel
 8302,Western Springs
 8303,Nomads United
@@ -3212,7 +3331,7 @@
 8348,Quy Nhon United
 8349,Hong Lĩnh Hà Tĩnh
 8350,Nam Dinh
-8352,Bình Phuoc
+8352,Truong Tuoi
 8353,Ho Chi Minh City
 8354,Cong An Ha Noi
 8356,PVF-CAND
@@ -3220,6 +3339,7 @@
 8374,Zarzis
 8375,Oued Ellil
 8378,Mohammedia
+8384,Brinje Grosuplje
 8387,Skuad Projek
 8393,Shortan
 8402,AS Simba
@@ -3229,8 +3349,9 @@
 8406,Racing C. Kinshasa
 8407,Rangers
 8408,Renaissance
-8409,Villanueva FC
-8413,Olancho FC
+8409,Villanueva
+8411,Ind. Siguatepeque
+8413,Olancho
 8414,Genesis Huracan
 8421,Estrella Roja
 8431,FC Alvarado
@@ -3243,9 +3364,13 @@
 8446,Kuya Sport
 8447,Panda B5
 8449,FC Ecofoot
+8450,CS Makiso
 8451,MK Etanchéité
+8454,FC Océan Pacifique
 8455,AS New Soger
 8456,AS Saint Luc
+8458,AC Maika
+8459,AC Capaco
 8460,AS Nika
 8471,Ninh Binh
 8472,Lamphun Warrior
@@ -3258,6 +3383,7 @@
 8488,Abuja FC
 8489,Sokoto
 8491,Malumfashi
+8493,Doma United
 8494,Nigeria Airforce FC
 8497,Bendel
 8499,Ijebu
@@ -3269,7 +3395,7 @@
 8508,Western Suburbs
 8509,Wellington Olympic
 8510,Selwyn United
-8511,Miramar
+8511,Miramar Rangers
 8512,Wellington Phoenix B
 8513,Napier City Rovers
 8514,Nelson Suburbs
@@ -3289,6 +3415,7 @@
 8538,Uberlândia
 8539,Mladost Novi Sad
 8540,Timok Zaječar
+8549,Jedinstvo Surčin
 8550,Jedinstvo Paraćin
 8556,Zvezdara
 8560,OFK Vršac
@@ -3313,7 +3440,7 @@
 8588,Admira Praha
 8589,Cumbayá
 8590,Libertad
-8591,Future FC
+8591,Modern
 8592,El Sharqia Dokhan
 8593,Asyut Petrol
 8595,Porto Suez
@@ -3323,12 +3450,13 @@
 8600,Guaraní de Fram
 8601,ADT
 8602,Alfonso Ugarte
-8605,Siheung City
+8605,Siheung
 8607,Yomraspor
-8609,Mardin Fosfat
+8609,Mardin 1969
 8610,La Luz
 8612,Artigas
 8613,Salto
+8614,Paysandú
 8615,Anzoátegui
 8616,Héroes de Falcón
 8617,Nueva Esparta
@@ -3343,12 +3471,16 @@
 8635,Khenchela
 8637,Iwaki
 8639,Kataller Toyama
+8640,Tegevajaro Miyazaki
+8641,Vanraure Hachinohe
 8650,Osaka
-8657,Paju Citizen
+8657,Paju Frontier
 8669,Charlotte Independence
 8670,Monterey Bay
 8671,Central Valley Fuego
 8672,Northern Colorado
+8680,La Linguère
+8681,Canon Yaoundé
 8686,Stade Renard
 8689,Fortuna Mfou
 8690,Fovu Club
@@ -3357,6 +3489,7 @@
 8693,Horoya
 8695,Wakriya
 8696,CI Kamsar
+8697,Milo
 8698,Ashanti GB
 8699,Hafia
 8711,Central Coast
@@ -3379,6 +3512,7 @@
 8737,Hekari United
 8739,Lae City
 8740,Morobe United
+8741,Morobe Wawens
 8746,Herrera
 8747,Panamá City
 8748,Veraguas
@@ -3386,8 +3520,10 @@
 8755,AS Lössi
 8756,Magenta
 8760,Tiga Sport
+8768,Malisheva
 8770,Al-Karkh
 8772,Zakho
+8776,Panthère
 8785,Hércules
 8786,Platense
 8788,UD Sanse
@@ -3395,7 +3531,7 @@
 8790,Ejea
 8791,Tarazona
 8792,Tamaraceite
-8795,Hantharwady United
+8795,Yadanarbon
 8803,Al-Arabi
 8806,Al-Hussein Irbid
 8807,Shabab Al-Aqaba
@@ -3429,12 +3565,15 @@
 8881,Tocantinópolis
 8884,Trem
 8885,Tuna Luso
+8886,URT
 8891,Pouso Alegre
 8892,Porto Velho
 8896,Nova Iguaçu
 8897,Lagarto
 8898,Humaitá
+8900,Fluminense-PI
 8903,Ceilândia
+8904,CSE
 8906,Azuriz
 8907,Anápolis
 8908,Amazonas
@@ -3445,6 +3584,7 @@
 8913,Cipolletti
 8914,Circulo Deportivo
 8915,Ciudad de Bolívar
+8916,Camioneros
 8917,Gimnasia Concepción
 8918,Gimnasia y Tiro
 8919,Independiente Chivilcoy
@@ -3465,7 +3605,7 @@
 8935,Fénix
 8936,Ituzaingó
 8938,San Miguel
-8939,Talleres Remedios
+8939,Talleres (RdE)
 8940,UAI Urquiza
 8941,União Santarém
 8944,Pêro Pinheiro
@@ -3478,6 +3618,7 @@
 8967,Sporting Braga B
 8968,São João Ver
 8969,Fiorenzuola
+8970,Folgore Caratese
 8971,Aquila Montevarchi
 8972,Trento
 8974,Ancona
@@ -3496,9 +3637,9 @@
 9006,Independiente (N)
 9025,La Unión
 9033,Unibolívar
-9034,Concepción
+9034,Dep. Concepción
 9035,Deportes Limache
-9036,Independiente
+9036,Indep. Cauquenes
 9037,Real San Joaquín
 9038,Rodelindo Román
 9039,San Antonio Unido
@@ -3527,7 +3668,7 @@
 9098,Sokol Brozany
 9102,Zbuzany
 9105,Andrézieux
-9106,Aubagne
+9106,Aubagne Air-Bel
 9107,Bourges Foot 18
 9108,Bergerac
 9109,Fleury 91
@@ -3545,7 +3686,7 @@
 9128,CD Coria
 9129,Cayón
 9130,Europa
-9131,Gim. Segoviana
+9131,Gimnástica Segoviana
 9132,Laredo
 9133,Intercity
 9134,Llanera
@@ -3561,6 +3702,7 @@
 9151,Somaspor
 9152,Şanlıurfaspor
 9154,52 Orduspor
+9156,Kütahyaspor
 9158,Edirnespor
 9159,Esenler Erokspor
 9164,Bayrampaşaspor
@@ -3569,11 +3711,13 @@
 9174,İskenderunspor
 9179,Barra
 9180,Athletic Club
+9181,Camboriú
 9182,Concórdia
 9183,Democrata GV
 9184,Guarany de Bagé
 9185,Hercílio Luz
 9187,Maringá
+9188,Novo Hamburgo
 9191,Villa Nova
 9206,Vukovar
 9207,Levski Krumovgrad
@@ -3592,10 +3736,10 @@
 9244,Bergantiños
 9245,Arenteiro
 9246,Burgos Promesas
-9247,C. Campobasso
+9247,Campobasso
 9248,Szeged-Csanád
 9253,M. Bnei Raina
-9254,CA La Paz
+9254,Atlético La Paz
 9257,Dumbrăviţa
 9258,Oţelul Galaţi
 9259,Cape Town Spurs
@@ -3607,6 +3751,7 @@
 9270,Dugo Selo
 9272,Dorking Wanderers
 9273,York City
+9274,Nõmme United
 9275,Pärnu
 9277,Versailles
 9278,Angoulême
@@ -3616,8 +3761,9 @@
 9282,Marignane Gignac
 9285,Buchbach
 9286,Bremer SV
-9289,Iraklis Thessaloniki
-9293,Arz. Valchiampo
+9289,Iraklis
+9291,Olympiacos II
+9293,Arzignano Valchiampo
 9301,Egersund
 9302,Flekkerøy
 9304,Gjøvik-Lyn
@@ -3657,7 +3803,7 @@
 9388,Tzeirey Taibe
 9401,Považská Bystrica
 9409,Termez Surkhon
-9412,FC Laval
+9412,Laval
 9413,Blainville
 9414,Longueuil
 9415,Saint-Laurent
@@ -3667,7 +3813,7 @@
 9425,Guangxi Pingguo
 9426,Qingdao Hainiu
 9427,Qingdao West Coast
-9428,Shanghai Jiading
+9428,Ningbo
 9429,Shijiazhuang Gongfu
 9430,LNZ Cherkasy
 9432,Livyi Bereh
@@ -3675,6 +3821,7 @@
 9438,Botev Plovdiv II
 9439,Bdin
 9443,BVSC
+9453,Karcag SE
 9458,Hódmezővásárhely
 9465,Nagykanizsa
 9474,Al-Arabi
@@ -3687,6 +3834,7 @@
 9486,Al-Zulfi
 9489,Al-Sadd
 9490,Al-Nairyah
+9492,Al-Saqer
 9494,Tuwaiq
 9500,Aurora
 9502,Mictlán
@@ -3694,6 +3842,7 @@
 9507,Sacachispas
 9508,San Pedro
 9511,Colwyn Bay
+9515,Trefelin
 9516,C.D. São Salvador
 9517,Saurimo
 9518,Jackson Garcia
@@ -3771,6 +3920,7 @@
 9632,Étoile Carouge
 9641,Düzcespor
 9642,Geita Gold
+9646,Al-Fahaheel
 9648,Al-Nasr
 9652,Newroz
 9653,Samarra
@@ -3803,10 +3953,11 @@
 9699,General Lamadrid
 9701,CSD Liniers
 9702,Luján
-9703,Midland
+9703,Ferrocarril Midland
 9705,Victoriano Arenas
 9707,PAOK II
 9709,AE Mykonos
+9711,Aris Petroupolis
 9712,Chalkis
 9713,Digenis Neochori
 9715,Fikis
@@ -3827,11 +3978,13 @@
 9740,JS Omrane
 9741,Isaac de Benguela
 9742,Estepona
+9746,Foz do Iguaçu
 9747,Operário FC MS
 9750,Slavia Praha B
 9751,Baník Ostrava B
 9755,Águia de Marabá
 9761,Casarano
+9767,FC Vado
 9773,Borgosesia
 9781,Racing France
 9783,Sporting Lyon
@@ -3851,6 +4004,7 @@
 9811,Chesham United
 9814,Cray Wanderers
 9815,Enfield Town
+9816,Folkestone Invicta
 9817,Gainsborough Trinity
 9821,Hastings United
 9825,Kingstonian
@@ -3878,7 +4032,10 @@
 9938,Azuaga
 9940,Badalona
 9941,Barbastro
+9943,Basconia
 9948,Binéfar
+9956,Calamocha
+9968,Cieza
 9969,Ciudad de Lucena
 9979,Cortes
 9981,Deportiva Minera
@@ -3918,12 +4075,15 @@
 10138,Kudrivka
 10142,Los Cabos United
 10148,Sreenidi Deccan
-10151,CODM Meknès
+10151,COD Meknès
 10152,Bashkimi Kumanovo
+10156,Al Tadhamon
 10160,Krk
+10162,Colombe
 10165,Uthai Thani
 10170,US Souf
 10174,İmişli
+10176,BSK Banja Luka
 10183,Arnavutköy Bld
 10185,1984 Muşspor
 10188,76 Iğdır Bld
@@ -3932,6 +4092,8 @@
 10197,Kuşadasıspor
 10198,Orduspor 1967
 10199,Çatalcaspor
+10217,Atlético Madrid C
+10218,Tenerife B
 50000,Independência RB
 50001,SC Penedense
 50002,Barcelona Ilhéus
@@ -4014,7 +4176,7 @@
 50089,Kahramanmaras
 50090,Krasava Ypsonas
 50091,Al-Anwar
-50092,Zacatecoluca
+50092,Nacional Sonsonate
 50093,Colonia Moscardó
 50094,DPMM
 50095,Atlètic Lleida
@@ -4063,7 +4225,7 @@
 50140,Palm City
 50141,United
 50142,CS MRO
-50143,Aruba
+50143,Deportivo INCA
 50144,CD Fuerte Aguilares
 50145,Sensunte Cabañas
 50146,AD Batanecos
@@ -4109,3 +4271,101 @@
 50186,Szombierki Bytom
 50187,PSPS Pekanbaru
 50188,Kendal Tornado
+50189,Paraguarí
+50190,3 de Noviembre
+50191,Benjamín Aceval
+50192,Sport Huancayo II
+50193,Cuenca Jrs
+50194,Oratório
+50195,Porto-BA
+50196,Tirol
+50197,Abecat
+50198,Inhumas
+50199,IAPE
+50200,Primavera
+50201,Pantanal
+50202,Serra Branca
+50203,Maguary
+50204,Decisão
+50205,Piauí
+50206,Laguna
+50207,Guaporé
+50208,Monte Roraima
+50209,Blumenau
+50210,Araguaína
+50211,Supra du Québec
+50212,Western
+50213,Brooklyn
+50214,Boise
+50215,Corpus Christi
+50216,Fort Wayne
+50217,Capivariano
+50218,North
+50219,Inter Santa María
+50220,Carlos Renaux
+50222,Hohoe United
+50223,AS Temanava
+50224,Atlético Ávila
+50225,Def. Vilelas
+50226,FADEP
+50227,Tucumán Central
+50228,Atl. Escobar
+50229,Sardarapat
+50230,Shafa Baku
+50231,Rilski Sportist
+50232,SG Sonnenhof
+50233,U. Skierniewice
+50234,Pyrgos
+50235,Uskok Klis
+50236,Ștefănești
+50237,Lokomotyv Kyiv
+50238,Kulykiv-Bilka
+50239,Walton & Hersham
+50240,Farnham Town
+50241,Hebburn
+50242,Harborough
+50243,Spalding United
+50244,Cambrian United
+50245,Gladsaxe
+50247,JS El Biar
+50248,77 Arachinovo
+50249,Sebat Gençlikspor
+50251,Kafkasspor
+50252,Bingölspor
+50253,Çorluspor 1947
+50254,Desenzano
+50255,Ostiamare
+50256,Scafatese
+50257,Pattani
+50258,Rasisalai United
+50259,UM-Damansara
+50260,Isenmulang Kalteng
+50261,Al-Jolan
+50262,Kafr Qasim
+50263,Arsenal Česká Lípa
+50264,Inter San Carlos
+50265,Kolos B
+50266,Polissya B
+50267,Atlético Albacete
+50268,Girona B
+50269,Mijas-Las Lagunas
+50270,UD Logroñés B
+50271,Bor 1919
+50272,Proleter
+50273,Luanda
+50274,Port City
+50275,Debibi United
+50276,Hope
+50277,Nwu
+50278,Ranchers Bees
+50279,Inter Lagos
+50280,Sakiet Eddaïer
+50281,El Qanah
+50282,Kelantal R Warriors
+50290,Castellón B
+50291,Real Madrid C
+50301,Al-Ittifaq
+50314,Bumprom Gomel
+50315,Ostrovets
+50373,Bac Ninh
+9999999,Free Agents

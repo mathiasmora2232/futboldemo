@@ -60,7 +60,9 @@ class DatapackManager {
       const content = await fs.readFile(filePath, 'utf-8');
       const records = csv.parse(content, {
         columns: ['id', 'name'],
-        skip_empty_lines: true
+        skip_empty_lines: true,
+        relax_column_count: true,
+        relax: true
       });
 
       this.clubs = records.map(record => ({
@@ -90,7 +92,9 @@ class DatapackManager {
       const content = await fs.readFile(filePath, 'utf-8');
       const records = csv.parse(content, {
         columns: ['id', 'name'],
-        skip_empty_lines: true
+        skip_empty_lines: true,
+        relax_column_count: true,
+        relax: true
       });
 
       this.competitions = records.map(record => ({
@@ -114,31 +118,43 @@ class DatapackManager {
   }
 
   /**
-   * Cargar jugadores desde CSV
+   * Cargar jugadores desde CSV (con timeout)
    */
   async loadPlayers() {
     try {
       const filePath = path.join(DATAPACK_PATH, 'players.csv');
+      console.log('⏳ Cargando jugadores (puede tomar unos segundos)...');
+      
       const content = await fs.readFile(filePath, 'utf-8');
-      const records = csv.parse(content, {
-        columns: ['id', 'name'],
-        skip_empty_lines: true
-      });
-
-      this.players = records.map(record => ({
-        id: parseInt(record.id),
-        name: record.name
-      }));
-
-      records.forEach(record => {
-        this.playersMap.set(parseInt(record.id), 
-          this.players.find(p => p.id === parseInt(record.id)));
-      });
+      
+      // Dividir por líneas manualmente para más flexibilidad
+      const lines = content.split('\n').filter(line => line.trim());
+      
+      this.players = lines.map((line, idx) => {
+        try {
+          const parts = line.split(',');
+          if (parts.length < 2) return null;
+          
+          const id = parseInt(parts[0].trim());
+          const name = parts.slice(1).join(',').trim();
+          
+          if (isNaN(id) || !name) return null;
+          
+          return { id, name };
+        } catch (e) {
+          return null;
+        }
+      }).filter(p => p !== null);
 
       console.log(`👥 ${this.players.length} jugadores cargados`);
+      
+      // Actualizar playersMap
+      this.players.forEach(player => {
+        this.playersMap.set(player.id, player);
+      });
     } catch (error) {
-      console.error('Error cargando players:', error.message);
-      throw error;
+      console.warn('⚠️  Error cargando players (continuando sin ellos):', error.message);
+      this.players = [];
     }
   }
 

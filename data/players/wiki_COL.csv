@@ -1,0 +1,402 @@
+club,nombre,posicion,dorsal,nacionalidad
+Deportivo Cali,Pedro Gallese,GK,1,Peru
+Deportivo Cali,José Moya,DF,2,Colombia
+Deportivo Cali,Fernando Álvarez,DF,4,Colombia
+Deportivo Cali,Gustavo Cuéllar,MF,5,Colombia
+Deportivo Cali,Daniel Giraldo,MF,8,Colombia
+Deportivo Cali,Juan Dinenno,FW,9,Argentina
+Deportivo Cali,Emanuel Reynoso,MF,10,Argentina
+Deportivo Cali,José Caldera,DF,12,Colombia
+Deportivo Cali,Ronaldo Pájaro,MF,13,Colombia
+Deportivo Cali,Alexis Manyoma,FW,14,Colombia
+Deportivo Cali,Leyser Chaverra,DF,15,Colombia
+Deportivo Cali,Keimer Sandoval,DF,16,Colombia
+Deportivo Cali,Avilés Hurtado,FW,18,Colombia
+Deportivo Cali,Johan Martínez,MF,19,Colombia
+Deportivo Cali,Eduard Bello,FW,20,Venezuela
+Deportivo Cali,Nicolás Benedetti,MF,21,Colombia
+Deportivo Cali,Stiven Rodríguez,FW,23,Colombia
+Deportivo Cali,Kalazán Suárez,DF,24,Colombia
+Deportivo Cali,Juan José Tello,DF,26,Colombia
+Deportivo Cali,Fabián Viáfara,DF,27,Colombia
+Deportivo Cali,Edwin Velasco,DF,28,Colombia
+Deportivo Cali,Joan Gómez,MF,30,Colombia
+Deportivo Cali,Alejandro Rojo,GK,32,Colombia
+Deportivo Cali,Juan Gómez Miranda,DF,34,Colombia
+Deportivo Cali,Santiago Vallecilla,DF,35,Colombia
+Deportivo Cali,Miguel Correa,MF,36,Colombia
+Deportivo Cali,Alejandro Rodríguez,GK,38,Colombia
+Deportivo Cali,Mateo Benítez,DF,41,Colombia
+Deportivo Cali,Santiago Martínez,MF,43,Colombia
+Deportivo Cali,Carlos Bacca,FW,70,Colombia
+Once Caldas,Jorge Cardona,DF,2,Colombia
+Once Caldas,Andrés Correa,DF,3,Colombia
+Once Caldas,Efraín Navarro,DF,4,Colombia
+Once Caldas,Juan Pablo Nieto,MF,5,Colombia
+Once Caldas,Michael Barrios,FW,7,Colombia
+Once Caldas,Luis Felipe Gómez,FW,9,Colombia
+Once Caldas,Jesús Camargo,GK,12,Venezuela
+Once Caldas,Jefry Zapata,FW,14,Colombia
+Once Caldas,Jaime Alvarado,MF,15,Colombia
+Once Caldas,Juan Felipe Castaño,DF,16,Colombia
+Once Caldas,Dayro Moreno,FW,17,Colombia
+Once Caldas,Jáider Riquett,DF,18,Colombia
+Once Caldas,Tomás García,MF,19,Colombia
+Once Caldas,Andrés Felipe Roa,MF,20,Colombia
+Once Caldas,Helieyker Guzmán,FW,21,Colombia
+Once Caldas,Juan Cuesta,DF,22,Colombia
+Once Caldas,Andrés Colorado,MF,23,Colombia
+Once Caldas,Juan Gallego,GK,25,Colombia
+Once Caldas,Kevin Villada,MF,27,Colombia
+Once Caldas,Mateo Zuleta,MF,28,Colombia
+Once Caldas,Edwin Torres,FW,29,Colombia
+Once Caldas,Daniel Londoño,DF,30,Colombia
+Once Caldas,Jorman Beltrán,FW,31,Colombia
+Once Caldas,Juan Patiño,DF,33,Colombia
+Once Caldas,Rafael Acuña,MF,36,Colombia
+Once Caldas,Hian Rincón,DF,39,Colombia
+Once Caldas,Jader Quiñónes,MF,42,Colombia
+Once Caldas,Joan Parra,GK,99,Colombia
+Once Caldas,Jhon Pájaro,DF,,Colombia
+Once Caldas,John Deiby Araujo,FW,,Colombia
+Atlético Bucaramanga,Martín Rea,DF,3,Uruguay
+Atlético Bucaramanga,José García,DF,4,Colombia
+Atlético Bucaramanga,Adrián Murillo,DF,5,Colombia
+Atlético Bucaramanga,Nilson Castrillón,DF,6,Colombia
+Atlético Bucaramanga,Kevin Londoño,MF,7,Colombia
+Atlético Bucaramanga,Fredy Hinestroza,MF,8,Colombia
+Atlético Bucaramanga,Brandon Caicedo,FW,9,Colombia
+Atlético Bucaramanga,Fabián Sambueza,MF,10,Argentina
+Atlético Bucaramanga,John Fredy Salazar,MF,11,Colombia
+Atlético Bucaramanga,Diego Novoa,GK,12,Colombia
+Atlético Bucaramanga,Keysson Quinto,FW,13,Colombia
+Atlético Bucaramanga,Juan Camilo Mosquera,DF,14,Colombia
+Atlético Bucaramanga,Emerson Batalla,FW,17,Colombia
+Atlético Bucaramanga,Emmanuel Largacha,DF,18,Colombia
+Atlético Bucaramanga,Aldair Gutiérrez,DF,19,Colombia
+Atlético Bucaramanga,Aldair Zárate,MF,20,Colombia
+Atlético Bucaramanga,Fabry Castro,MF,22,Colombia
+Atlético Bucaramanga,Carlos Romaña,DF,23,Colombia
+Atlético Bucaramanga,José Ortíz,DF,24,Colombia
+Atlético Bucaramanga,Cristopher Fiermarin,GK,25,Uruguay
+Atlético Bucaramanga,Luciano Pons,FW,27,Argentina
+Atlético Bucaramanga,Leonardo Flores,MF,28,Venezuela
+Atlético Bucaramanga,Víctor Cantillo,MF,30,Colombia
+Atlético Bucaramanga,Nilzo Ramírez,MF,32,Colombia
+Atlético Bucaramanga,Félix Charrupí,FW,70,Colombia
+Atlético Bucaramanga,Omar Albornoz,FW,80,Colombia
+Atlético Bucaramanga,Luis Vásquez,GK,,Colombia
+Deportivo Pereira,Yimmy Gómez,GK,1,Colombia
+Deportivo Pereira,Sebastián Urrea,DF,2,Colombia
+Deportivo Pereira,Nicolás Rengifo,MF,3,Colombia
+Deportivo Pereira,Jorge Bermúdez,MF,5,Colombia
+Deportivo Pereira,Danilo Ortiz,DF,6,Paraguay
+Deportivo Pereira,Anderson Plata,MF,7,Colombia
+Deportivo Pereira,Sebastián Acosta,MF,10,Colombia
+Deportivo Pereira,Jhon Largacha,MF,11,Colombia
+Deportivo Pereira,Juan Betancourth,GK,12,Colombia
+Deportivo Pereira,Yúber Quiñones,FW,13,Colombia
+Deportivo Pereira,Ederson Moreno,MF,14,Colombia
+Deportivo Pereira,Santiago Aguilar,DF,15,Colombia
+Deportivo Pereira,Eber Moreno,DF,16,Colombia
+Deportivo Pereira,Marco Pérez,FW,18,Colombia
+Deportivo Pereira,Miguel Aguirre,MF,19,Colombia
+Deportivo Pereira,Jordy Monroy,DF,20,Armenia
+Deportivo Pereira,Walmer Pacheco,DF,21,Colombia
+Deportivo Pereira,Tobías Bovone,DF,23,Argentina
+Deportivo Pereira,Miguel Palacios,FW,24,Colombia
+Deportivo Pereira,Fabio Delgado,DF,25,Colombia
+Deportivo Pereira,Jhon Montoya,MF,26,Colombia
+Deportivo Pereira,Juan Morales,MF,27,Colombia
+Deportivo Pereira,Manuel Díaz,FW,29,Colombia
+Deportivo Pereira,Andrés Calderón,FW,31,Colombia
+Deportivo Pereira,Santiago Alzate,DF,34,Colombia
+Deportivo Pereira,Matías López,DF,35,Colombia
+Deportivo Pereira,Luis Moreno,MF,37,Colombia
+Deportivo Pereira,Alejandro Giraldo,DF,39,Colombia
+Deportivo Pereira,Jared Rodríguez,DF,40,Guatemala
+Deportivo Pereira,Jorge Martínez,GK,,Colombia
+Deportivo Pereira,Jhonny Jordán,DF,,Colombia
+Deportivo Pereira,Josseph Mosquera,DF,,Colombia
+Deportivo Pereira,Richard Rentería,DF,,Colombia
+Águilas Doradas,Jorge Soto,GK,1,Colombia
+Águilas Doradas,John García,DF,2,Colombia
+Águilas Doradas,Jhon Ontaneda,MF,3,Ecuador
+Águilas Doradas,Andrés Mosquera,DF,4,Colombia
+Águilas Doradas,Lucho Vásquez,DF,5,Colombia
+Águilas Doradas,Iván Rojas,MF,6,Colombia
+Águilas Doradas,Eduar Arizalas,FW,7,Colombia
+Águilas Doradas,Andrés Ricaurte,MF,8,Colombia
+Águilas Doradas,Anthony Vásquez,FW,9,Colombia
+Águilas Doradas,Junior Noguera,MF,10,Paraguay
+Águilas Doradas,Jhon Meléndez,MF,13,Colombia
+Águilas Doradas,Fabián Charales,MF,15,Colombia
+Águilas Doradas,Matías Ramírez,FW,16,Argentina
+Águilas Doradas,Tomás Blandón,MF,17,Colombia
+Águilas Doradas,Andrés Carreño,FW,18,Colombia
+Águilas Doradas,Frank Lozano,MF,19,Colombia
+Águilas Doradas,Alberto Higgins,DF,20,Colombia
+Águilas Doradas,Ricardo Márquez,FW,21,Colombia
+Águilas Doradas,Juan Esteban Ávalo,MF,24,Colombia
+Águilas Doradas,Juan Camilo Roa,MF,25,Colombia
+Águilas Doradas,Dylan Lozano,DF,26,Colombia
+Águilas Doradas,Carlos Londoño,MF,27,Colombia
+Águilas Doradas,Sebastián Rodríguez,DF,28,Colombia
+Águilas Doradas,Nicolás Lara,DF,30,Colombia
+Águilas Doradas,Javier Mena,DF,32,Colombia
+Águilas Doradas,Juan Sebastián Quintero,FW,33,Colombia
+Águilas Doradas,Héctor Arango,GK,34,Colombia
+Águilas Doradas,Carlos Rojas,FW,,Colombia
+Fortaleza CEIF,Williams Barlasina,GK,1,Argentina
+Fortaleza CEIF,Andrés Copete,DF,2,Colombia
+Fortaleza CEIF,David Ramírez,DF,3,Colombia
+Fortaleza CEIF,Edwin Cabezas,DF,4,Colombia
+Fortaleza CEIF,Jeferson Medina,DF,5,Colombia
+Fortaleza CEIF,Yesid Díaz,MF,6,Colombia
+Fortaleza CEIF,Ítalo Montaño,FW,7,Colombia
+Fortaleza CEIF,Sebastián Navarro,MF,8,Colombia
+Fortaleza CEIF,Juan Sebastián Herrera,FW,9,Colombia
+Fortaleza CEIF,Jhon Velásquez,MF,10,Colombia
+Fortaleza CEIF,Andy Batioja,FW,11,Colombia
+Fortaleza CEIF,Cristian Santander,GK,12,Colombia
+Fortaleza CEIF,Brandon Mejía,MF,13,Colombia
+Fortaleza CEIF,Leonardo Pico,MF,14,Colombia
+Fortaleza CEIF,Santiago Cuero,DF,15,Colombia
+Fortaleza CEIF,Joan Cajares,DF,16,Colombia
+Fortaleza CEIF,Kevin Balanta,MF,17,Colombia
+Fortaleza CEIF,Harold Balanta,DF,18,Colombia
+Fortaleza CEIF,Franco Pulicastro,FW,19,Argentina
+Fortaleza CEIF,Jhonier Blanco,FW,20,Colombia
+Fortaleza CEIF,Michael Barragán,GK,22,Colombia
+Fortaleza CEIF,Juan Castillo,DF,23,Colombia
+Fortaleza CEIF,Jhonier Salas,FW,24,Colombia
+Fortaleza CEIF,Juan David García,MF,25,Colombia
+Fortaleza CEIF,Richardson Rivas,FW,26,Colombia
+Fortaleza CEIF,Julio Sinisterra,FW,27,Colombia
+Fortaleza CEIF,Santiago Vivas,MF,28,Colombia
+Fortaleza CEIF,Teun Wilke,FW,29,Mexico
+Fortaleza CEIF,Jhon Solís,MF,30,Colombia
+Fortaleza CEIF,Mariano Vázquez,MF,32,Argentina
+Fortaleza CEIF,Jonathan Marulanda,DF,,Colombia
+Fortaleza CEIF,Jerónimo Barrera,MF,,Colombia
+Alianza FC,Johan Wallens,GK,1,Colombia
+Alianza FC,Kevin Moreno,DF,3,Colombia
+Alianza FC,Joseb Mosquera,DF,4,Colombia
+Alianza FC,Pedro Franco,DF,5,Colombia
+Alianza FC,Ever Meza,MF,6,Colombia
+Alianza FC,Jhair Castillo,MF,7,Colombia
+Alianza FC,Jesús Muñoz,FW,8,Colombia
+Alianza FC,Deinner Quiñones,MF,10,Colombia
+Alianza FC,Sergio Aponzá,MF,11,Colombia
+Alianza FC,Juan Camilo Chaverra,GK,12,Colombia
+Alianza FC,Charly Villegas,MF,14,Colombia
+Alianza FC,Carlos Esparragoza,MF,15,Colombia
+Alianza FC,Felipe Pardo,MF,17,Colombia
+Alianza FC,Cristian Vergara,FW,18,Colombia
+Alianza FC,Francesco Fiorelli,FW,19,Uruguay
+Alianza FC,Lucas Valencia,FW,20,Colombia
+Alianza FC,Fabián Cantillo,DF,21,Colombia
+Alianza FC,Jesús Figueroa,DF,22,Colombia
+Alianza FC,Israel Alba,DF,23,Colombia
+Alianza FC,Eduard Banguero,DF,24,Colombia
+Alianza FC,Josy Pérez,FW,25,Colombia
+Alianza FC,Howenn Rada,FW,26,Colombia
+Alianza FC,Yeiner Londoño,MF,27,Colombia
+Alianza FC,Jeison Osorio,MF,28,Colombia
+Alianza FC,Jean Rojas,DF,29,Colombia
+Alianza FC,Jhon Valoyes,FW,30,Colombia
+Alianza FC,Juan Viveros,DF,32,Colombia
+Alianza FC,Jhildrey Lasso,DF,33,Colombia
+Alianza FC,Eduar Esteban,GK,40,Colombia
+Alianza FC,Wiston Fernández,MF,55,Uruguay
+Alianza FC,Yilson Rosales,DF,60,Colombia
+Alianza FC,Misael Martínez,FW,77,Colombia
+Alianza FC,Leyner Palacios,FW,88,Colombia
+Alianza FC,Samuel Nieto,FW,,Colombia
+Alianza FC,Eudy Pérez,FW,,Colombia
+Boyacá Chicó,David Agudelo,GK,1,Colombia
+Boyacá Chicó,Daniel Polanco,DF,2,Colombia
+Boyacá Chicó,Camilo Quiceno,MF,3,Colombia
+Boyacá Chicó,Jefferson Mena,DF,4,Colombia
+Boyacá Chicó,Jhonier Alomía,DF,5,Colombia
+Boyacá Chicó,Juan Carlos Díaz,MF,6,Colombia
+Boyacá Chicó,Felipe Cifuentes,FW,7,Colombia
+Boyacá Chicó,Sebastián Salazar,MF,8,Colombia
+Boyacá Chicó,Isaac Camargo,FW,9,Colombia
+Boyacá Chicó,Yesus Cabrera,MF,10,Colombia
+Boyacá Chicó,Delio Ramírez,MF,11,Colombia
+Boyacá Chicó,Branndon Zapata,GK,12,Colombia
+Boyacá Chicó,Yaliston Martínez,DF,13,Colombia
+Boyacá Chicó,Cristian Blanco,DF,14,Colombia
+Boyacá Chicó,Sander Navarro,DF,15,Colombia
+Boyacá Chicó,Santiago Mera,MF,16,Colombia
+Boyacá Chicó,Estiven Sarria,MF,17,Colombia
+Boyacá Chicó,Junior Palacios,MF,18,Colombia
+Boyacá Chicó,Julián Castillo,FW,19,Colombia
+Boyacá Chicó,Sebastián Viveros,MF,20,Colombia
+Boyacá Chicó,Jacobo Pimentel,FW,21,Colombia
+Boyacá Chicó,Alejandro Maya,MF,22,Colombia
+Boyacá Chicó,Cristian Mosquera,DF,24,Colombia
+Boyacá Chicó,Juan Palma,DF,25,Colombia
+Boyacá Chicó,Rogerio Caicedo,GK,,Colombia
+Boyacá Chicó,David Quintero,GK,,Colombia
+Boyacá Chicó,Arlen Banguero,DF,,Colombia
+Boyacá Chicó,Andrés Aedo,MF,,Colombia
+Boyacá Chicó,Oscar Caicedo,MF,,Colombia
+Boyacá Chicó,Juan Peñaloza,MF,,Colombia
+Boyacá Chicó,Jhon Romaña,MF,,Colombia
+Deportivo Pasto,Ederson Cabezas,GK,1,Colombia
+Deportivo Pasto,Fainer Torijano,DF,2,Colombia
+Deportivo Pasto,Joyce Ossa,DF,3,Colombia
+Deportivo Pasto,Derik Osede,DF,4,Spain
+Deportivo Pasto,Nicolás Gil,DF,5,Colombia
+Deportivo Pasto,Santiago Jiménez,DF,6,Colombia
+Deportivo Pasto,Jonathan Perlaza,MF,7,Colombia
+Deportivo Pasto,Enrique Serje,MF,8,Colombia
+Deportivo Pasto,Jorge Obregón,FW,9,Colombia
+Deportivo Pasto,Diego Chávez,MF,10,Argentina
+Deportivo Pasto,Andrés Ibargüen,FW,11,Colombia
+Deportivo Pasto,Geovanni Banguera,GK,12,Colombia
+Deportivo Pasto,Harrinson Mancilla,MF,15,Colombia
+Deportivo Pasto,Mayer Gil,FW,16,El Salvador
+Deportivo Pasto,John Méndez,MF,17,Colombia
+Deportivo Pasto,Joider Micolta,FW,18,Colombia
+Deportivo Pasto,Patrick Preciado,FW,19,Colombia
+Deportivo Pasto,Yeison Tolosa,MF,22,Colombia
+Deportivo Pasto,Yéiler Góez,MF,23,Colombia
+Deportivo Pasto,Luis Marquínez,GK,24,Colombia
+Deportivo Pasto,Franco Leys,MF,25,Argentina
+Deportivo Pasto,Heiler Moreno,DF,26,Colombia
+Deportivo Pasto,Hervin Goyes,DF,27,Colombia
+Deportivo Pasto,Santiago Córdoba,FW,29,Colombia
+Deportivo Pasto,David Guerrero,MF,30,Colombia
+Deportivo Pasto,Luther Rueda,FW,31,Colombia
+Deportivo Pasto,Matías Pisano,MF,32,Argentina
+Deportivo Pasto,Mateo Garavito,DF,33,Colombia
+Deportivo Pasto,Frank Martínez,MF,35,Colombia
+Deportivo Pasto,Julián Quiñones,DF,36,Colombia
+Deportivo Pasto,Ramiro Morales,DF,,Colombia
+Deportivo Pasto,Gian Cabezas,MF,,Colombia
+Deportivo Pasto,Willian Ordóñez,MF,,Colombia
+Internacional de Bogotá,Wuilker Faríñez,GK,1,Venezuela
+Internacional de Bogotá,Carlos Vivas,DF,2,Venezuela
+Internacional de Bogotá,Esteban Valencia,DF,3,Colombia
+Internacional de Bogotá,Mateo Rodas,DF,4,Colombia
+Internacional de Bogotá,Larry Vásquez,MF,5,Colombia
+Internacional de Bogotá,Miguel Amaya,DF,6,Colombia
+Internacional de Bogotá,Fabricio Sanguinetti,MF,7,Uruguay
+Internacional de Bogotá,Diego Duarte,FW,9,Paraguay
+Internacional de Bogotá,Facundo Boné,MF,10,Uruguay
+Internacional de Bogotá,Cristian Dájome,FW,11,Colombia
+Internacional de Bogotá,Juan Carrasco,GK,12,Colombia
+Internacional de Bogotá,Miguel Pernía,DF,13,Venezuela
+Internacional de Bogotá,Mateo Santamaría,MF,14,Colombia
+Internacional de Bogotá,Yulián Gómez,DF,16,Colombia
+Internacional de Bogotá,Fabián Chaverra,MF,17,Colombia
+Internacional de Bogotá,Emanuel Arboleda,MF,18,Colombia
+Internacional de Bogotá,Yéider García,FW,19,Colombia
+Internacional de Bogotá,Joan Castro,DF,20,Colombia
+Internacional de Bogotá,Sebastián Girado,FW,22,Colombia
+Internacional de Bogotá,Johan Caballero,MF,23,Colombia
+Internacional de Bogotá,Rubén Manjarrés,MF,24,Colombia
+Internacional de Bogotá,Ronaldo Julio,DF,25,Colombia
+Internacional de Bogotá,Agustín Irazoque,MF,26,Argentina
+Internacional de Bogotá,Emilio Gutiérrez,FW,27,Colombia
+Internacional de Bogotá,Hather Cuesta,FW,28,Colombia
+Internacional de Bogotá,Arnol Agualimpia,DF,29,Colombia
+Internacional de Bogotá,Simón Zapata,GK,30,Colombia
+Internacional de Bogotá,Deivid Castro,MF,31,Colombia
+Internacional de Bogotá,Jhon Palomeque,FW,32,Colombia
+Internacional de Bogotá,Kevin Cataño,GK,33,Colombia
+Llaneros,Howell Mena,DF,2,Colombia
+Llaneros,Juan David Pertúz,DF,4,Colombia
+Llaneros,Eyder Restrepo,MF,5,Colombia
+Llaneros,Marlon Sierra,MF,6,Colombia
+Llaneros,Luis Miranda,FW,7,Colombia
+Llaneros,Juan José Ramírez,MF,8,Colombia
+Llaneros,Carlos Cortés,FW,9,Colombia
+Llaneros,Néider Ospina,MF,10,Colombia
+Llaneros,Luis Marimón,FW,11,Colombia
+Llaneros,Juan Camilo Loaiza,GK,12,Colombia
+Llaneros,Juan Castilla,MF,13,Colombia
+Llaneros,Kevin Rincón,FW,14,Colombia
+Llaneros,Jhojan Escobar,DF,16,Colombia
+Llaneros,Yorleys Mena,FW,17,Colombia
+Llaneros,Daniel Mantilla,MF,19,Colombia
+Llaneros,Brandon Chury,MF,20,Colombia
+Llaneros,Francisco Meza,DF,21,Colombia
+Llaneros,Roameth Romaña,GK,22,Colombia
+Llaneros,Alejandro Moralez,DF,23,Colombia
+Llaneros,Dennys Quintero,DF,26,Ecuador
+Llaneros,Léider Riascos,DF,29,Colombia
+Llaneros,Julián Beltrán,MF,30,Colombia
+Llaneros,Emilio Pardo,DF,31,Colombia
+Llaneros,Frank Castañeda,MF,32,Colombia
+Llaneros,Kelvin Osorio,MF,33,Colombia
+Llaneros,Kevin Caicedo,MF,35,Colombia
+Llaneros,Joel Contreras,FW,70,Colombia
+Llaneros,Jimmy Medranda,DF,94,Colombia
+Llaneros,Jhon Vásquez,MF,95,Colombia
+Llaneros,Daniel Quiñones,DF,99,Colombia
+Unión Magdalena,Víctor Cabezas,GK,1,Colombia
+Unión Magdalena,Manuel Ballesteros,DF,2,Colombia
+Unión Magdalena,Daniel Mera,DF,3,Colombia
+Unión Magdalena,Rodrigo Delvalle,DF,4,Paraguay
+Unión Magdalena,Jesús Peñaloza,DF,5,Colombia
+Unión Magdalena,Dilan Ortiz,DF,6,Colombia
+Unión Magdalena,Ruyery Blanco,FW,7,Colombia
+Unión Magdalena,Vicente Prado,MF,8,Colombia
+Unión Magdalena,Cristian Iguarán,FW,9,Colombia
+Unión Magdalena,José Mercado,MF,10,Colombia
+Unión Magdalena,David Mojica,GK,12,Colombia
+Unión Magdalena,Marcel Vergara,MF,13,Colombia
+Unión Magdalena,Juan Bautista Farías,FW,14,Argentina
+Unión Magdalena,Luis Narváez,MF,15,Colombia
+Unión Magdalena,Oscar Surmay,MF,16,Colombia
+Unión Magdalena,Gabriel Arrieta,FW,17,Colombia
+Unión Magdalena,Freddy Molina,DF,18,Venezuela
+Unión Magdalena,Fabián Mosquera,MF,19,Colombia
+Unión Magdalena,Juan José Vásquez,MF,20,Colombia
+Unión Magdalena,Juan Romero,FW,21,Colombia
+Unión Magdalena,Juan Diego Giraldo,MF,22,Colombia
+Unión Magdalena,Jimmy Congo,MF,23,Colombia
+Unión Magdalena,Miguel Cervantes,FW,24,Colombia
+Unión Magdalena,Winston Sagrera,DF,25,Colombia
+Unión Magdalena,Santiago Franco,FW,26,Colombia
+Unión Magdalena,Jhon Lerma,DF,27,Colombia
+Unión Magdalena,Kevin Salazar,MF,28,Colombia
+Unión Magdalena,Jairo Pimienta,MF,29,Colombia
+Unión Magdalena,Giancarlo García,FW,30,Colombia
+Unión Magdalena,Manuel Tasso,GK,34,Argentina
+Unión Magdalena,Valentín Escalante,FW,40,Argentina
+Atlético Huila,Néider Parra,DF,3,Colombia
+Atlético Huila,César Haydar,DF,4,Colombia
+Atlético Huila,Andrés Román,DF,6,Colombia
+Atlético Huila,Marlos Moreno,FW,7,Colombia
+Atlético Huila,Mateus Uribe,MF,8,Colombia
+Atlético Huila,Alfredo Morelos,FW,9,Colombia
+Atlético Huila,Edwin Cardona,MF,10,Colombia
+Atlético Huila,Nicolás Rodríguez,FW,13,Colombia
+Atlético Huila,Felipe Marín,MF,14,Colombia
+Atlético Huila,Andrés Reyes,DF,15,Colombia
+Atlético Huila,William Tesillo,DF,16,Colombia
+Atlético Huila,Cristian Arango,FW,17,Colombia
+Atlético Huila,Juan Rengifo,MF,19,Colombia
+Atlético Huila,Milton Casco,DF,20,Argentina
+Atlético Huila,Jorman Campuzano,MF,21,Colombia
+Atlético Huila,Elías Cabrera,MF,22,Argentina
+Atlético Huila,James Rodríguez,MF,23,Colombia
+Atlético Huila,Juan Rosa,MF,24,Colombia
+Atlético Huila,Luis Marquinez,GK,25,Colombia
+Atlético Huila,Elkin Rivero,MF,26,Colombia
+Atlético Huila,Yeicar Perlaza,DF,27,Colombia
+Atlético Huila,Andrés Sarmiento,FW,29,Colombia
+Atlético Huila,Kevin Parra,MF,30,Colombia
+Atlético Huila,Xavi Ríos,DF,31,Colombia
+Atlético Huila,Samuel Velásquez,DF,33,Colombia
+Atlético Huila,Franco Armani,GK,34,Argentina
+Atlético Huila,Matías Lozano,MF,35,Colombia
+Atlético Huila,Luis Landázuri,MF,37,Colombia
+Atlético Huila,Edimer Zea,GK,44,Colombia
+Atlético Huila,Juan Manuel Zapata,MF,80,Colombia
+Atlético Huila,Ian Poveda,FW,99,Colombia

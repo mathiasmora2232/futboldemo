@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malta Clubs - default</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+    <div class="scroll-indicator">
+        <div class="scroll-progress" id="scrollProgress"></div>
+    </div>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-with-flag">
+                <img src="https://flagcdn.com/32x24/mt.png" alt="Malta Flag" class="country-flag">
+                <h1 class="hero-title">Malta Clubs</h1>
+            </div>
+            <p class="hero-subtitle">Browse all clubs from Malta in the default datapack</p>
+        </div>
+    </section>
+
+    <div class="main-content">
+        <div class="container content-wrapper">
+            <div class="navigation-links">
+                <a href="../index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="../clubs/index.html" class="nav-link"><i class="fas fa-shield-alt"></i> Clubs Directory</a>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <div class="section-icon"><i class="fas fa-info-circle"></i></div>
+                    Country Information
+                </h2>
+                <div class="info-box">
+                    <p><strong>Country ID:</strong> 120</p>
+                    <p class="note-box">Use this ID when creating customizations for this country.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">
+                    <div class="section-icon"><i class="fas fa-shield-alt"></i></div>
+                    Clubs
+                </h2>
+                <div class="clubs-grid">
+                    
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Hamrun Warriors</strong> | Club ID: 1843 | Stadium ID: 1843</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1843')">
+                                    <h4 class="players-title">Squad Players (11)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1843">
+                                    <div class="table-responsive">
+                                        <table class="default-table">
+                        <thead>
+                            <tr>
+                                <th class="id-column">ID</th>
+                                <th class="nationality-column"></th>
+                                <th class="position-column">Position</th>
+                                <th class="name-column">Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="id-column">873597</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">GK</td>
+                                <td class="name-column">Edson Caetano</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">462223</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/it.webp" alt="it Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Fabio Ferrari</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">863078</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Joseph Sciberras</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">1366690</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Arthur Carlos</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">309472</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">DM</td>
+                                <td class="name-column">Raymond Galea</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">395697</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/fr.webp" alt="fr Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Quentin Richard</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">274326</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/rs.webp" alt="rs Flag" class="country-flag"></td>
+                                <td class="position-column">DM</td>
+                                <td class="name-column">Dragan Radosavljevic</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">96630</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/hr.webp" alt="hr Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Damir Kralj</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">191723</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Matthew Calleja</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">707421</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/it.webp" alt="it Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Pierluigi Bernardi</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">273689</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Jonathan Malta</td>
+                            </tr>
+</tbody></table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Floran City</strong> | Club ID: 1842 | Stadium ID: 1842</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1842')">
+                                    <h4 class="players-title">Squad Players (11)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1842">
+                                    <div class="table-responsive">
+                                        <table class="default-table">
+                        <thead>
+                            <tr>
+                                <th class="id-column">ID</th>
+                                <th class="nationality-column"></th>
+                                <th class="position-column">Position</th>
+                                <th class="name-column">Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="id-column">569352</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">GK</td>
+                                <td class="name-column">José Azevedo</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">324366</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">LB</td>
+                                <td class="name-column">Raymond Bugeja</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">874288</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Fabio Nogueira</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">547743</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Mario Pace</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">609725</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Tristan White</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">726052</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ar.webp" alt="ar Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Lucas Vega</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">553338</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ba.webp" alt="ba Flag" class="country-flag"></td>
+                                <td class="position-column">DM</td>
+                                <td class="name-column">Dusan Hadzimerovic</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">323053</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Clint Busuttil</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">309980</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ar.webp" alt="ar Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">César Romero</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">226085</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/hr.webp" alt="hr Flag" class="country-flag"></td>
+                                <td class="position-column">RW</td>
+                                <td class="name-column">Slavko Balić</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">429311</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ba.webp" alt="ba Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Leonard Aljukic</td>
+                            </tr>
+</tbody></table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Birk Valley</strong> | Club ID: 1840 | Stadium ID: 1840</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1840')">
+                                    <h4 class="players-title">Squad Players (11)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1840">
+                                    <div class="table-responsive">
+                                        <table class="default-table">
+                        <thead>
+                            <tr>
+                                <th class="id-column">ID</th>
+                                <th class="nationality-column"></th>
+                                <th class="position-column">Position</th>
+                                <th class="name-column">Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="id-column">497103</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">GK</td>
+                                <td class="name-column">Adrian Mercieca</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">569829</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Simon Debattista</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">522979</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Everton Santos</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">455980</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/us.webp" alt="us Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Jimmy Patel</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">198722</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Clint Sam</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">639314</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Carlos Mariano</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">476714</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Owen Camilleri</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">466116</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/rs.webp" alt="rs Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Marko Ristić</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">465495</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Omar Cassar</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">673971</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ng.webp" alt="ng Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Ajayi Sule</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">411979</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Christopher Ellul</td>
+                            </tr>
+</tbody></table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Hibernia Malta</strong> | Club ID: 1844 | Stadium ID: 1844</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1844')">
+                                    <h4 class="players-title">Squad Players (11)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1844">
+                                    <div class="table-responsive">
+                                        <table class="default-table">
+                        <thead>
+                            <tr>
+                                <th class="id-column">ID</th>
+                                <th class="nationality-column"></th>
+                                <th class="position-column">Position</th>
+                                <th class="name-column">Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="id-column">421764</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/it.webp" alt="it Flag" class="country-flag"></td>
+                                <td class="position-column">GK</td>
+                                <td class="name-column">Alessio Valentini</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">411964</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Carmelo Mifsud</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">568713</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Charlie Abela</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">441381</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ar.webp" alt="ar Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Edgardo Moyano</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">867883</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ng.webp" alt="ng Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Peter Michael</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">292057</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/au.webp" alt="au Flag" class="country-flag"></td>
+                                <td class="position-column">LB</td>
+                                <td class="name-column">Jack Thomas</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">727091</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/be.webp" alt="be Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">J. van den Broeck</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">353568</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">David Cini</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">198716</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">DM</td>
+                                <td class="name-column">Richard Cilia</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">290655</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">LW</td>
+                                <td class="name-column">Glenn Parnis</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">287191</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/at.webp" alt="at Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Markus Winter</td>
+                            </tr>
+</tbody></table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Sliema Heroes</strong> | Club ID: 1856 | Stadium ID: 1856</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1856')">
+                                    <h4 class="players-title">Squad Players (12)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1856">
+                                    <div class="table-responsive">
+                                        <table class="default-table">
+                        <thead>
+                            <tr>
+                                <th class="id-column">ID</th>
+                                <th class="nationality-column"></th>
+                                <th class="position-column">Position</th>
+                                <th class="name-column">Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+
+                            <tr>
+                                <td class="id-column">125033</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">GK</td>
+                                <td class="name-column">Dylan Fenech</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">324369</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Melvin Mifsud</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">561457</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Manoel Pereira</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">564167</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">RB</td>
+                                <td class="name-column">Christian Calleja</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">165468</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mk.webp" alt="mk Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Blagoja Redzepi</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">63487</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/gr.webp" alt="gr Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Alexandros Tsatsas</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">198738</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Manwel Cini</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">655691</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/ng.webp" alt="ng Flag" class="country-flag"></td>
+                                <td class="position-column">LW</td>
+                                <td class="name-column">Kazeem James</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">143848</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/br.webp" alt="br Flag" class="country-flag"></td>
+                                <td class="position-column">CB</td>
+                                <td class="name-column">Paulo Mateus</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">491026</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Wayne Saliba</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">241116</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">CF</td>
+                                <td class="name-column">Andrew Caruana</td>
+                            </tr>
+
+                            <tr>
+                                <td class="id-column">409153</td>
+                                <td class="nationality-column"><img src="https://flagcdn.com/w20/mt.webp" alt="mt Flag" class="country-flag"></td>
+                                <td class="position-column">AM</td>
+                                <td class="name-column">Joe Vassallo</td>
+                            </tr>
+</tbody></table>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4 searchable-item">
+                        <div class="card club-card">
+                            <div class="club-header">
+                                <i class="fas fa-shield-alt club-icon"></i>
+                                <span><strong>Xlokk United</strong> | Club ID: 1846 | Stadium ID: 1846</span>
+                            </div>
+                            <div class="players-section">
+                                <div class="players-header" onclick="toggleClubPlayers('1846')">
+                                    <h4 class="players-title">Squad Players (0)</h4>
+                                    <div class="players-toggle">
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                </div>
+                                <div class="players-content collapsed" data-club-players-id="1846">
+                                    <div class="table-responsive">
+                                        <div class="no-players-message">
+                        <p><i class="fas fa-info-circle"></i> No players currently assigned to this club.</p>
+                        <p class="auto-generate-note">Players will be auto-generated when a new career is created in the game.</p>
+                    </div>
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>World Soccer Champs Datapack Customization Guide for default</p>
+        </div>
+    </footer>
+
+    <script src="../../js/scripts.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"5f445dcbe9084fc7b40f200df7df9ec7","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

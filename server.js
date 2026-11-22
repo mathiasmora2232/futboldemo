@@ -21,12 +21,14 @@ const HOST = process.env.HOST || '0.0.0.0';
 const app = express();
 
 // ============ MIDDLEWARE ============
-app.use(express.json());
+app.use(express.json({ limit: '200mb' }));
 app.use(express.urlencoded({ extended: true }));
 
 // Servir archivos estáticos
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.static(path.join(__dirname, '.')));
+// Escudos y logos del datapack (usados como /datapack/club_logos/ID.webp)
+app.use('/datapack', express.static(path.join(__dirname, 'datapack all competitions logos'), { maxAge: '7d' }));
 
 // ============ DATAPACK API ============
 let datapackAPI;
@@ -41,6 +43,24 @@ async function initServer() {
     } catch (err) {
       console.warn('⚠️  Datapack API no disponible (ok para desarrollo básico)');
       console.warn(`   ${err.message}\n`);
+    }
+
+    // Base de datos PostgreSQL (opcional: requiere DATABASE_URL)
+    try {
+      const db = require('./src/api/db');
+      const st = await db.initDB();
+      db.registerRoutes(app, express);
+      console.log(st.enabled ? '🗄️  Base de datos: conectada (PostgreSQL)' : `🗄️  Base de datos: desactivada (${st.reason}) · se usa el navegador`);
+    } catch (err) {
+      console.warn('⚠️  Base de datos no disponible:', err.message);
+    }
+
+    // IA para redes sociales (opcional: requiere OPENAI_API_KEY)
+    try {
+      require('./src/api/ai-social').initAISocial(app);
+      console.log(process.env.OPENAI_API_KEY ? '🤖 IA de redes sociales: activada' : '🤖 IA de redes sociales: desactivada (sin OPENAI_API_KEY)');
+    } catch (err) {
+      console.warn('⚠️  IA de redes sociales no disponible:', err.message);
     }
 
     // ============ RUTAS PRINCIPALES ============
