@@ -1,0 +1,584 @@
+club,nombre,posicion,dorsal,nacionalidad
+Atlético Mineiro,Gabriel Delfim,GK,1,BRAZIL
+Atlético Mineiro,Natanael,DF,2,BRAZIL
+Atlético Mineiro,Léo Duarte,DF,3,BRAZIL
+Atlético Mineiro,Ruan Tressoldi,DF,4,BRAZIL
+Atlético Mineiro,Alexsander,MF,5,BRAZIL
+Atlético Mineiro,Renan Lodi,DF,6,BRAZIL
+Atlético Mineiro,Fred,MF,7,BRAZIL
+Atlético Mineiro,Maycon,MF,8,BRAZIL
+Atlético Mineiro,Mateo Cassierra,FW,9,COLOMBIA
+Atlético Mineiro,Gustavo Scarpa,MF,10,BRAZIL
+Atlético Mineiro,Bernard,MF,11,BRAZIL
+Atlético Mineiro,Lyanco,DF,13,BRAZIL
+Atlético Mineiro,Vitor Hugo,DF,14,BRAZIL
+Atlético Mineiro,Kevin Castaño,MF,15,COLOMBIA
+Atlético Mineiro,Igor Gomes,MF,17,BRAZIL
+Atlético Mineiro,Thiago Borbas,FW,18,URUGUAY
+Atlético Mineiro,Reinier,MF,19,BRAZIL
+Atlético Mineiro,Alan Franco,MF,21,ECUADOR
+Atlético Mineiro,Everson,GK,22,BRAZIL
+Atlético Mineiro,Ángelo Preciado,DF,23,ECUADOR
+Atlético Mineiro,Tomás Pérez,MF,25,ARGENTINA
+Atlético Mineiro,Alan Minda,FW,27,ECUADOR
+Atlético Mineiro,Tomás Cuello,FW,28,ARGENTINA
+Atlético Mineiro,Cauã Soares,FW,29,BRAZIL
+Atlético Mineiro,Victor Hugo,MF,30,BRAZIL
+Atlético Mineiro,Robert,GK,31,BRAZIL
+Atlético Mineiro,Kauã Pascini,DF,36,BRAZIL
+Atlético Mineiro,Índio,MF,38,BRAZIL
+Atlético Mineiro,Mamady Cissé,MF,39,GUINEA
+Atlético Mineiro,Vitão,DF,40,BRAZIL
+Atlético Mineiro,Pedro Cobra,GK,46,BRAZIL
+Atlético Mineiro,Dudu,FW,92,BRAZIL
+Ceará,Richard Costa,GK,1,BRAZIL
+Ceará,Rafael Ramos,DF,2,PORTUGAL
+Ceará,Thalisson,DF,3,BRAZIL
+Ceará,Luizão,DF,4,BRAZIL
+Ceará,Sávio,DF,6,BRAZIL
+Ceará,Giovanni Pavani,MF,7,BRAZIL
+Ceará,Matheus Araújo,MF,8,BRAZIL
+Ceará,Wendel Silva,FW,9,BRAZIL
+Ceará,Lucas Mugni,MF,10,ARGENTINA
+Ceará,Sanchez,DF,12,BRAZIL
+Ceará,Luiz Otávio,DF,13,BRAZIL
+Ceará,Rian Santana,FW,16,BRAZIL
+Ceará,Júlio César,DF,18,BRAZIL
+Ceará,Nicolás Ferreira,FW,20,URUGUAY
+Ceará,Matheus Nogueira,GK,22,BRAZIL
+Ceará,Caíque França,GK,23,BRAZIL
+Ceará,Vinicius Zanocelo,MF,25,BRAZIL
+Ceará,Richardson,MF,26,BRAZIL
+Ceará,Vina,MF,29,BRAZIL
+Ceará,Bryan Borges,DF,31,BRAZIL
+Ceará,Éder,DF,33,BRAZIL
+Ceará,Melk,MF,40,BRAZIL
+Ceará,Pedro Gilmar,DF,63,BRAZIL
+Ceará,Saulo Mineiro,FW,73,BRAZIL
+Ceará,Lenny Lobato,FW,77,BRAZIL
+Ceará,João Gabriel,MF,81,BRAZIL
+Ceará,Kauã Ziegler,FW,90,BRAZIL
+Ceará,Renzo López,FW,94,URUGUAY
+Ceará,Lucca,FW,99,BRAZIL
+Corinthians,Hugo Souza,GK,1,Brazil
+Corinthians,Matheuzinho,DF,2,Brazil
+Corinthians,Gabriel Paulista,DF,3,Brazil
+Corinthians,João Pedro,DF,4,Brazil
+Corinthians,André Ramalho,DF,5,Brazil
+Corinthians,Breno Bidon,MF,7,Brazil
+Corinthians,Rodrigo Garro,MF,8,Argentina
+Corinthians,Yuri Alberto,FW,9,Brazil
+Corinthians,Memphis Depay,FW,10,Netherlands
+Corinthians,Vitinho,MF,11,Brazil
+Corinthians,Gustavo Henrique,DF,13,Brazil
+Corinthians,Raniele,MF,14,Brazil
+Corinthians,Pedro Raul,FW,18,Brazil
+Corinthians,André Carrillo,MF,19,Peru
+Corinthians,Pedro Milans,DF,20,Uruguay
+Corinthians,Matheus Bidu,DF,21,Brazil
+Corinthians,Matheus Pereira,MF,23,Brazil
+Corinthians,Fabrizio Angileri,DF,26,Argentina
+Corinthians,Allan,MF,29,Brazil
+Corinthians,Kayke,FW,31,Brazil
+Corinthians,Charles,MF,35,Brazil
+Corinthians,Kaio César,FW,37,Brazil
+Corinthians,Felipe Longo,GK,40,Brazil
+Corinthians,Hugo Farias,DF,46,Brazil
+Corinthians,André,MF,49,Brazil
+Corinthians,Kauê,GK,51,Brazil
+Corinthians,Zakaria Labyad,MF,52,Morocco
+Corinthians,Luiz Gustavo,MF,54,Brazil
+Corinthians,Iago Machado,DF,55,Brazil
+Corinthians,Gui Negão,FW,56,Brazil
+Corinthians,Dieguinho,FW,61,Brazil
+Corinthians,Jesse Lingard,MF,77,England
+Corinthians,Alex Santana,MF,80,Brazil
+Cruzeiro,Cássio,GK,1,BRAZIL
+Cruzeiro,Kauã Moraes,DF,2,BRAZIL
+Cruzeiro,Zé Lucas,MF,5,BRAZIL
+Cruzeiro,Matías Viña,DF,6,URUGUAY
+Cruzeiro,Matheus Henrique,MF,7,BRAZIL
+Cruzeiro,Gerson,MF,8,BRAZIL
+Cruzeiro,Bruno Rodrigues,FW,9,BRAZIL
+Cruzeiro,Matheus Pereira,MF,10,BRAZIL
+Cruzeiro,Marquinhos,FW,11,BRAZIL
+Cruzeiro,William,DF,12,BRAZIL
+Cruzeiro,Fabrício Bruno,DF,15,BRAZIL
+Cruzeiro,Lucas Silva,MF,16,BRAZIL
+Cruzeiro,Luis Sinisterra,FW,17,COLOMBIA
+Cruzeiro,Kaio Jorge,FW,19,BRAZIL
+Cruzeiro,Wesley,FW,20,BRAZIL
+Cruzeiro,Néiser Villarreal,FW,22,COLOMBIA
+Cruzeiro,Fagner,DF,23,BRAZIL
+Cruzeiro,Marcelo Eráclito,GK,24,BRAZIL
+Cruzeiro,Lucas Villalba,DF,25,ARGENTINA
+Cruzeiro,Gabriel Rojas,DF,27,ARGENTINA
+Cruzeiro,Lucas Romero,MF,29,ARGENTINA
+Cruzeiro,Jonathan Jesus,DF,34,BRAZIL
+Cruzeiro,Rhuan Gabriel,MF,40,BRAZIL
+Cruzeiro,Léo Aragão,GK,41,BRAZIL
+Cruzeiro,João Marcelo,DF,43,BRAZIL
+Cruzeiro,Vitor Lamounier,GK,51,BRAZIL
+Cruzeiro,Rayan Lelis,FW,57,BRAZIL
+Cruzeiro,João Costa,FW,67,PORTUGAL
+Cruzeiro,Kaique Kenji,FW,70,BRAZIL
+Cruzeiro,Gabriel Pec,FW,77,BRAZIL
+Cruzeiro,Otávio,GK,81,BRAZIL
+Cruzeiro,Wanderson,FW,94,BELGIUM
+Cruzeiro,Luciano Rodríguez,FW,97,URUGUAY
+Cruzeiro,Keny Arroyo,FW,99,ECUADOR
+Flamengo,Agustín Rossi,GK,1,ARGENTINA
+Flamengo,Guillermo Varela,DF,2,URUGUAY
+Flamengo,Léo Ortiz,DF,3,Brazil
+Flamengo,Léo Pereira,DF,4,BRAZIL
+Flamengo,Erick Pulgar,MF,5,CHILE
+Flamengo,Ayrton Lucas,DF,6,BRAZIL
+Flamengo,Luiz Araújo,FW,7,BRAZIL
+Flamengo,Saúl Ñíguez,MF,8,SPAIN
+Flamengo,Pedro,FW,9,BRAZIL
+Flamengo,Giorgian de Arrascaeta,MF,10,URUGUAY
+Flamengo,Lucas Paquetá,MF,11,BRAZIL
+Flamengo,Danilo,DF,13,BRAZIL
+Flamengo,Anthony Valencia,FW,14,ECUADOR
+Flamengo,Jorge Carrascal,MF,15,COLOMBIA
+Flamengo,Samuel Lino,FW,16,BRAZIL
+Flamengo,Nicolás de la Cruz,MF,18,URUGUAY
+Flamengo,Gonzalo Plata,FW,19,ECUADOR
+Flamengo,Jorginho,MF,21,ITALY
+Flamengo,Emerson Royal,DF,22,BRAZIL
+Flamengo,Alex Sandro,DF,26,BRAZIL
+Flamengo,Bruno Henrique,FW,27,BRAZIL
+Flamengo,Joaquín Freitas,FW,30,ARGENTINA
+Flamengo,Andrew,GK,42,BRAZIL
+Flamengo,Vitão,DF,44,BRAZIL
+Flamengo,Dyogo Alves,GK,49,BRAZIL
+Flamengo,Evertton Araújo,MF,52,BRAZIL
+Flamengo,João Victor,DF,61,BRAZIL
+Fluminense,Fábio,GK,1,BRAZIL
+Fluminense,Samuel Xavier,DF,2,BRAZIL
+Fluminense,Thiago Silva,DF,3,BRAZIL
+Fluminense,Ignácio,DF,4,BRAZIL
+Fluminense,Renê,DF,6,BRAZIL
+Fluminense,Hulk,FW,7,BRAZIL
+Fluminense,Matheus Martinelli,MF,8,BRAZIL
+Fluminense,John Kennedy,FW,9,BRAZIL
+Fluminense,Ganso,MF,10,BRAZIL
+Fluminense,Jefferson Savarino,MF,11,VENEZUELA
+Fluminense,Guilherme Arana,DF,13,BRAZIL
+Fluminense,Germán Cano,FW,14,ARGENTINA
+Fluminense,Nonato,MF,16,BRAZIL
+Fluminense,Agustín Canobbio,FW,17,URUGUAY
+Fluminense,Rodrigo Castillo,FW,19,ARGENTINA
+Fluminense,Igor Rabello,DF,21,BRAZIL
+Fluminense,Juan Pablo Freytes,DF,22,ARGENTINA
+Fluminense,Guga,DF,23,BRAZIL
+Fluminense,Alisson,MF,25,BRAZIL
+Fluminense,Marcelo Pitaluga,GK,27,BRAZIL
+Fluminense,Riquelme,FW,28,BRAZIL
+Fluminense,Julián Millán,DF,29,COLOMBIA
+Fluminense,Yeferson Soteldo,FW,30,VENEZUELA
+Fluminense,Lucho Acosta,MF,32,ARGENTINA
+Fluminense,Hércules,MF,35,BRAZIL
+Fluminense,Jemmes,DF,44,BRAZIL
+Fluminense,Júlio Fidelis,DF,46,BRAZIL
+Fluminense,Kevin Serna,FW,90,COLOMBIA
+Fluminense,Otávio,MF,94,BRAZIL
+Fluminense,Vitor Eudes,GK,98,BRAZIL
+Fortaleza,João Ricardo,GK,1,Brazil
+Fortaleza,Lucas Gazal,DF,3,Brazil
+Fortaleza,Luan Freitas,DF,4,Brazil
+Fortaleza,Pierre,MF,5,Brazil
+Fortaleza,Tomás Cardona,DF,6,Argentina
+Fortaleza,Ronald,MF,8,Brazil
+Fortaleza,Juan Miritello,FW,9,Argentina
+Fortaleza,Lucas Crispim,MF,10,Brazil
+Fortaleza,Vitinho,FW,11,Brazil
+Fortaleza,Kaio Henrique,DF,12,Brazil
+Fortaleza,Maurício Mucuri,DF,13,Brazil
+Fortaleza,Magrão,GK,15,Brazil
+Fortaleza,Pedro Henrique,FW,16,Brazil
+Fortaleza,Nathan Fogaça,FW,17,Brazil
+Fortaleza,Gabriel Fuentes,DF,18,Colombia
+Fortaleza,Lucas Emanoel,MF,19,Brazil
+Fortaleza,Jaílson,MF,20,Brazil
+Fortaleza,Juan Cantillo,MF,21,Colombia
+Fortaleza,Maílton,DF,22,Brazil
+Fortaleza,Neris,DF,23,Brazil
+Fortaleza,Vinícius Silvestre,GK,25,Brazil
+Fortaleza,Paulinho,DF,28,Brazil
+Fortaleza,Rodrigo Santos,MF,29,Brazil
+Fortaleza,Welliton,FW,31,Brazil
+Fortaleza,Luiz Fernando,FW,32,Brazil
+Fortaleza,Kauã Rocha,DF,33,Brazil
+Fortaleza,Bastos,DF,34,ANGOLA
+Fortaleza,Bruninho,MF,35,Brazil
+Fortaleza,Ryan,MF,37,Brazil
+Fortaleza,Lucca Prior,MF,38,Brazil
+Fortaleza,Cássio,GK,41,Brazil
+Fortaleza,Rodriguinho,FW,75,Brazil
+Fortaleza,Paulo Baya,FW,77,Brazil
+Fortaleza,Lucas Sasha,MF,88,Brazil
+Fortaleza,Chico da Costa,FW,91,Brazil
+Grêmio,Weverton,GK,1,Brazil
+Grêmio,Fabián Balbuena,DF,2,Paraguay
+Grêmio,Wagner Leonardo,DF,3,Brazil
+Grêmio,Walter Kannemann,DF,4,Argentina
+Grêmio,Juan Nardoni,MF,5,Argentina
+Grêmio,Gustavo Martins,DF,6,Brazil
+Grêmio,Cristian Pavon,FW,7,Argentina
+Grêmio,Erick Noriega,MF,8,Peru
+Grêmio,Francis Amuzu,FW,9,Ghana
+Grêmio,Filip Krovinović,MF,10,Croatia
+Grêmio,Tetê,FW,11,Brazil
+Grêmio,Gabriel Grando,GK,12,Brazil
+Grêmio,Marcos Rocha,DF,14,Brazil
+Grêmio,Danilo Barbosa,MF,15,Brazil
+Grêmio,Dodi,MF,17,Brazil
+Grêmio,João Pedro,DF,18,Brazil
+Grêmio,Mathías Villasanti,MF,20,Paraguay
+Grêmio,Martin Braithwaite,FW,22,Denmark
+Grêmio,Marlon,DF,23,Brazil
+Grêmio,Thiago Beltrame,GK,24,Brazil
+Grêmio,Diego Caito,DF,27,Brazil
+Grêmio,Matheus Nascimento,FW,30,Brazil
+Grêmio,Gabriel Menegon,GK,31,Brazil
+Grêmio,Caio Paulista,DF,38,Brazil
+Grêmio,Tiago,MF,39,Brazil
+Grêmio,Athos,DF,42,Brazil
+Grêmio,Luis Eduardo,DF,43,Brazil
+Grêmio,Roger,MF,47,Brazil
+Grêmio,Pedro Gabriel,DF,54,Brazil
+Grêmio,Riquelme,MF,65,Brazil
+Grêmio,Jovane Cabral,FW,77,Cape Verde
+Grêmio,Wallace,DF,82,Brazil
+Grêmio,Carlos Vinícius,FW,95,Brazil
+Grêmio,José Enamorado,FW,99,Colombia
+Internacional,Sergio Rochet,GK,1,Uruguay
+Internacional,Guillermo Maripán,DF,3,Chile
+Internacional,Félix Torres,DF,4,Ecuador
+Internacional,Rodrigo Villagra,MF,5,Argentina
+Internacional,Matheus Bahia,DF,6,Brazil
+Internacional,Johan Carbonero,FW,7,Colombia
+Internacional,Bruno Henrique,MF,8,Brazil
+Internacional,Alerrandro,FW,9,Brazil
+Internacional,Alan Patrick,MF,10,Brazil
+Internacional,Kayky,FW,11,Brazil
+Internacional,Anthoni,GK,12,Brazil
+Internacional,Bruno Gomes,DF,15,Brazil
+Internacional,Ronaldo,MF,16,Brazil
+Internacional,Niclas Eliasson,FW,17,Sweden
+Internacional,Juninho,DF,18,Brazil
+Internacional,Kauan Jesus,GK,22,Brazil
+Internacional,Matheus Cunha,GK,23,Brazil
+Internacional,Gabriel Mercado,DF,25,Argentina
+Internacional,Alexandro Bernabei,DF,26,Argentina
+Internacional,Paulinho,MF,27,Brazil
+Internacional,Vitinho,FW,28,Brazil
+Internacional,Thiago Maia,MF,29,Brazil
+Internacional,Calebe,MF,30,Brazil
+Internacional,Diego Esser,GK,32,Brazil
+Internacional,Braian Aguirre,DF,35,Argentina
+Internacional,Victor Gabriel,DF,41,Brazil
+Juventude,Raí Ramos,DF,2,Brazil
+Juventude,Titi,DF,3,Brazil
+Juventude,Messias,DF,4,Brazil
+Juventude,Luan Martins,MF,5,Brazil
+Juventude,Wadson,DF,6,Brazil
+Juventude,Pablo Roberto,MF,7,Brazil
+Juventude,Lucas Mineiro,MF,8,Brazil
+Juventude,Alan Kardec,FW,9,Brazil
+Juventude,Marcos Paulo Costa,FW,10,Portugal
+Juventude,Fábio Lima,FW,11,Brazil
+Juventude,Pedro Rocha,GK,12,Brazil
+Juventude,Aderlan,DF,13,Brazil
+Juventude,Diogo Barbosa,DF,16,Brazil
+Juventude,Manuel Castro,FW,17,Uruguay
+Juventude,Luis Amarilla,FW,18,Paraguay
+Juventude,Allanzinho,FW,20,Brazil
+Juventude,Ruan Carneiro,GK,21,Brazil
+Juventude,Nathan Santos,DF,22,Brazil
+Juventude,Alisson Safira,FW,25,Brazil
+Juventude,Iba Ly,MF,26,Senegal
+Juventude,Ray Breno,MF,27,Brazil
+Juventude,Alan Ruschel,DF,28,Brazil
+Juventude,Gabriel Pires,MF,29,Brazil
+Juventude,Patryck Lanza,DF,30,Brazil
+Juventude,Zé Henrique,GK,31,Brazil
+Juventude,Rodrigo Sam,DF,34,Brazil
+Juventude,Bernardo,DF,43,Brazil
+Juventude,Luis Mandaca,MF,44,Brazil
+Juventude,Marcos Paulo Lima,DF,47,Brazil
+Juventude,Lucas Alves,FW,72,Brazil
+Juventude,Juan Christian,FW,73,Brazil
+Juventude,Raí Silva,MF,75,Brazil
+Juventude,Davi Góes,MF,88,Brazil
+Juventude,Jandrei,GK,93,Brazil
+Juventude,Gabriel Pinheiro,DF,97,Brazil
+Juventude,Luiz Eduardo,DF,,Brazil
+Mirassol,Georgemy,GK,1,Brazil
+Mirassol,Lucas Oliveira,DF,2,Brazil
+Mirassol,Willian Machado,DF,3,Brazil
+Mirassol,Japa,MF,5,Brazil
+Mirassol,Reinaldo,DF,6,Brazil
+Mirassol,Shaylon,MF,7,Brazil
+Mirassol,Denilson,MF,8,Brazil
+Mirassol,Zé Roberto,FW,9,Brazil
+Mirassol,Chico Kim,MF,10,Brazil
+Mirassol,Negueba,FW,11,Brazil
+Mirassol,Victor Luis,DF,12,Brazil
+Mirassol,Gustavo Silva,FW,16,Brazil
+Mirassol,Fernandinho,FW,17,Brazil
+Mirassol,Elias,DF,18,Brazil
+Mirassol,Daniel Borges,DF,20,Brazil
+Mirassol,José Aldo,MF,21,Brazil
+Mirassol,Walter,GK,22,Brazil
+Mirassol,Alex Muralha,GK,23,Brazil
+Mirassol,Neto Moura,MF,25,Brazil
+Mirassol,Bruno Santos,FW,30,Brazil
+Mirassol,Igor Formiga,DF,32,Brazil
+Mirassol,Eduardo,MF,33,Brazil
+Mirassol,João Victor,DF,34,Brazil
+Mirassol,Gabriel Knesowitsch,DF,44,Brazil
+Mirassol,Marcelinho,DF,53,Brazil
+Mirassol,Gustavo Cazonatti,MF,55,Brazil
+Mirassol,Alesson,FW,77,Brazil
+Mirassol,Wallisson,MF,80,Brazil
+Mirassol,Thomazella,GK,90,Brazil
+Mirassol,Edson Carioca,FW,95,Brazil
+Mirassol,Carlos Eduardo,FW,96,Brazil
+Mirassol,André Luis,FW,99,Brazil
+Palmeiras,Carlos Miguel,GK,1,BRAZIL
+Palmeiras,Alexander Barboza,DF,2,ARGENTINA
+Palmeiras,Bruno Fuchs,DF,3,BRAZIL
+Palmeiras,Agustín Giay,DF,4,ARGENTINA
+Palmeiras,Jefté,DF,6,BRAZIL
+Palmeiras,Felipe Anderson,MF,7,BRAZIL
+Palmeiras,Andreas Pereira,MF,8,BRAZIL
+Palmeiras,Vitor Roque,FW,9,BRAZIL
+Palmeiras,Paulinho,FW,10,BRAZIL
+Palmeiras,Jhon Arias,FW,11,COLOMBIA
+Palmeiras,Khellven,DF,12,BRAZIL
+Palmeiras,Marcelo Lomba,GK,14,BRAZIL
+Palmeiras,Gustavo Gómez,DF,15,PARAGUAY
+Palmeiras,Marlon Freitas,MF,17,BRAZIL
+Palmeiras,Maurício,MF,18,PARAGUAY
+Palmeiras,Ramón Sosa,FW,19,PARAGUAY
+Palmeiras,Bruno Bertinato,GK,21,BRAZIL
+Palmeiras,Joaquín Piquerez,DF,22,URUGUAY
+Palmeiras,Murilo,DF,26,BRAZIL
+Palmeiras,Lucas Evangelista,MF,30,BRAZIL
+Palmeiras,Emiliano Martínez,MF,32,URUGUAY
+Palmeiras,José Manuel López,FW,42,ARGENTINA
+Palmeiras,Luiz Benedetti,DF,43,BRAZIL
+Palmeiras,Larson,MF,48,BRAZIL
+Palmeiras,Arthur Gabriel,DF,56,BRAZIL
+Red Bull Bragantino,Cleiton,GK,1,Brazil
+Red Bull Bragantino,Guzmán Rodríguez,DF,2,Uruguay
+Red Bull Bragantino,Eduardo Santos,DF,3,Brazil
+Red Bull Bragantino,Alix Vinicius,DF,4,Brazil
+Red Bull Bragantino,Fabinho,MF,5,Brazil
+Red Bull Bragantino,Gabriel,MF,6,Brazil
+Red Bull Bragantino,Eric Ramires,MF,7,Brazil
+Red Bull Bragantino,Eduardo Sasha,FW,8,Brazil
+Red Bull Bragantino,Isidro Pitta,FW,9,Paraguay
+Red Bull Bragantino,Fernando,FW,11,Brazil
+Red Bull Bragantino,Vanderlan,DF,12,Brazil
+Red Bull Bragantino,Nacho Sosa,MF,15,Uruguay
+Red Bull Bragantino,Gustavo Marques,DF,16,Brazil
+Red Bull Bragantino,Vinicinho,FW,17,Brazil
+Red Bull Bragantino,Tiago Volpi,GK,18,Brazil
+Red Bull Bragantino,Bruno Gonçalves,FW,19,Brazil
+Red Bull Bragantino,Rodriguinho,MF,20,Brazil
+Red Bull Bragantino,Lucas Barbosa,FW,21,Brazil
+Red Bull Bragantino,Gustavo Neves,MF,22,Brazil
+Red Bull Bragantino,Agustín Sant'Anna,DF,23,Uruguay
+Red Bull Bragantino,Davi Gomes,FW,27,Brazil
+Red Bull Bragantino,Patrick,MF,28,Brazil
+Red Bull Bragantino,Juninho Capixaba,DF,29,Brazil
+Red Bull Bragantino,Henry Mosquera,FW,30,Colombia
+Red Bull Bragantino,José María Herrera,FW,32,Argentina
+Red Bull Bragantino,Andrés Hurtado,DF,34,Ecuador
+Red Bull Bragantino,Matheus Fernandes,MF,35,Brazil
+Red Bull Bragantino,Fabrício,GK,37,Brazil
+Red Bull Bragantino,Wallace Yan,FW,47,Brazil
+Red Bull Bragantino,Cauê Nascimento,DF,51,Brazil
+Red Bull Bragantino,Gustavo Reis,GK,56,Brazil
+Red Bull Bragantino,Marcelinho Braz,FW,57,Brazil
+Santos,Diógenes,GK,1,BRAZIL
+Santos,Vinicius Lira,DF,3,BRAZIL
+Santos,Lucas Veríssimo,DF,4,BRAZIL
+Santos,João Schmidt,MF,5,BRAZIL
+Santos,Arthur,MF,6,BRAZIL
+Santos,Everton Cebolinha,FW,7,BRAZIL
+Santos,Gabriel Bontempo,MF,8,BRAZIL
+Santos,Gabriel Barbosa,FW,9,BRAZIL
+Santos,Neymar,MF,10,BRAZIL
+Santos,Philippe Coutinho,MF,11,BRAZIL
+Santos,Luan Peres,DF,14,BRAZIL
+Santos,Willian Arão,MF,15,BRAZIL
+Santos,Thaciano,FW,16,BRAZIL
+Santos,Gustavo Caballero,FW,17,PARAGUAY
+Santos,Igor Vinícius,DF,18,BRAZIL
+Santos,Pepê Fermino,MF,20,BRAZIL
+Santos,Moisés,FW,21,BRAZIL
+Santos,Álvaro Barreal,FW,22,ARGENTINA
+Santos,Rodinei,DF,23,BRAZIL
+Santos,Gabriel Menino,DF,25,BRAZIL
+Santos,João Ananias,DF,26,BRAZIL
+Santos,Davizinho,DF,27,BRAZIL
+Santos,Christian Oliva,MF,28,URUGUAY
+Santos,Miguel Terceros,MF,30,BOLIVIA
+Santos,Gonzalo Escobar,DF,31,ARGENTINA
+Santos,Benjamín Rollheiser,MF,32,ARGENTINA
+Santos,Rony,FW,33,BRAZIL
+Santos,João Paulo,GK,34,BRAZIL
+Santos,Rafael Gonzaga,DF,38,BRAZIL
+Santos,João Alencar,DF,42,BRAZIL
+Santos,Lima,MF,45,BRAZIL
+Santos,Gustavo Henrique,MF,48,BRAZIL
+Santos,Nadson,FW,57,BRAZIL
+Santos,Rodrigo Falcão,GK,67,BRAZIL
+Santos,Gabriel Brazão,GK,77,BRAZIL
+Santos,João Pedro,GK,79,BRAZIL
+Santos,Samuel Pierri,MF,81,BRAZIL
+São Paulo,Rafael Tolói,DF,2,Italy
+São Paulo,Robert Arboleda,DF,5,Ecuador
+São Paulo,Lucas Moura,MF,7,Brazil
+São Paulo,Marcos Antônio,MF,8,Brazil
+São Paulo,Jonathan Calleri,FW,9,Argentina
+São Paulo,Luciano,FW,10,Brazil
+São Paulo,Ferreira,FW,11,Brazil
+São Paulo,Iago Borduchi,DF,12,Brazil
+São Paulo,Enzo Díaz,DF,13,Argentina
+São Paulo,Damián Bobadilla,MF,16,Paraguay
+São Paulo,André Silva,FW,17,Brazil
+São Paulo,Wendell,DF,18,Brazil
+São Paulo,Lucas Ramon,DF,19,Brazil
+São Paulo,Aurélio Buta,DF,20,Portugal
+São Paulo,Cédric Soares,DF,21,Portugal
+São Paulo,Domingos Duarte,DF,22,Portugal
+São Paulo,Rafael,GK,23,Brazil
+São Paulo,Victor Sá,FW,27,Brazil
+São Paulo,Newton,MF,28,Brazil
+São Paulo,Pablo Maia,MF,29,Brazil
+São Paulo,Carlos Coronel,GK,31,Paraguay
+São Paulo,Pedro Lima,DF,32,Brazil
+São Paulo,Tetê,FW,34,Brazil
+São Paulo,Sabino,DF,35,Brazil
+São Paulo,Artur,FW,37,Brazil
+São Paulo,João Pedro,GK,41,Brazil
+São Paulo,Gustavo Santana,FW,43,Brazil
+São Paulo,Lucca Marques,FW,45,Brazil
+São Paulo,Pedro Ferreira,MF,46,Brazil
+São Paulo,Djhordney,MF,48,Brazil
+São Paulo,Ryan Francisco,FW,49,Brazil
+São Paulo,Young,GK,50,Brazil
+São Paulo,Felipe Preis,GK,52,Brazil
+São Paulo,Isac,DF,53,Brazil
+São Paulo,Luis Osorio,DF,54,Brazil
+São Paulo,Nicolas,DF,56,Brazil
+São Paulo,Cauly,MF,80,Brazil
+São Paulo,Danielzinho,MF,94,Brazil
+Sport Recife,Marcelo Ajul,DF,3,Brazil
+Sport Recife,Marcelo Benevenuto,DF,5,Brazil
+Sport Recife,Biel,MF,6,Brazil
+Sport Recife,Patrick de Paula,MF,7,Brazil
+Sport Recife,Juan Alano,MF,8,Brazil
+Sport Recife,Pedro Perotti,FW,9,Brazil
+Sport Recife,Carlos de Pena,MF,10,Uruguay
+Sport Recife,Denis,GK,12,Brazil
+Sport Recife,Murilo Rhikman,MF,15,Brazil
+Sport Recife,Neto Pessoa,FW,19,Brazil
+Sport Recife,Diego Hernández,FW,20,Uruguay
+Sport Recife,Brenno,GK,21,Brazil
+Sport Recife,Zé Gabriel,MF,23,Brazil
+Sport Recife,Clayson,FW,25,Brazil
+Sport Recife,Thiago Couto,GK,26,Brazil
+Sport Recife,Claudinho,DF,27,Brazil
+Sport Recife,Habraão,DF,28,Brazil
+Sport Recife,Willian Oliveira,MF,29,Brazil
+Sport Recife,Chrystian Barletta,FW,30,Brazil
+Sport Recife,Marlon Douglas,FW,31,Brazil
+Sport Recife,Kayky Almeida,DF,33,Brazil
+Sport Recife,Adriano,GK,42,Brazil
+Sport Recife,Fábio Matheus,MF,47,Brazil
+Sport Recife,Adriel,MF,54,Brazil
+Sport Recife,Felipinho,DF,60,Brazil
+Sport Recife,Patrick,DF,63,Brazil
+Sport Recife,Rafinha,DF,66,Brazil
+Sport Recife,Augusto Pucci,DF,68,Brazil
+Sport Recife,Raí Lopes,DF,76,Brazil
+Sport Recife,Dudu Teodora,FW,77,Brazil
+Sport Recife,Kervin Andrade,MF,80,Venezuela
+Sport Recife,Fernando Sobral,MF,88,Brazil
+Sport Recife,Edson Lucas,DF,96,Brazil
+Vasco da Gama,Léo Jardim,GK,1,Brazil
+Vasco da Gama,Puma Rodríguez,DF,2,Uruguay
+Vasco da Gama,Tchê Tchê,MF,3,Brazil
+Vasco da Gama,Alan Saldivia,DF,4,Uruguay
+Vasco da Gama,Santiago Sosa,MF,5,Argentina
+Vasco da Gama,Lucas Piton,DF,6,Brazil
+Vasco da Gama,David,FW,7,Brazil
+Vasco da Gama,Jair,MF,8,Brazil
+Vasco da Gama,Facundo Colidio,FW,9,Argentina
+Vasco da Gama,Johan Rojas,MF,10,Colombia
+Vasco da Gama,Andrés Gómez,FW,11,Colombia
+Vasco da Gama,Daniel Fuzato,GK,13,Brazil
+Vasco da Gama,Nuno Moreira,FW,17,Portugal
+Vasco da Gama,Marino Hinestroza,FW,18,Colombia
+Vasco da Gama,Bruno Duarte,FW,19,Brazil
+Vasco da Gama,Brenner,FW,20,Brazil
+Vasco da Gama,Alan Lescano,MF,22,Argentina
+Vasco da Gama,Thiago Mendes,MF,23,Brazil
+Vasco da Gama,Adson,FW,28,Brazil
+Vasco da Gama,Paulinho,DF,29,Brazil
+Vasco da Gama,Robert Renan,DF,30,Brazil
+Vasco da Gama,Pablo,GK,37,Brazil
+Vasco da Gama,Lucas Freitas,DF,43,Brazil
+Vasco da Gama,Carlos Cuesta,DF,46,Colombia
+Vasco da Gama,Gabriel Pereira,DF,55,Brazil
+Vasco da Gama,João Vitor,DF,60,Brazil
+Vasco da Gama,Walace Falcão,DF,64,Brazil
+Vasco da Gama,Cuiabano,DF,66,Brazil
+Vasco da Gama,Claudio Spinelli,FW,77,Argentina
+Vasco da Gama,Ramon Rique,MF,83,Brazil
+Vasco da Gama,Mateus Carvalho,MF,85,Brazil
+Vasco da Gama,Cauan Barros,MF,88,Brazil
+Vasco da Gama,Paulo Henrique,DF,96,Brazil
+Vitória,Lucas Arcanjo,GK,1,Brazil
+Vitória,Emanuel Brítez,DF,2,Argentina
+Vitória,Darlan,DF,3,Brazil
+Vitória,Camutanga,DF,4,Brazil
+Vitória,Emmanuel Martínez,MF,6,Argentina
+Vitória,Marinho,FW,7,Brazil
+Vitória,Tomás Pochettino,MF,8,Argentina
+Vitória,Alex Bruno,FW,9,Brazil
+Vitória,Matheuzinho,MF,10,Brazil
+Vitória,Osvaldo,FW,11,Brazil
+Vitória,Diego Tarzia,FW,12,Argentina
+Vitória,Ramon,DF,13,Brazil
+Vitória,Walace,MF,15,Brazil
+Vitória,Rúben Ismael,MF,16,Portugal
+Vitória,Kauan Coutinho,DF,18,Brazil
+Vitória,Lucas Silva,FW,20,Brazil
+Vitória,Dudu,MF,21,Brazil
+Vitória,Fabrí,FW,23,Brazil
+Vitória,Cacá,DF,25,Brazil
+Vitória,Edenilson,DF,26,Brazil
+Vitória,Anderson Pato,FW,28,Brazil
+Vitória,Erick,FW,33,Brazil
+Vitória,Fintelman,GK,35,Brazil
+Vitória,Luan Cândido,DF,36,Brazil
+Vitória,Wendell Santos,MF,41,Brazil
+Vitória,Edu Ribeiro,DF,43,Brazil
+Vitória,Gabriel Baralhas,MF,44,Brazil
+Vitória,Nathan Mendes,DF,45,Brazil
+Vitória,Fabiano,DF,70,Brazil
+Vitória,Yuri Sena,GK,71,Brazil
+Vitória,Ignacio Laquintana,FW,77,Uruguay
+Vitória,Renato Kayzer,FW,79,Brazil
+Vitória,Jamerson,DF,83,Brazil
+Vitória,Zé Vitor,MF,88,Brazil
+Vitória,Renê,FW,91,Brazil
+Vitória,Caíque Gonçalves,MF,95,Brazil
+Vitória,Mateus Silva,DF,98,Brazil

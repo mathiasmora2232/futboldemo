@@ -15,6 +15,15 @@ const i18n = {
       'menu.exit': 'Salir',
       'menu.version': 'VERSIÓN DEMO',
       'menu.copyright': '© 2026 Global Football Manager',
+      'menu.changelog': 'Novedades',
+      'menu.continue': 'Continuar partida',
+      'menu.tagline': 'Dirige a tu club, ficha estrellas y conquista la liga. Cada decisión cuenta.',
+      'menu.clubs': 'Clubes',
+      'menu.competitions': 'Competiciones',
+      'menu.players': 'Jugadores',
+      'menu.footer': 'Demo con datos y escudos reales',
+      'menu.season': 'Temporada',
+      'menu.manager': 'Mánager',
 
       // League Selection
       'league.selectLeagues': 'Selecciona las Ligas',
@@ -96,6 +105,108 @@ const i18n = {
       'common.cancel': 'Cancelar',
       'common.close': 'Cerrar',
       'common.loading': 'Cargando...',
+
+      // Transfer Market
+      'transfer.title': 'Mercado de Fichajes',
+      'transfer.budget': 'Presupuesto',
+      'transfer.buy': 'Comprar',
+      'transfer.sell': 'Vender',
+      'transfer.value': 'Valor',
+      'transfer.sellPlayers': 'Vender Jugadores',
+      'transfer.youth': 'Cantera',
+      'transfer.youthUsed': 'Ya has generado un canterano esta temporada.',
+      'transfer.generateYouth': 'Generar Canterano',
+      'transfer.noPlayers': 'No hay jugadores disponibles en el mercado.',
+
+      // Training
+      'training.title': 'Entrenamiento',
+      'training.progress': 'Progreso',
+      'training.morale': 'Moral',
+      'training.description': 'El entrenamiento se ejecuta automáticamente cada jornada. Los jugadores jóvenes con mayor diferencia OVR-POT mejoran más rápido.',
+      'training.moraleHigh': 'Alta',
+      'training.moraleMedium': 'Media',
+      'training.moraleLow': 'Baja',
+
+      // Finances
+      'finance.title': 'Finanzas',
+      'finance.weeklySalary': 'Salario Semanal',
+      'finance.annualCost': 'Gasto Anual',
+      'finance.budget': 'Presupuesto',
+      'finance.weeklySalaries': 'Salarios Semanales',
+      'finance.salaryByPlayer': 'Salarios por Jugador',
+
+      // Common extras
+      'common.select': 'Seleccionar',
+      'common.teams': 'equipos',
+      'common.age': 'Edad',
+      'common.player': 'Jugador',
+      'common.position': 'Pos',
+      'common.overall': 'OVR',
+      'common.potential': 'POT',
+      'common.team': 'Equipo',
+      'common.saleValue': 'Valor Venta',
+      'common.form': 'Forma',
+      'common.goals': 'Goles',
+      'common.assists': 'Asist.',
+
+      // Stats
+      'stats.title': 'Estadísticas',
+      'stats.topScorers': 'Goleadores',
+      'stats.topAssists': 'Asistencias',
+      'stats.topKeepers': 'Porteros',
+      'stats.teamForm': 'Forma',
+      'stats.cleanSheets': 'Vallas Invictas',
+      'stats.yellowCards': 'Tarjetas Amarillas',
+      'stats.redCards': 'Tarjetas Rojas',
+      'stats.motm': 'MVP',
+      'stats.matchesPlayed': 'PJ',
+      'stats.noData': 'Simula jornadas para ver estadísticas.',
+
+      // Formation
+      'formation.title': 'Formación',
+      'formation.select': 'Seleccionar Formación',
+      'formation.bench': 'Suplentes',
+      'formation.depth': 'Profundidad de Plantilla',
+      'formation.strong': 'Fuerte',
+      'formation.adequate': 'Adecuado',
+      'formation.weak': 'Débil',
+
+      // Enhanced Transfer
+      'transfer.windowClosed': 'Ventana de fichajes cerrada',
+      'transfer.windowOpen': 'Ventana abierta',
+      'transfer.summer': 'Verano',
+      'transfer.winter': 'Invierno',
+      'transfer.freeAgents': 'Agentes Libres',
+      'transfer.negotiate': 'Negociar',
+      'transfer.offer': 'Ofertar',
+      'transfer.counterOffer': 'Contraoferta',
+      'transfer.offerAccepted': 'Oferta aceptada',
+      'transfer.negotiationFailed': 'Negociación fallida',
+      'transfer.insufficientBudget': 'Presupuesto insuficiente',
+      'transfer.playerNotFound': 'Jugador no encontrado',
+      'transfer.minPlayers': 'No puedes tener menos de 11 jugadores',
+      'transfer.loan': 'Préstamo',
+      'transfer.filter': 'Filtrar',
+      'transfer.search': 'Buscar jugador...',
+      'transfer.history': 'Historial',
+      'transfer.aiNews': 'Noticias de Fichajes',
+
+      // Enhanced Finance
+      'finance.sponsors': 'Sponsors',
+      'finance.acceptSponsor': 'Aceptar',
+      'finance.rejectSponsor': 'Rechazar',
+      'finance.tvRights': 'Derechos TV',
+      'finance.prizeMoney': 'Premios',
+      'finance.matchDayRevenue': 'Ingresos Taquilla',
+      'finance.stadium': 'Estadio',
+      'finance.capacity': 'Capacidad',
+      'finance.attendance': 'Asistencia',
+      'finance.financialHealth': 'Salud Financiera',
+      'finance.wageRatio': 'Ratio Salarios/Presupuesto',
+      'finance.contract': 'Contrato',
+      'finance.years': 'años',
+      'finance.revenueBreakdown': 'Desglose de Ingresos',
+      'finance.transactions': 'Transacciones Recientes',
     },
     en: {
       // Main Menu
@@ -105,6 +216,15 @@ const i18n = {
       'menu.exit': 'Exit',
       'menu.version': 'DEMO VERSION',
       'menu.copyright': '© 2026 Global Football Manager',
+      'menu.changelog': 'What\'s New',
+      'menu.continue': 'Continue game',
+      'menu.tagline': 'Run your club, sign stars and conquer the league. Every decision counts.',
+      'menu.clubs': 'Clubs',
+      'menu.competitions': 'Competitions',
+      'menu.players': 'Players',
+      'menu.footer': 'Demo with real data and crests',
+      'menu.season': 'Season',
+      'menu.manager': 'Manager',
 
       // League Selection
       'league.selectLeagues': 'Select Leagues',
@@ -186,6 +306,108 @@ const i18n = {
       'common.cancel': 'Cancel',
       'common.close': 'Close',
       'common.loading': 'Loading...',
+
+      // Transfer Market
+      'transfer.title': 'Transfer Market',
+      'transfer.budget': 'Budget',
+      'transfer.buy': 'Buy',
+      'transfer.sell': 'Sell',
+      'transfer.value': 'Value',
+      'transfer.sellPlayers': 'Sell Players',
+      'transfer.youth': 'Youth Academy',
+      'transfer.youthUsed': 'You have already generated a youth player this season.',
+      'transfer.generateYouth': 'Generate Youth Player',
+      'transfer.noPlayers': 'No players available in the market.',
+
+      // Training
+      'training.title': 'Training',
+      'training.progress': 'Progress',
+      'training.morale': 'Morale',
+      'training.description': 'Training runs automatically each gameweek. Younger players with a higher OVR-POT gap improve faster.',
+      'training.moraleHigh': 'High',
+      'training.moraleMedium': 'Medium',
+      'training.moraleLow': 'Low',
+
+      // Finances
+      'finance.title': 'Finances',
+      'finance.weeklySalary': 'Weekly Salary',
+      'finance.annualCost': 'Annual Cost',
+      'finance.budget': 'Budget',
+      'finance.weeklySalaries': 'Weekly Salaries',
+      'finance.salaryByPlayer': 'Salary by Player',
+
+      // Common extras
+      'common.select': 'Select',
+      'common.teams': 'teams',
+      'common.age': 'Age',
+      'common.player': 'Player',
+      'common.position': 'Pos',
+      'common.overall': 'OVR',
+      'common.potential': 'POT',
+      'common.team': 'Team',
+      'common.saleValue': 'Sale Value',
+      'common.form': 'Form',
+      'common.goals': 'Goals',
+      'common.assists': 'Assists',
+
+      // Stats
+      'stats.title': 'Statistics',
+      'stats.topScorers': 'Top Scorers',
+      'stats.topAssists': 'Top Assists',
+      'stats.topKeepers': 'Top Keepers',
+      'stats.teamForm': 'Form',
+      'stats.cleanSheets': 'Clean Sheets',
+      'stats.yellowCards': 'Yellow Cards',
+      'stats.redCards': 'Red Cards',
+      'stats.motm': 'MVP',
+      'stats.matchesPlayed': 'MP',
+      'stats.noData': 'Simulate gameweeks to see statistics.',
+
+      // Formation
+      'formation.title': 'Formation',
+      'formation.select': 'Select Formation',
+      'formation.bench': 'Bench',
+      'formation.depth': 'Squad Depth',
+      'formation.strong': 'Strong',
+      'formation.adequate': 'Adequate',
+      'formation.weak': 'Weak',
+
+      // Enhanced Transfer
+      'transfer.windowClosed': 'Transfer window closed',
+      'transfer.windowOpen': 'Window open',
+      'transfer.summer': 'Summer',
+      'transfer.winter': 'Winter',
+      'transfer.freeAgents': 'Free Agents',
+      'transfer.negotiate': 'Negotiate',
+      'transfer.offer': 'Offer',
+      'transfer.counterOffer': 'Counter Offer',
+      'transfer.offerAccepted': 'Offer accepted',
+      'transfer.negotiationFailed': 'Negotiation failed',
+      'transfer.insufficientBudget': 'Insufficient budget',
+      'transfer.playerNotFound': 'Player not found',
+      'transfer.minPlayers': 'Cannot have fewer than 11 players',
+      'transfer.loan': 'Loan',
+      'transfer.filter': 'Filter',
+      'transfer.search': 'Search player...',
+      'transfer.history': 'History',
+      'transfer.aiNews': 'Transfer News',
+
+      // Enhanced Finance
+      'finance.sponsors': 'Sponsors',
+      'finance.acceptSponsor': 'Accept',
+      'finance.rejectSponsor': 'Reject',
+      'finance.tvRights': 'TV Rights',
+      'finance.prizeMoney': 'Prize Money',
+      'finance.matchDayRevenue': 'Match Day Revenue',
+      'finance.stadium': 'Stadium',
+      'finance.capacity': 'Capacity',
+      'finance.attendance': 'Attendance',
+      'finance.financialHealth': 'Financial Health',
+      'finance.wageRatio': 'Wage/Budget Ratio',
+      'finance.contract': 'Contract',
+      'finance.years': 'years',
+      'finance.revenueBreakdown': 'Revenue Breakdown',
+      'finance.transactions': 'Recent Transactions',
     }
   },
 
@@ -194,14 +416,7 @@ const i18n = {
    */
   t(key) {
     const lang = this.currentLanguage;
-    const keys = key.split('.');
-    let value = this.translations[lang];
-    
-    for (let k of keys) {
-      value = value?.[k];
-    }
-    
-    return value || `[${key}]`;
+    return this.translations[lang]?.[key] || `[${key}]`;
   },
 
   /**

@@ -42,3 +42,10 @@ Thumbs.db
 
 # LocalStorage exports (debugging)
 *.ls-backup
+
+# Python
+__pycache__/
+*.pyc
+
+# Documentos personales
+PROYECTO EMPRENDIMIENTO Y PLAN DE NEGOCIO.docx.pdf

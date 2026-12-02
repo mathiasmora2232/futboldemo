@@ -4,34 +4,10 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  // Esperar a que UIController esté inicializado
-  setTimeout(() => {
-    if (typeof uiController === 'undefined') return;
-
-    // ========================================
-    // IDIOMA
-    // ========================================
-    const btnLangEs = document.getElementById('btn-lang-es');
-    const btnLangEn = document.getElementById('btn-lang-en');
-
-    if (btnLangEs) {
-      btnLangEs.classList.add('active');
-      btnLangEs.addEventListener('click', () => {
-        i18n.setLanguage('es');
-        updateLanguageButtons();
-        updateAllUITexts();
-        uiController.showNotification('✓ Idioma: Español', 2000);
-      });
-    }
-
-    if (btnLangEn) {
-      btnLangEn.addEventListener('click', () => {
-        i18n.setLanguage('en');
-        updateLanguageButtons();
-        updateAllUITexts();
-        uiController.showNotification('✓ Language: English', 2000);
-      });
-    }
+  // Wait for uiController to be initialized via a polling check
+  const waitForUI = setInterval(() => {
+    if (typeof uiController === 'undefined' || !uiController) return;
+    clearInterval(waitForUI);
 
     // ========================================
     // LOGOS
@@ -69,7 +45,9 @@ document.addEventListener('DOMContentLoaded', () => {
       difficultySelect.value = savedDifficulty;
     }
 
-  }, 500);
+    // Sync language button state
+    updateLanguageButtons();
+  }, 100);
 });
 
 /**
@@ -89,63 +67,33 @@ function updateLanguageButtons() {
 }
 
 /**
- * Actualiza todos los textos de UI
+ * Traduce los textos de la pantalla de inicio sin tocar la estructura de los botones
  */
-function updateAllUITexts() {
-  // Botones del menú
-  const btnNewGame = document.getElementById('btn-new-game');
-  if (btnNewGame) btnNewGame.innerHTML = `<span>${i18n.t('menu.newGame')}</span>`;
-
-  const btnLoadGame = document.getElementById('btn-load-game');
-  if (btnLoadGame) btnLoadGame.innerHTML = `<span>${i18n.t('menu.loadGame')}</span>`;
-
-  const btnSettings = document.getElementById('btn-settings');
-  if (btnSettings) btnSettings.innerHTML = `<span>${i18n.t('menu.settings')}</span>`;
-
-  const btnExit = document.getElementById('btn-exit');
-  if (btnExit) btnExit.innerHTML = `<span>${i18n.t('menu.exit')}</span>`;
-
-  // Selección de ligas
-  const leagueTitle = document.getElementById('league-title');
-  if (leagueTitle) leagueTitle.textContent = i18n.t('league.selectLeagues');
-
-  const leagueSubtitle = document.getElementById('league-subtitle');
-  if (leagueSubtitle) leagueSubtitle.textContent = i18n.t('league.chooseCompetencies');
-
-  const btnConfirmLeagues = document.getElementById('btn-confirm-leagues');
-  if (btnConfirmLeagues) btnConfirmLeagues.innerHTML = `<span>${i18n.t('league.confirm')}</span>`;
-
-  // Tabla de posiciones (encabezados)
-  updateTableHeaders();
-
-  console.log(`✅ UI actualizado a ${i18n.getLanguage().toUpperCase()}`);
+function updateMainMenuTexts() {
+  const setText = (selector, key) => {
+    const el = document.querySelector(selector);
+    if (el) el.textContent = i18n.t(key);
+  };
+  setText('#btn-new-game .mm-label', 'menu.newGame');
+  setText('#btn-load-game .mm-label', 'menu.loadGame');
+  setText('#btn-settings .mm-label', 'menu.settings');
+  setText('#btn-changelog .mm-label', 'menu.changelog');
+  setText('#mm-continue-label', 'menu.continue');
+  setText('#mm-tagline', 'menu.tagline');
+  setText('#mm-footer-text', 'menu.footer');
+  setText('[data-i18n-stat="clubs"]', 'menu.clubs');
+  setText('[data-i18n-stat="comps"]', 'menu.competitions');
+  setText('[data-i18n-stat="players"]', 'menu.players');
+  const season = document.getElementById('mm-season');
+  if (season) season.textContent = `${i18n.t('menu.season')} 2025/26`;
 }
 
 /**
- * Actualiza encabezados de tablas
+ * Actualiza todos los textos de UI (called from language change)
  */
-function updateTableHeaders() {
-  const tables = document.querySelectorAll('.standings-table');
-  tables.forEach(table => {
-    const ths = table.querySelectorAll('thead th');
-    if (ths.length >= 10) {
-      ths[0].textContent = i18n.t('standings.position');
-      ths[1].textContent = i18n.t('standings.team');
-      ths[2].textContent = i18n.t('standings.played');
-      ths[3].textContent = i18n.t('standings.won');
-      ths[4].textContent = i18n.t('standings.drawn');
-      ths[5].textContent = i18n.t('standings.lost');
-      ths[6].textContent = i18n.t('standings.goalsFor');
-      ths[7].textContent = i18n.t('standings.goalsAgainst');
-      ths[8].textContent = i18n.t('standings.goalDifference');
-      ths[9].textContent = i18n.t('standings.points');
-    }
-  });
-}
+function updateAllUITexts() {
+  // Menú principal
+  updateMainMenuTexts();
 
-// Inicializar con el idioma actual
-document.addEventListener('DOMContentLoaded', () => {
-  setTimeout(() => {
-    updateLanguageButtons();
-  }, 100);
-});
+  console.log(`✅ UI actualizado a ${i18n.getLanguage().toUpperCase()}`);
+}

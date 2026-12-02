@@ -20,12 +20,23 @@
     "url": "https://github.com/yourusername/global-football-manager"
   },
   "scripts": {
-    "start": "python -m http.server 8000",
-    "dev": "python -m http.server 8000 --directory ."
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test tests/",
+    "db:setup": "node tools/db_setup.js",
+    "db:seed": "node --env-file-if-exists=.env tools/db_seed.js",
+    "start:3000": "node server.js --port 3000",
+    "start:8000": "node server.js --port 8000",
+    "dev": "node --env-file-if-exists=.env server.js --port 3000",
+    "dev:legacy": "python -m http.server 8000",
+    "install-deps": "npm install express csv-parse"
   },
   "engines": {
     "node": ">=14.0.0"
   },
-  "devDependencies": {},
-  "dependencies": {}
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "express": "^4.22.1",
+    "openai": "^7.52.0",
+    "pg": "^8.23.1"
+  }
 }

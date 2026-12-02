@@ -5,7 +5,8 @@
       "Bash(tail:*)",
       "Bash(ls:*)",
       "Bash(head:*)",
-      "Bash(node:*)"
+      "Bash(node:*)",
+      "Bash(cd:*)"
     ]
   }
 }

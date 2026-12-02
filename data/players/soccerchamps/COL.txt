@@ -1,0 +1,865 @@
+Cali Rojo | Club ID: 570 | Stadium ID: 570
+371231     br Flag     GK     Diogo Vieira
+569268     co Flag     LB     Óscar García
+492999     co Flag     CB     Edwin Suárez
+1130046     co Flag     RB     Edward Guerra
+485731     co Flag     CB     Jesús Mesa
+498687     co Flag     AM     Ariel Romero
+1175703     co Flag     DM     Óscar Osorio
+909360     co Flag     RW     Reinaldo Mendoza
+260385     co Flag     AM     L. Martínez
+856184     co Flag     CF     Brayan Garzón
+653779     ec Flag     CF     Dennis Espinoza
+623623     co Flag     GK     Mateo Becerra
+1371667     co Flag     LW     Ramiro Montenegro
+1369134     co Flag     AM     Rafael Sandoval
+655335     co Flag     DM     Junior Palacio
+643750     co Flag     CB     Esteban Molina
+572817     co Flag     LB     Jairo Salazar
+422865     co Flag     RB     Gabriel Pacheco
+409424     ve Flag     LW     Edwin Aranda
+308560     ve Flag     RW     Henry Mollega
+283399     co Flag     CB     Juan Meneses
+227404     co Flag     RW     Juan Manuel Solano
+73782     co Flag     CF     Walter Valencia
+Caribeños Jr | Club ID: 573 | Stadium ID: 573
+465682     uy Flag     GK     Miguel González
+388287     co Flag     LB     Santiago Montenegro
+783526     co Flag     CB     Robinson Vargas
+602036     co Flag     RB     José Prieto
+572076     co Flag     CB     Sebastián Rodríguez
+587296     co Flag     RW     Esteban Murcia
+417780     co Flag     DM     José Durán
+1166097     co Flag     RW     Milton Betancur
+610651     co Flag     DM     Steven Carvajal
+119228     co Flag     CF     Lucho Angarita
+585420     co Flag     LW     Nelson Cardona
+254122     co Flag     GK     Wilmer Palacios
+746582     co Flag     RW     Mauricio Arenas
+1026053     co Flag     AM     Santiago Fajardo
+543467     co Flag     LW     David Arango
+650832     co Flag     CB     William Cruz
+491546     co Flag     AM     Sebastián Ramírez
+480422     py Flag     CF     Miguel Denis
+337921     ar Flag     CF     Ale Mansilla
+255944     co Flag     DM     Jaider Cadena
+211391     co Flag     DM     Alejandro Martínez
+165361     co Flag     RW     Norberto Ortiz
+77066     co Flag     CF     Nelson Roa
+Medellín Verde | Club ID: 574 | Stadium ID: 574
+119634     ar Flag     GK     Jorge Díaz
+115183     ar Flag     LB     Willy Pérez
+459467     co Flag     DM     Víctor Salazar
+552474     co Flag     RB     Jhonatan Mendoza
+137840     co Flag     CB     Jairo García
+474590     co Flag     LW     Carlos Fonseca
+214538     co Flag     DM     Mauricio Zambrano
+345654     co Flag     LW     Yeison Fernández
+1439518     co Flag     AM     Ernesto Acevedo
+338962     co Flag     CF     Omar López
+119342     co Flag     AM     Luis Figueroa
+910331     co Flag     GK     Santiago Morales
+1411391     co Flag     CB     Ángel Cano
+1320139     co Flag     DM     Javier Franco
+989926     co Flag     LW     Jhonatan Arteaga
+938123     co Flag     RW     Jhon Vera
+668513     ar Flag     AM     Carlos Navarro
+659693     co Flag     AM     Juan David Mosquera
+651477     co Flag     CB     Julián Narváez
+638216     co Flag     LB     Víctor Ocampo
+392763     co Flag     RW     Héctor Vargas
+262999     co Flag     CF     Héctor Martínez
+88103     co Flag     AM     Julián Ramos
+Bogotá Elite | Club ID: 577 | Stadium ID: 577
+223888     ec Flag     GK     Romel Romero
+982123     co Flag     LB     David Salazar
+626693     co Flag     CB     Alberto Duque
+1324746     co Flag     RB     José Zapata
+212697     co Flag     CB     Esteban Escobar
+630924     co Flag     AM     Edilberto Pérez
+73345     co Flag     LB     Leonardo Gómez
+74071     co Flag     AM     Freddy Martínez
+226327     cl Flag     DM     Diego Urrutia
+414746     co Flag     CF     Juan Flórez
+266906     ar Flag     CF     Néstor Juárez
+332056     co Flag     GK     Juan Pablo González
+1153962     co Flag     AM     Santiago Torres
+978950     co Flag     RB     Rafael Mendoza
+867466     co Flag     RW     Brayan Urrego
+657092     co Flag     LW     Alfredo Jiménez
+650833     co Flag     LW     Jhonny Mesa
+583812     co Flag     LW     Jesús Henao
+393964     co Flag     DM     Eider Carvajal
+262514     co Flag     CB     Santiago Bonilla
+212699     co Flag     CB     Leonardo Ortiz
+91970     co Flag     AM     Armando Santana
+55666     co Flag     AM     Omar Córdoba
+Deportivo Ibagué | Club ID: 580 | Stadium ID: 580
+202959     br Flag     GK     Bruno Gomes
+746579     co Flag     LB     Norbey Mejía
+1034026     co Flag     CB     Fredy Blanco
+365756     co Flag     RB     Víctor Pinto
+570531     co Flag     CB     José Gallego
+572077     co Flag     LW     Albeiro Ruiz
+345656     co Flag     DM     Alfonso Ramírez
+1098970     co Flag     LW     Vicente Mora
+580422     co Flag     DM     Miguel Gil
+421011     co Flag     CF     Juan Benavides
+569222     co Flag     CF     Cristian Caicedo
+465647     mx Flag     GK     José Salinas
+1128818     co Flag     LB     Manuel Correa
+911946     co Flag     CF     Dairo Díaz
+1009164     co Flag     CB     Carlos Montes
+746584     co Flag     DM     Gabriel Lara
+742516     co Flag     CB     Juan Carlos Quintero
+656344     co Flag     DM     Edwar Fuentes
+648483     co Flag     AM     Camilo Ortiz
+638623     co Flag     RB     Carlos Hernández
+570165     co Flag     CF     Giovanny Jiménez
+384581     co Flag     LW     José Cruz
+358165     ve Flag     CB     Edwin Rodríguez
+Santa Capital | Club ID: 586 | Stadium ID: 586
+100379     co Flag     GK     Ferney Álvarez
+131099     co Flag     LB     Hernán González
+626675     co Flag     CB     Daniel Rivera
+211389     co Flag     RB     Santiago Toro
+105845     ar Flag     CB     Walter Pérez
+285810     co Flag     LW     Gabriel Vargas
+93142     co Flag     DM     Carlo Becerra
+1031798     co Flag     DM     Juan Pablo Rodríguez
+439629     ar Flag     CF     Gonzalo Córdoba
+37934     co Flag     CF     D. Fonseca
+263027     co Flag     AM     Santiago Quintero
+653158     co Flag     GK     Orlando Puentes
+977739     co Flag     RB     Richard García
+1045952     co Flag     DM     Juan Gómez
+929438     uy Flag     CF     Santiago Bentancor
+651567     co Flag     CB     Emmanuel Escobar
+638217     co Flag     DM     Sergio Martínez
+638188     co Flag     DM     Freddy Ospina
+498266     co Flag     RB     Federico Arboleda
+441422     ar Flag     LW     Fernando Delgado
+361433     co Flag     RW     Edilson Guerrero
+339758     co Flag     CB     Wilson Orozco
+331056     co Flag     LB     Miguel Ortiz
+Medellín Rojo | Club ID: 585 | Stadium ID: 585
+131098     uy Flag     GK     Martín Mello
+156561     co Flag     LB     Jhon Jairo Ramírez
+984904     co Flag     CB     Andrés Guerrero
+617910     co Flag     RB     Carlos Méndez
+182122     co Flag     DM     Jaime Ortiz
+1119752     co Flag     RW     Andrés Suárez
+1406511     co Flag     DM     Jhon Cifuentes
+582982     co Flag     RB     Edinson López
+131097     co Flag     AM     Guillermo Lozano
+833893     uy Flag     CF     Daniel Coronel
+262474     co Flag     RW     Germán Arias
+253827     co Flag     GK     Eduar Solano
+1420778     co Flag     RW     Juan Pablo Orjuela
+977339     co Flag     CB     Jhonny Navarro
+960057     co Flag     RW     Julián Becerra
+906620     co Flag     CB     Kevin Montoya
+732507     ar Flag     AM     Santiago Juárez
+657050     co Flag     AM     Jeison Domínguez
+570520     co Flag     CF     Mauricio Cárdenas
+421194     uy Flag     CB     Damián Pereyra
+312731     co Flag     DM     Danilo Giraldo
+172300     co Flag     DM     Daniel Jiménez
+122582     co Flag     AM     Camilo Pérez
+Atléticos BGA | Club ID: 5213 | Stadium ID: 5213
+178118     co Flag     GK     Samuel Zapata
+932622     co Flag     LB     Antonio Chávez
+958457     co Flag     CB     Brayan Cardona
+495693     co Flag     RB     Gerardo Loaiza
+585419     co Flag     CB     José Antonio García
+208715     co Flag     LW     Alejandro Sánchez
+377389     ve Flag     DM     Raúl Velasco
+747148     co Flag     RW     Javier Marín
+421007     co Flag     AM     Dilan Sierra
+538770     ar Flag     CF     Ricardo Moreno
+358015     ar Flag     AM     Franco Navarro
+563089     uy Flag     GK     Santiago Martínez
+1248019     co Flag     AM     J. Valencia
+665402     co Flag     CF     José Arango
+656922     co Flag     DM     D. Medina
+651657     co Flag     AM     William Méndez
+572044     co Flag     CB     Rafael Franco
+565818     uy Flag     CB     Miguel Ángel Camacho
+387605     co Flag     LW     Adolfo Aguilar
+370678     co Flag     RW     José David Palacio
+339760     co Flag     RB     Fabián Ramírez
+263032     co Flag     DM     Jair Camargo
+260741     co Flag     DM     Félix Vásquez
+Golden Eagles | Club ID: 6858 | Stadium ID: 6858
+356455     co Flag     GK     William Luna
+1186148     co Flag     LB     Alfonso Gómez
+975131     co Flag     CB     Álex Alvarado
+950839     co Flag     RB     Johan Sánchez
+690737     ec Flag     CB     Galo Álvarez
+356102     co Flag     AM     Sergio Hurtado
+262931     co Flag     DM     Juan Pérez
+1102438     co Flag     RW     Edwin Camargo
+253846     co Flag     AM     Jair Medina
+932548     co Flag     CF     D. Torres
+627396     co Flag     CF     Jeison Oviedo
+685800001     co Flag     CF     Sebastián Molina
+1111247     co Flag     RW     Ramiro Galindo
+1000700     co Flag     CF     Óscar Valencia
+975132     co Flag     AM     Michael Hernández
+684544     co Flag     CB     Eduardo Moreno
+661228     py Flag     LW     Elio Castorino
+650824     co Flag     RW     Juan Pablo Prada
+649878     co Flag     CB     Jorge Eliécer Silva
+548301     ar Flag     LW     Gonzalo Bordón
+474677     co Flag     DM     Emerson Beltrán
+356360     co Flag     CB     José Luis Bustamante
+74421     co Flag     CB     Pablo Ardila
+Once Blanco | Club ID: 587 | Stadium ID: 587
+610566     co Flag     GK     Felipe Durán
+663186     co Flag     LB     Juan Carlos Restrepo
+1120655     co Flag     CB     Steven Ruiz
+650822     co Flag     RB     Daniel Sierra
+628443     co Flag     CB     L. Hernández
+1106875     co Flag     LW     Luis Carlos Linares
+522131     co Flag     DM     Hernando Rojas
+627097     co Flag     LW     Albeiro Henao
+1031525     co Flag     CF     Norberto Salas
+42457     co Flag     CF     J. Velandía
+572867     co Flag     AM     Fabián Pérez
+655842     ve Flag     GK     Edwin Mollega
+1106880     co Flag     CB     Felipe Jaramillo
+954031     co Flag     RW     Jhon Ocampo
+648309     co Flag     DM     Javier Díaz
+593356     co Flag     RW     Víctor Monroy
+580427     co Flag     RB     Emerson Suárez
+462201     co Flag     CB     Humberto Calderón
+313286     co Flag     RW     Carlos Andrés Torres
+312575     co Flag     LB     Manuel Garzón
+304892     co Flag     AM     Julio Ortiz
+260391     co Flag     AM     José Solano
+189393     co Flag     LB     Edilberto Camargo
+Pereirense | Club ID: 583 | Stadium ID: 583
+1283879     co Flag     GK     Daniel Castro
+495709     co Flag     LB     Diego Cortés
+907356     co Flag     CB     Luis Ángel Medina
+414775     am Flag     RB     Arsen Mkoyan
+421210     co Flag     CB     Eider Sánchez
+1475207     co Flag     AM     Darío Flórez
+265590     py Flag     CB     Osvaldo González
+364057     co Flag     AM     Milton Castillo
+857065     co Flag     DM     Hernando García
+211399     co Flag     RW     Víctor Vanegas
+76648     co Flag     CF     Luis Rojas
+581671     co Flag     GK     Orlando Uribe
+1230822     co Flag     LW     Gerardo Suárez
+1469126     co Flag     CF     Juan Esteban Díaz
+1223290     co Flag     AM     Pipe Morales
+1105638     ar Flag     LB     Andrés Gómez
+977367     co Flag     LW     Rafael Velandía
+1018118     co Flag     CB     Jorge Luis López
+975134     co Flag     DM     Luis Alfonso Amaya
+910647     co Flag     RB     Jeison Gutiérrez
+876889     co Flag     RW     Óscar Velasco
+599707     co Flag     AM     Nelson Arias
+337775     co Flag     RB     Ricardo Ochoa
+Ciudad Fortal | Club ID: 4304 | Stadium ID: 4304
+836282     ar Flag     GK     Marcelo Moreira
+1108160     co Flag     LB     José López
+653161     co Flag     CB     José Becerra
+977615     co Flag     RB     Carlos Padilla
+572815     co Flag     CB     Alexander Galeano
+1023915     co Flag     DM     William Quiroz
+213528     co Flag     DM     Fabio Suárez
+414774     co Flag     AM     Hernán Aguirre
+745937     co Flag     AM     Francisco Martínez
+1363192     co Flag     CF     Kevin David
+631331     mx Flag     CF     Adrián Guzmán
+978949     co Flag     GK     Carlo Sánchez
+1127943     co Flag     CF     Cristian Bermúdez
+1108681     co Flag     LW     Óscar Lara
+1056604     co Flag     CB     Tomás Agudelo
+889093     co Flag     CB     Uriel Córdoba
+859214     co Flag     CF     Jaime Trujillo
+663187     co Flag     AM     Sebastián Benavides
+660000     co Flag     LB     Mario Reyes
+591848     co Flag     RB     Daniel Alarcón
+572079     co Flag     RW     Marlon Bravo
+541568     co Flag     CF     Carlos Marín
+304866     co Flag     CF     Luis Enrique Franco
+Deportivo Verde | Club ID: 581 | Stadium ID: 581
+95172     pe Flag     GK     Miguel Ángel Ríos
+326011     co Flag     RB     Yeison Monroy
+911337     co Flag     CB     Luis Carlos Ospina
+1111697     co Flag     CB     Oswaldo Becerra
+842342     co Flag     CB     Andrés García
+1053759     co Flag     LW     Henry Gaviria
+119333     co Flag     DM     James Aguilar
+439626     ar Flag     AM     Alcides Paredes
+906791     co Flag     DM     Arley Franco
+288786     ar Flag     CF     Alberto Juárez
+649330     co Flag     CF     J. Castellanos
+892082     co Flag     GK     Fabián Benavides
+1190215     co Flag     AM     Nelson Sánchez
+908293     co Flag     LW     Sergio Herrera
+886632     co Flag     LB     Alejandro Arango
+480684     co Flag     RB     A. Montenegro
+382836     co Flag     AM     Ricardo Acosta
+356098     co Flag     LB     Wilmar Gómez
+309505     ve Flag     RW     Orlando Bottini
+253056     co Flag     CB     Antonio Ramírez
+185246     co Flag     DM     Brayan Benítez
+148713     co Flag     LW     Hernán Parra
+119235     co Flag     CF     Gabriel López
+Equi Futbol | Club ID: 576 | Stadium ID: 576
+373714     ve Flag     GK     Hermes Becerra
+524932     co Flag     LB     Rigoberto García
+868378     ar Flag     CB     Santino Gonzales
+480682     co Flag     RB     Alfonso Romero
+657784     ve Flag     CB     Gerardo Osorio
+314197     uy Flag     LW     Washington Delgado
+857953     co Flag     DM     John Acevedo
+571896     co Flag     LW     Jhon Díaz
+651480     co Flag     AM     Ronald Franco
+671959     uy Flag     CF     Nelson Píriz
+260925     co Flag     DM     Carlos Ortega
+988408     co Flag     GK     Johan Henao
+1406955     co Flag     GK     David Gómez
+1319521     co Flag     CF     Pedro Jiménez
+1260616     co Flag     CF     V. Jaramillo
+1210202     co Flag     CF     Edwin Martínez
+1243241     co Flag     RW     Gerardo Gutiérrez
+926453     co Flag     AM     Robinson Galindo
+742522     co Flag     RW     Brayan Rojas
+661243     py Flag     CF     Dario Giménez
+653667     co Flag     CB     Víctor Álvarez
+565001     ve Flag     LB     Carlos Guzmán
+385454     co Flag     LW     Diego Calderón
+Aliancia | Club ID: 4192 | Stadium ID: 4192
+130482     co Flag     GK     Manuel Pérez
+911120     co Flag     LB     Juan Carlos Prieto
+1105280     co Flag     CB     Álvaro Perea
+620730     co Flag     RB     Fernando Rodríguez
+118998     co Flag     CB     Harold Cruz
+991540     co Flag     RW     Julio César Méndez
+657053     co Flag     DM     Álex Mercado
+76924     co Flag     RW     Miguel Díaz
+652333     co Flag     AM     Eduardo Lara
+657009     co Flag     CF     Felipe Yepes
+402082     uy Flag     DM     Daniel Alonso
+120013     co Flag     GK     Carlos Romero
+1380821     co Flag     AM     José Alvarado
+977382     co Flag     LW     Manuel Herrera
+850341     co Flag     DM     Adolfo Hernández
+650795     co Flag     CB     Andrés Pineda
+632266     co Flag     LB     Jorge Iván Maldonado
+628953     co Flag     DM     Santiago Mesa
+491533     co Flag     CB     Jorge Marín
+366711     co Flag     RB     Jairo García
+362577     co Flag     LB     César Soto
+352566     co Flag     RW     Jhonatan Gil
+74440     co Flag     CF     Jorge Angulo
+Pasto Union | Club ID: 3914 | Stadium ID: 3914
+413558     co Flag     GK     Jesús Maldonado
+1415104     co Flag     LB     Juan Carlos Sánchez
+567347     co Flag     CB     Hernán Salazar
+491547     co Flag     LB     Julio César Ruiz
+136005     co Flag     CB     Armando Buitrago
+827285     sv Flag     LW     Walter Rodríguez
+585358     co Flag     DM     José Torres
+975151     co Flag     LW     Harold Navarro
+841184     ar Flag     AM     Daniel Herrera
+670061     co Flag     CF     Carlos Carvajal
+456113     co Flag     DM     Cristian Romero
+909733     co Flag     GK     Edison Roa
+1415109     co Flag     RW     Jorge Iván Garzón
+973527     co Flag     LW     David Vélez
+855547     co Flag     CB     Pablo Gallego
+474678     co Flag     RB     Juan Franco
+460349     co Flag     DM     Cristian Moreno
+414773     co Flag     CF     David Restrepo
+331757     co Flag     LW     Sergio Aristizábal
+300272     ar Flag     DM     Pepe Martín
+203138     co Flag     CB     Fabio Amaya
+139923     ar Flag     RW     Facundo Benítez
+129483     es Flag     CB     Víctor Pulido
+Caribe Unido | Club ID: 6007 | Stadium ID: 6007
+587539     co Flag     GK     Álvaro Hernández
+904795     co Flag     LB     Juan Berrio
+1406665     co Flag     CB     Jhonatan Villamil
+495728     co Flag     RB     Luis García
+1135726     ve Flag     CB     Gerardo Ramírez
+1248012     co Flag     LW     Fernando Rojas
+626689     co Flag     DM     Brayan Reyes
+1000701     co Flag     AM     Alejo Lozano
+649794     co Flag     DM     Carlos Caballero
+1258105     co Flag     CF     Jorge Durán
+474615     co Flag     AM     Stiven Arias
+463398     co Flag     GK     José Roa
+1415190     co Flag     RB     Julián Giraldo
+1406664     co Flag     AM     Daniel Sandoval
+1248017     co Flag     DM     Juan Felipe Forero
+1248014     co Flag     CB     Jairo Meneses
+1248011     co Flag     LW     Carlos Andrés Rico
+1111695     co Flag     CF     Wilmar Valencia
+1101427     ar Flag     CF     Ramón Villalba
+983539     co Flag     RB     Mauro Bohorquez
+797994     py Flag     CB     Hernán Bagnoli
+474620     co Flag     LW     Humberto Hurtado
+460350     co Flag     DM     Alfredo Escobar
+Chicó Deportivo | Club ID: 575 | Stadium ID: 575
+651655     co Flag     GK     Fernando Segura
+911027     co Flag     LB     Freddy Guzmán
+1118342     co Flag     CB     Jesús Bedoya
+189390     co Flag     CB     Felipe Márquez
+572041     co Flag     CB     Javier Castro
+1257746     co Flag     AM     Samuel Giraldo
+1074923     co Flag     DM     Sebastián Forero
+751990     co Flag     AM     Juan Esteban Sánchez
+632290     co Flag     DM     Julio Chávez
+906422     co Flag     CF     Juan Suárez
+355155     co Flag     AM     Édgar Acosta
+600616     co Flag     GK     Alejandro Ramírez
+1503648     co Flag     AM     Andrés Fernández
+1256092     co Flag     AM     Sergio Gómez
+1153961     co Flag     RB     Hernán Posada
+1004403     co Flag     RW     Jeison Arenas
+1000782     co Flag     CF     José Álvarez
+974651     co Flag     CB     Fredy Rodríguez
+748264     co Flag     LW     Alexander Pardo
+655632     co Flag     CB     Luis Antonio Meza
+638187     co Flag     LB     Miguel Torres
+491541     co Flag     RW     Andrés Felipe Pérez
+133522     co Flag     AM     Luis Alberto Correa
+Córdoba Felines | Club ID: 5045 | Stadium ID: 5045
+74475     co Flag     GK     Jaider León
+654184     co Flag     RB     Sebastián Pérez
+906756     co Flag     DM     Andrés Pulido
+1008145     co Flag     RB     Alexis Cifuentes
+188393     co Flag     CB     Eduardo Valencia
+642406     co Flag     LW     Edwin Hernández
+662460     co Flag     DM     Carlos Rincón
+683732     co Flag     RW     Jorge Berrio
+365764     co Flag     DM     Francisco Moreno
+233007     co Flag     CF     José Miguel Arrieta
+225998     ar Flag     AM     Nicolás Benítez
+985859     co Flag     GK     Félix Trujillo
+1240945     co Flag     CB     Mauricio Bernal
+976480     co Flag     RB     Luis Aguirre
+865703     co Flag     RB     Edwin Murillo
+850783     co Flag     CF     Jair Prieto
+686718     co Flag     AM     Luis Ortiz
+587550     co Flag     DM     Sebastián Arias
+422990     co Flag     RW     Reinaldo Zapata
+332558     co Flag     LB     Jorge Eliécer Obando
+325778     co Flag     RW     Juan Felipe Caicedo
+262933     co Flag     CB     Luis Vergara
+253225     co Flag     CF     Juan Carlos Díaz
+Envigado Pro | Club ID: 584 | Stadium ID: 584
+1006058     co Flag     GK     Jesús Medina
+848561     co Flag     LB     Josué Figueroa
+994391     co Flag     CB     Javier García
+1051841     co Flag     RB     John Linares
+582031     co Flag     CB     Leandro Manrique
+816777     co Flag     LW     Cristian Cabrera
+886613     co Flag     DM     Julián López
+569219     co Flag     CF     Darío Alarcón
+1150767     co Flag     AM     Juan Tovar
+1385324     co Flag     CF     Juan David Pérez
+926366     co Flag     AM     Alexander Jiménez
+480680     co Flag     GK     Yeison Daza
+1399641     co Flag     CB     Daniel Bello
+1370143     co Flag     CF     Ángel Pacheco
+1255236     co Flag     AM     Fernando Vera
+1149308     co Flag     CB     Milton Bedoya
+1149306     co Flag     RB     Edison Gómez
+1102302     co Flag     AM     Alexis Díaz
+1060279     co Flag     LW     Danilo Becerra
+892174     pa Flag     RW     Eric Aguirre
+687354     co Flag     CB     Édgar Álvarez
+253125     co Flag     LW     David Pardo
+178116     co Flag     CF     Mario Márquez
+Inter Andino | Club ID: 5046 | Stadium ID: 5046
+262915     co Flag     GK     Hernando Mendoza
+77306     co Flag     CB     J. Quintero
+1104521     co Flag     CB     Andrey Jiménez
+84109     co Flag     RB     Mauro Medina
+655424     co Flag     CB     Mauricio Carmona
+1209644     co Flag     LW     Jimmy Álvarez
+1139219     co Flag     DM     José Morales
+1102581     co Flag     CF     Nelson Gómez
+485730     co Flag     DM     Rodolfo Cruz
+1113371     co Flag     CF     David Soto
+239126     co Flag     LW     Hernán Melo
+632129     co Flag     GK     Víctor Gallego
+1408676     co Flag     CB     Alejandro López
+1190225     co Flag     RB     Frank Salazar
+1183540     co Flag     CF     Sergio Saavedra
+1021955     co Flag     DM     Edwin Nieto
+976508     co Flag     AM     C. Naranjo
+908382     co Flag     DM     D. Cárdenas
+906976     co Flag     CB     Freddy Montes
+771292     co Flag     CF     Juan Camilo Palacios
+572045     co Flag     CF     Andrés Espitia
+380700     co Flag     LW     Nicolás Toro
+131096     co Flag     LW     Luis Valencia
+Llanasport | Club ID: 6457 | Stadium ID: 6457
+652402     co Flag     GK     Nicolás González
+283624     co Flag     LB     Fredy Jaimes
+687674     co Flag     CB     Mario Delgado
+1105571     co Flag     RB     Orlando Rivera
+188491     co Flag     CB     Miguel Ángel López
+562483     co Flag     LW     Fredy Vargas
+657797     co Flag     AM     Juan Hernández
+637506     co Flag     RW     Eduardo Cardona
+1119364     co Flag     AM     Mauricio Molina
+389010     co Flag     RW     Mauro Gómez
+393696     co Flag     AM     Benjamín Rodríguez
+653437     co Flag     GK     Javier Angulo
+1383742     co Flag     CF     José Castrillón
+1033123     co Flag     DM     Alirio Aguilar
+1007783     co Flag     RW     Samuel Rincón
+908383     co Flag     CB     Orlando Espinosa
+746583     co Flag     RB     Luis León
+663055     co Flag     LW     Arnulfo Tamayo
+613173     ar Flag     DM     Franco Chávez
+571912     co Flag     LW     Mario Naranjo
+550755     co Flag     AM     John Leal
+355650     ec Flag     CB     Lenin Caicedo
+132353     co Flag     CF     Martín García
+Norteanos | Club ID: 9211 | Stadium ID: 9211
+670569     ar Flag     GK     Raúl Vallejos
+213469     co Flag     LB     Wilmar Gómez
+844744     ar Flag     CB     Santino Sotelo
+907797     co Flag     RB     Felipe Fonseca
+662459     co Flag     CB     Samuel Martínez
+871077     co Flag     AM     Dairo Mosquera
+287534     co Flag     DM     Miguel García
+653400     co Flag     AM     Robert Corredor
+860705     co Flag     CF     Julián Hernández
+647894     ar Flag     AM     Rodrigo Vera
+1157809     co Flag     CF     Andrey Orjuela
+552471     co Flag     GK     José Velásquez
+1150073     co Flag     AM     Hernando Pérez
+1146411     co Flag     RW     Álex Caicedo
+1139706     co Flag     CB     Rafael Rojas
+1118346     co Flag     DM     Rafael Guevara
+1106881     co Flag     LB     Oswaldo David
+942666     co Flag     RW     James Rodríguez
+460893     co Flag     RW     Jesús Pardo
+420180     co Flag     AM     Edilberto Montenegro
+313426     co Flag     CF     Tomás Quintero
+262951     co Flag     DM     Sergio Campos
+146215     ar Flag     CB     Leo Quiroga
+Patria FC | Club ID: 3913 | Stadium ID: 3913
+685388     co Flag     GK     Miguel Roa
+1291517     co Flag     LB     Pedro Marín
+1172486     co Flag     CB     John Reyes
+687673     co Flag     RB     Andrés Morales
+587543     co Flag     CB     Héctor Gutiérrez
+654032     co Flag     LW     Luis Parra
+1243053     co Flag     AM     Samuel González
+1112673     co Flag     RW     Yesid Moreno
+1096640     co Flag     AM     C. Sanabria
+413659     co Flag     CF     Camilo Ortega
+572075     ve Flag     AM     Edwin Wadskier
+865555     co Flag     GK     José Rojas
+1370734     co Flag     CF     Jaime Hernández
+1260610     co Flag     AM     Jair Zambrano
+1201272     co Flag     DM     Jorge Betancur
+1130917     co Flag     LB     Edilberto Castillo
+1094417     co Flag     CB     Jaime Orozco
+924978     co Flag     LW     Diego López
+915847     co Flag     CF     Rubén Darío Jaimes
+850339     co Flag     AM     Jhon Fredy Rincón
+778477     co Flag     RW     Manuel Lara
+652320     co Flag     RW     Darío García
+498267     co Flag     CF     Esteban Martínez
+Quindío Atlético | Club ID: 579 | Stadium ID: 579
+569225     co Flag     GK     Marlon Acosta
+1451066     co Flag     CB     Juan Esteban Gómez
+1371701     co Flag     CB     Juan David Vera
+498650     co Flag     RB     Ángel Cárdenas
+620113     co Flag     CB     Esneider Bolívar
+906695     co Flag     LW     Juan Carlos Zuluaga
+700206     co Flag     DM     Antonio Bermúdez
+73095     co Flag     AM     Cristhian Palacios
+977699     co Flag     CF     Danny Suárez
+1289809     co Flag     RW     Luis Moreno
+323837     co Flag     CF     Jimmy Martínez
+851928     co Flag     GK     Carlos Julio Guerra
+1374256     co Flag     CB     Álex Rincón
+1227607     co Flag     AM     Cristian Rodríguez
+1220643     co Flag     CB     Juan Acevedo
+993298     co Flag     AM     Óscar Cardona
+655253     co Flag     DM     Roger Durán
+588988     co Flag     AM     Gustavo Romero
+362093     co Flag     CB     Edison García
+337572     co Flag     LB     Edwin Ramírez
+331389     co Flag     AM     Alejandro Aldana
+262475     co Flag     CB     Walter Gutiérrez
+213399     co Flag     LW     Miguel Ospina
+Real Caribe | Club ID: 572 | Stadium ID: 572
+652401     co Flag     GK     Juan Roa
+543464     co Flag     CB     Samuel Ocampo
+638277     co Flag     CB     Fernando Delgado
+1118337     co Flag     RB     Martín González
+460897     co Flag     DM     Emanuel Giraldo
+653452     co Flag     LW     Luis Vargas
+1105567     co Flag     AM     Víctor Torres
+1258269     co Flag     RW     Jair Márquez
+652349     co Flag     AM     Alonso Hurtado
+325614     co Flag     CF     Alejandro Acosta
+460693     co Flag     AM     William Ayala
+906759     co Flag     GK     Daniel Montoya
+1157630     co Flag     LW     Ricardo Flórez
+911913     co Flag     LW     Hernán Ortega
+863709     co Flag     LW     Alfonso Lozano
+842417     co Flag     RB     Santiago García
+687360     co Flag     CB     Rafael Reyes
+653441     co Flag     LB     Julián Prieto
+652327     co Flag     RW     Jaime Hernández
+338219     co Flag     AM     Sergio Vélez
+288320     co Flag     LB     Juan Carlos Marín
+253847     co Flag     AM     Manuel Vergara
+73852     co Flag     CF     Jorge Herrera
+Sur Atlético | Club ID: 571 | Stadium ID: 571
+950815     co Flag     GK     Carlos García
+1350516     co Flag     CB     Jader Guevara
+1393817     co Flag     CB     Leonardo Sánchez
+848907     co Flag     RB     Albeiro Restrepo
+959221     co Flag     CB     Omar Méndez
+742526     co Flag     RW     Gabriel Rojas
+1106877     co Flag     DM     Ramiro Fernández
+1179937     co Flag     RW     Santiago Serna
+1231648     co Flag     AM     Manuel Hoyos
+1267448     co Flag     CF     Diego Pérez
+73693     co Flag     AM     Mauricio González
+1263664     co Flag     GK     Fernando Meneses
+1415417     co Flag     AM     Mauro Bolívar
+1278495     co Flag     AM     Juan Carlos Molina
+1241808     co Flag     CB     Camilo Pardo
+1118338     co Flag     RW     Julián Cárdenas
+1111694     co Flag     CF     Mauricio Orjuela
+982025     co Flag     RB     C. Gallego
+908984     co Flag     RW     Felipe Castillo
+858950     co Flag     AM     Fabián Díaz
+754679     ar Flag     CF     Carlos López
+571910     co Flag     LB     Rafael Ruiz
+135750     co Flag     CB     Kevin Cabrera
+Atlético Felinos | Club ID: 5391 | Stadium ID: 5391
+748802     co Flag     GK     Álex Sarmiento
+651475     co Flag     LB     Javier González
+1124822     co Flag     CB     Hugo Orjuela
+885225     co Flag     RB     Jhon Bonilla
+1033120     co Flag     CB     Miguel Posada
+1404999     co Flag     LW     Adolfo Ortiz
+1229928     co Flag     AM     Maicol López
+572217     co Flag     CF     Ever Restrepo
+1190476     co Flag     AM     Juan García
+1436767     co Flag     CF     Hernando Montoya
+1110703     co Flag     AM     Johan Torres
+1119474     co Flag     GK     Edinson Cifuentes
+1436212     co Flag     AM     Humberto Beltrán
+1427365     co Flag     CF     Alirio Pacheco
+1427362     co Flag     RW     Miguel Galeano
+1132460     co Flag     AM     Juan Fernando Pérez
+1102371     co Flag     CF     Rubén Salazar
+1101426     co Flag     CF     Andrés Serna
+1065723     co Flag     RW     Luis Miguel Moreno
+936491     co Flag     AM     Brayan Ríos
+911548     co Flag     AM     Jean Carlos Mendoza
+850337     co Flag     RW     Arley Pabón
+782957     co Flag     AM     Edinson Parra
+Cundi Royals | Club ID: 6652 | Stadium ID: 6652
+1158862     co Flag     GK     José Bejarano
+907564     co Flag     LB     Germán Salazar
+1394909     co Flag     CB     Norberto Contreras
+1350359     co Flag     RB     Santiago Ochoa
+1047549     co Flag     CB     William Calderón
+1105952     co Flag     LW     Nicolás Ramírez
+1007731     co Flag     DM     Wilson Ruiz
+1230920     co Flag     CF     Bréiner Pérez
+1507702     co Flag     AM     Carlos Reyes
+1408999     co Flag     CF     Camilo Andrés Arenas
+911081     co Flag     DM     Andrés Cardona
+1507701     co Flag     GK     Jesús Meneses
+1511471     co Flag     CF     Ariel Manrique
+1383740     co Flag     CF     Juan Herrera
+1371696     co Flag     CF     Dilan Medina
+1343090     co Flag     RB     Ricardo Vera
+1341351     co Flag     CB     J. Delgado
+1246629     co Flag     CF     Alejandro Vásquez
+1194044     co Flag     CF     Juan Rodríguez
+1124449     co Flag     CF     Sebas Murcia
+990206     co Flag     RW     Jeisson Hernández
+914851     co Flag     CF     Nicolás Gonzales
+626680     co Flag     CB     Javier Silva
+Cali Juniors | Club ID: 6455 | Stadium ID: 6455
+1105527     co Flag     GK     Alberto Jaramillo
+1127951     co Flag     LB     Edwin García
+1231646     co Flag     CB     Alexander Sánchez
+1271127     co Flag     LB     Diego Garzón
+1190227     co Flag     CB     Dilan López
+1179858     co Flag     AM     Luis Alfonso Lozano
+911087     co Flag     DM     David González
+1511124     co Flag     RW     Jhon Jairo Ramírez
+650856     co Flag     AM     Eduar Contreras
+1051340     co Flag     CF     Giovanny Perea
+650827     co Flag     AM     Alfredo Henao
+1127949     co Flag     GK     William Molina
+1511122     co Flag     CF     John Flórez
+1468702     co Flag     CF     Jairo Castellanos
+1441327     co Flag     CF     Ismael Salazar
+1364007     co Flag     RW     Andrés Romero
+1271927     co Flag     CF     Luis Morales
+1220642     co Flag     AM     Leonardo Suárez
+1179859     co Flag     CF     César Becerra
+1013096     co Flag     AM     Alejandro Cruz
+460694     co Flag     CF     Edinson Ávila
+140014     co Flag     CF     Luis Rey
+89893     co Flag     CF     Gabriel Velásquez
+O-Mars | Club ID: 6458 | Stadium ID: 6458
+1034847     co Flag     GK     Eduardo Murillo
+1166153     co Flag     LB     José Castro
+1511470     co Flag     CB     Víctor Vergara
+1240505     co Flag     RB     Ricardo Escobar
+1511451     co Flag     CB     Rafael Sánchez
+1267754     co Flag     LW     Alexander Quintero
+1258314     co Flag     DM     Mauricio Rodríguez
+1128219     co Flag     AM     Jesús Navarro
+742517     co Flag     CB     Tomás Henao
+1266615     co Flag     CF     Éder Forero
+1228905     co Flag     CF     Julián Villegas
+1154388     co Flag     GK     Elkin Díaz
+1511445     co Flag     AM     Felipe Castillo
+1511449     co Flag     CB     Fabián Velásquez
+1511443     co Flag     CB     Mauricio Galvis
+1398438     co Flag     CF     Richard Figueroa
+1371703     co Flag     CB     Francisco Flórez
+1248021     co Flag     LW     Diego Osorio
+1228904     co Flag     LW     Martín Gonzales
+1225107     co Flag     AM     David Jaramillo
+1103685     co Flag     AM     Cristian Bello
+1033146     co Flag     CF     Jefferson Contreras
+655334     co Flag     DM     Carlos Méndez
+890400017     co Flag     RW     Diego Cardenas
+Quilla Unidos | Club ID: 6454 | Stadium ID: 6454
+567016     co Flag     GK     Elkin Gutiérrez
+1451569     co Flag     LB     Guillermo Pineda
+1248015     co Flag     CB     Giovanny Pérez
+1040937     co Flag     RB     José Rincón
+1157615     co Flag     DM     Fabián Naranjo
+1110702     co Flag     AM     José Lara
+1371685     co Flag     DM     Santiago Ramírez
+1104870     co Flag     AM     Alexander Gil
+651568     co Flag     CF     Juan Sebastián Mejía
+1289966     co Flag     RW     Jorge Ruiz
+1289822     co Flag     CF     Juan David Velásquez
+716275     co Flag     GK     Víctor Forero
+1511138     co Flag     CF     Hermes Quintero
+1511142     co Flag     LB     Carlos Flórez
+1466741     co Flag     AM     Leo Rivera
+1431198     co Flag     AM     Fernando Zapata
+1427331     co Flag     AM     José Palacio
+1307687     co Flag     CF     Andrés Betancourt
+1289967     co Flag     RB     Anderson Arango
+1289824     co Flag     LB     Aldemar Murillo
+1285379     co Flag     AM     Enrique Cardona
+1121065     co Flag     AM     Brian Hurtado
+1110203     co Flag     AM     Juan Carlos Ramos
+Real Tequendama | Club ID: 6456 | Stadium ID: 6456
+929038     co Flag     GK     Santiago Romero
+671964     co Flag     LB     Alejandro Rodríguez
+1385710     co Flag     CB     Cristian Rivera
+659709     co Flag     RB     D. González
+1020366     pa Flag     CB     Roberto Samudio
+1341352     co Flag     AM     Gustavo Campo
+1166152     co Flag     DM     Juan David Obando
+650828     co Flag     DM     Javier Gutiérrez
+255977     co Flag     LW     Luis Gallego
+1116430     co Flag     RW     Esteban Vélez
+1313443     co Flag     CF     Luis Bravo
+909272     co Flag     GK     Víctor Manuel Arango
+1394899     co Flag     CB     Daniel Reyes
+1267141     co Flag     CB     Alejo López
+1371707     co Flag     CB     Wilmer Pineda
+1234394     co Flag     AM     Juan Felipe Mejía
+1232888     co Flag     RB     Jorge Rincón
+1232882     co Flag     AM     Bladimir Estrada
+1177779     co Flag     DM     Ramiro Agudelo
+1101847     co Flag     RW     Rigoberto Camacho
+570164     co Flag     AM     Jairo Linares
+489038     co Flag     CF     Carlos Pérez
+422991     co Flag     CB     César Palacios
+Real Andes | Club ID: 7080 | Stadium ID: 7080
+983588     co Flag     GK     Eduardo Jiménez
+1252633     co Flag     CB     Didier Fuentes
+1322665     co Flag     CB     Cristhian Guerra
+1163832     co Flag     RB     Julio Vargas
+1105570     co Flag     CB     José Miguel García
+1241824     co Flag     AM     Esteban Guzmán
+979317     co Flag     CB     Sebastián Pérez
+1078655     co Flag     AM     Cristhian Navarro
+907548     co Flag     CF     Alexander Blanco
+1319539     co Flag     CF     Jair Henao
+1234582     co Flag     CF     Daniel Hurtado
+1234580     co Flag     GK     José López
+1457560     co Flag     CF     Gustavo Ospina
+1299626     co Flag     CB     Maicol Pacheco
+1234584     co Flag     RW     Camilo Díaz
+1186197     co Flag     RW     Antonio Agudelo
+1157631     co Flag     CF     Carlo Camargo
+1105578     co Flag     AM     Camilo Guerrero
+1077149     co Flag     LW     Jorge Prieto
+979371     mx Flag     CF     Alfredo Becerra
+911030     co Flag     AM     Felipe Parra
+910813     co Flag     RB     Bréiner Alzate
+711141     co Flag     RW     Fernando Valencia
+Atletico del Valle | Club ID: 6453 | Stadium ID: 6453
+848639     co Flag     GK     Carlos Alberto Serna
+1248022     co Flag     LB     Leonardo González
+1420130     co Flag     CB     Luis Angulo
+1291048     co Flag     RB     Edwin Mesa
+1242230     co Flag     CB     Yeison Barrera
+1241794     co Flag     AM     Libardo Blanco
+908489     co Flag     DM     Eduar Galeano
+1240546     co Flag     AM     Darwin Rincón
+926449     co Flag     DM     Pablo Trujillo
+1180030     co Flag     CF     Yesid López
+981184     co Flag     CF     Fredy Espitia
+1240490     co Flag     GK     Henry Sánchez
+1378016     co Flag     CF     Mateo Fuentes
+1331433     co Flag     CF     Julio Ramos
+1322656     co Flag     CB     Jorge Tovar
+1299628     co Flag     CB     Freddy Gutiérrez
+1258267     co Flag     CF     Luis Eduardo Moreno
+1157632     co Flag     AM     Rafael Gómez
+977708     co Flag     LB     Germán Perea
+936481     co Flag     RB     Gabriel Rojas
+661430     co Flag     CF     René Hernández
+585350     co Flag     RW     Rubén Darío Pardo
+488552     co Flag     CB     Camilo Ortega
+Leóndores | Club ID: 5555 | Stadium ID: 5555
+1180049     co Flag     GK     Alexis Vélez
+1233163     co Flag     LB     Harold Vargas
+1398454     co Flag     CB     Henrry Córdoba
+1522007     co Flag     CB     Sebastián Cárdenas
+662450     co Flag     CB     Brandon Parra
+1163979     co Flag     LW     Manuel Arias
+1375199     co Flag     DM     Arbey Ortiz
+964146     co Flag     RW     Orlando Trujillo
+1514654     co Flag     AM     Milton Cantillo
+926378     co Flag     CF     Nicolás Márquez
+907765     co Flag     AM     Anderson Osorio
+639167     co Flag     GK     Óscar Ariza
+1409037     co Flag     CB     Gilberto Cardozo
+1429330     co Flag     AM     Pedro Jiménez
+1400061     co Flag     CB     Mario Moreno
+1398453     co Flag     CF     Álvaro Medina
+1398441     co Flag     CB     Cristian Benítez
+1290457     co Flag     CF     Wilson Martínez
+1118283     co Flag     RW     Iván Gutiérrez
+1108260     co Flag     LW     Julián Rivera
+911085     co Flag     CF     Luis Lozano
+909812     co Flag     RB     Carlos Gómez
+638190     co Flag     RB     Juan Esteban García

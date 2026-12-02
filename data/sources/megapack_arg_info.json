@@ -1,0 +1,1034 @@
+{
+"ARG3:Villa San Carlos": {
+"name": "Villa San Carlos",
+"city": "Berisso",
+"province": "Buenos Aires",
+"stadium": "Gennacio Salice",
+"founded": 1925,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Brown": {
+"name": "Brown",
+"city": "Adrogue",
+"province": "Buenos Aires",
+"stadium": "Lorenzo Arandilla",
+"founded": 1945,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:San Martin": {
+"name": "San Martin",
+"city": "Burzaco",
+"province": "Buenos Aires",
+"stadium": "Francisco Boga",
+"founded": 1936,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Arsenal": {
+"name": "Arsenal",
+"city": "Sarandi",
+"province": "Buenos Aires",
+"stadium": "Julio Humberto Grondona",
+"founded": 1957,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Dock Sud": {
+"name": "Dock Sud",
+"city": "Dock Sud",
+"province": "Buenos Aires",
+"stadium": "De los Inmigrantes",
+"founded": 1916,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Comunicaciones": {
+"name": "Comunicaciones",
+"city": "Agronomia",
+"province": "CABA",
+"stadium": "Alfredo Ramos",
+"founded": 1931,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Excursionistas": {
+"name": "Excursionistas",
+"city": "Belgrano",
+"province": "CABA",
+"stadium": "Coliseo del Bajo Belgrano",
+"founded": 1910,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Camioneros": {
+"name": "Camioneros",
+"city": "Nueve de Abril",
+"province": "Buenos Aires",
+"stadium": "Hugo Moyano",
+"founded": 2009,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Deportivo Armenio": {
+"name": "Deportivo Armenio",
+"city": "Ingeniero Maschwitz",
+"province": "Buenos Aires",
+"stadium": "Republica de Armenia",
+"founded": 1962,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Deportivo Laferrere": {
+"name": "Deportivo Laferrere",
+"city": "Gregorio de Laferrere",
+"province": "Buenos Aires",
+"stadium": "Ciudad de Laferrere",
+"founded": 1956,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Liniers": {
+"name": "Liniers",
+"city": "San Justo",
+"province": "Buenos Aires",
+"stadium": "Juan Antonio Arias",
+"founded": 1931,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Sportivo Italiano": {
+"name": "Sportivo Italiano",
+"city": "Ciudad Evita",
+"province": "Buenos Aires",
+"stadium": "Republica de Italia",
+"founded": 1955,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Talleres (Remedios de Escalada)": {
+"name": "Talleres (Remedios de Escalada)",
+"city": "Remedios de Escalada",
+"province": "Buenos Aires",
+"stadium": "Pablo Comelli",
+"founded": 1906,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Flandria": {
+"name": "Flandria",
+"city": "Jauregui",
+"province": "Buenos Aires",
+"stadium": "Carlos V",
+"founded": 1941,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Argentino (Merlo)": {
+"name": "Argentino (Merlo)",
+"city": "Merlo",
+"province": "Buenos Aires",
+"stadium": "Juan Carlos Brieva",
+"founded": 1906,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Deportivo Merlo": {
+"name": "Deportivo Merlo",
+"city": "Merlo",
+"province": "Buenos Aires",
+"stadium": "Jose Manuel Moreno",
+"founded": 1954,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Ituzaingo": {
+"name": "Ituzaingo",
+"city": "Ituzaingo",
+"province": "Buenos Aires",
+"stadium": "Carlos Alberto Sacaan",
+"founded": 1912,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Defensores Unidos": {
+"name": "Defensores Unidos",
+"city": "Zarate",
+"province": "Buenos Aires",
+"stadium": "Mario Lossino",
+"founded": 1914,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Real Pilar": {
+"name": "Real Pilar",
+"city": "Pilar",
+"province": "Buenos Aires",
+"stadium": "Carlos Barraza",
+"founded": 2017,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Villa Dalmine": {
+"name": "Villa Dalmine",
+"city": "Campana",
+"province": "Buenos Aires",
+"stadium": "El Coliseo de Mitre y Puccini",
+"founded": 1957,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:Argentino (Quilmes)": {
+"name": "Argentino (Quilmes)",
+"city": "Quilmes",
+"province": "Buenos Aires",
+"stadium": "Dr. Isidoro G. Iriarte &quot;La Barranca Quilmeña&quot;",
+"founded": 1899,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG3:UAI Urquiza": {
+"name": "UAI Urquiza",
+"city": "Villa Lynch",
+"province": "Buenos Aires",
+"stadium": "Monumental de Villa Lynch",
+"founded": 1950,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Germinal": {
+"name": "Germinal",
+"city": "Rawson",
+"province": "Chubut",
+"stadium": "El Fortin",
+"founded": 1922,
+"kits": [
+"Verde y blanca a rayas",
+"Negra y verde",
+"Violeta"
+]
+},
+"ARGF:Guillermo Brown": {
+"name": "Guillermo Brown",
+"city": "Puerto Madryn",
+"province": "Chubut",
+"stadium": "Raul Conti",
+"founded": 1945,
+"kits": [
+"Blanca con franja diagonal azul",
+"Azul",
+"Roja"
+]
+},
+"ARGF:Deportivo Rincón": {
+"name": "Deportivo Rincón",
+"city": "Rincón de los Sauces",
+"province": "Neuquén",
+"stadium": "Ciudad Deportiva",
+"founded": 2011,
+"kits": [
+"Azul y negra a rayas",
+"Blanca",
+null
+]
+},
+"ARGF:Cipolletti": {
+"name": "Cipolletti",
+"city": "Cipolletti",
+"province": "Rio Negro",
+"stadium": "La Visera de Cemento",
+"founded": 1926,
+"kits": [
+"Blanca y negra a rayas",
+"Negra",
+"Verde"
+]
+},
+"ARGF:Sol de Mayo": {
+"name": "Sol de Mayo",
+"city": "Viedma",
+"province": "Rio Negro",
+"stadium": "Estadio Albiceleste",
+"founded": 1920,
+"kits": [
+"Celeste y blanca a rayas",
+"Celeste y azul estilo Monaco",
+null
+]
+},
+"ARGF:Costa Brava": {
+"name": "Costa Brava",
+"city": "General Pico",
+"province": "La Pampa",
+"stadium": "Nuevo Pacaembu",
+"founded": 1932,
+"kits": [
+"Roja y blanca a rayas",
+"Gris",
+null
+]
+},
+"ARGF:Fundacion Amigos por el Deporte": {
+"name": "Fundacion Amigos por el Deporte",
+"city": "Russell",
+"province": "Mendoza",
+"stadium": "FADEP",
+"founded": 2012,
+"kits": [
+"Roja y negra a rayas",
+"Blanca",
+null
+]
+},
+"ARGF:Huracan (Las Heras)": {
+"name": "Huracan (Las Heras)",
+"city": "Las Heras",
+"province": "Mendoza",
+"stadium": "General San Martin",
+"founded": 1929,
+"kits": [
+"Blanca con franja horizontal roja",
+"Roja",
+"Negra"
+]
+},
+"ARGF:San Martin (San Martin)": {
+"name": "San Martin (San Martin)",
+"city": "San Martin",
+"province": "Mendoza",
+"stadium": "Libertador General San Martin",
+"founded": 1927,
+"kits": [
+"Roja y blanca a rayas",
+"Blanca",
+null
+]
+},
+"ARGF:Juventud Unida Universitario": {
+"name": "Juventud Unida Universitario",
+"city": "San Luis",
+"province": "San Luis",
+"stadium": "Mario Sebastian Diez",
+"founded": 1976,
+"kits": [
+"Azul y amarilla a rayas",
+"Amarilla y blanca a rayas",
+null
+]
+},
+"ARGF:Tucuman Central": {
+"name": "Tucuman Central",
+"city": "San Miguel de Tucuman",
+"province": "Tucuman",
+"stadium": "Tucuman Central",
+"founded": 1921,
+"kits": [
+"Roja",
+"Azul",
+null
+]
+},
+"ARGF:Juventud Antoniana": {
+"name": "Juventud Antoniana",
+"city": "Salta",
+"province": "Salta",
+"stadium": "Fray Honorato Pistoia",
+"founded": 1916,
+"kits": [
+"Blanca",
+"Azul",
+null
+]
+},
+"ARGF:Sarmiento (La Banda)": {
+"name": "Sarmiento (La Banda)",
+"city": "La Banda",
+"province": "Santiago del Estero",
+"stadium": "Ciudad de La Banda",
+"founded": 1909,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Defensores": {
+"name": "Defensores",
+"city": "Puerto Vilelas",
+"province": "Chaco",
+"stadium": "Defensores // Estadio Centenario",
+"founded": 1952,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Sarmiento (Resistencia)": {
+"name": "Sarmiento (Resistencia)",
+"city": "Resistencia",
+"province": "Chaco",
+"stadium": "Estadio Centenario",
+"founded": 1910,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:San Martin (Formosa)": {
+"name": "San Martin (Formosa)",
+"city": "Formosa",
+"province": "Formosa",
+"stadium": "Estadio 17 de Octubre",
+"founded": 1941,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Sol de America": {
+"name": "Sol de America",
+"city": "Formosa",
+"province": "Formosa",
+"stadium": "Sol de America",
+"founded": 1947,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Bartolome Mitre": {
+"name": "Bartolome Mitre",
+"city": "Posadas",
+"province": "Misiones",
+"stadium": "Ernesto &quot;Tito&quot; Cucchiaroni",
+"founded": 1926,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Boca Unidos": {
+"name": "Boca Unidos",
+"city": "Corrientes",
+"province": "Corrientes",
+"stadium": "Leoncio Benitez",
+"founded": 1927,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Gimnasia (Concepcion del Uruguay)": {
+"name": "Gimnasia (Concepcion del Uruguay)",
+"city": "Concepcion del Uruguay",
+"province": "Entre Rios",
+"stadium": "Manuel y Ramon Nuñez",
+"founded": 1917,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Argentino": {
+"name": "Argentino",
+"city": "Monte Maiz",
+"province": "Cordoba",
+"stadium": "Modesto Morrone",
+"founded": 1925,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Atenas": {
+"name": "Atenas",
+"city": "Rio Cuarto",
+"province": "Cordoba",
+"stadium": "9 de Julio (Atenas)",
+"founded": 1916,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Sportivo Belgrano": {
+"name": "Sportivo Belgrano",
+"city": "San Francisco",
+"province": "Cordoba",
+"stadium": "Juan Pablo Francia",
+"founded": 1914,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Sportivo": {
+"name": "Sportivo",
+"city": "Las Parejas",
+"province": "Santa Fe",
+"stadium": "La Perrera",
+"founded": 1922,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Club 9 de Julio": {
+"name": "Club 9 de Julio",
+"city": "Rafaela",
+"province": "Santa Fe",
+"stadium": "German Soltermann",
+"founded": 1904,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Olimpo": {
+"name": "Olimpo",
+"city": "Bahia Blanca",
+"province": "Buenos Aires",
+"stadium": "Roberto Natalio Carminatti",
+"founded": 1910,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Villa Mitre": {
+"name": "Villa Mitre",
+"city": "Bahia Blanca",
+"province": "Buenos Aires",
+"stadium": "El Fortin",
+"founded": 1924,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Gimnasia (Chivilcoy)": {
+"name": "Gimnasia (Chivilcoy)",
+"city": "Chivilcoy",
+"province": "Buenos Aires",
+"stadium": "Jose Maria Paz",
+"founded": 1916,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Independiente (Chivilcoy)": {
+"name": "Independiente (Chivilcoy)",
+"city": "Chivilcoy",
+"province": "Buenos Aires",
+"stadium": "Raul Orlando Lungarzo",
+"founded": 1930,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Atletico Escobar": {
+"name": "Atletico Escobar",
+"city": "Escobar",
+"province": "Buenos Aires",
+"stadium": "Republica de Armenia",
+"founded": 2013,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:El Linqueño": {
+"name": "El Linqueño",
+"city": "Lincoln",
+"province": "Buenos Aires",
+"stadium": "Leonardo Costa",
+"founded": 1915,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Alvarado": {
+"name": "Alvarado",
+"city": "Mar del Plata",
+"province": "Buenos Aires",
+"stadium": "Jose Maria Minella",
+"founded": 1928,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Circulo Deportivo": {
+"name": "Circulo Deportivo",
+"city": "Comandante Nicanor Otamendi",
+"province": "Buenos Aires",
+"stadium": "Guillermo Trama",
+"founded": 1921,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Kimberley": {
+"name": "Kimberley",
+"city": "Mar del Plata",
+"province": "Buenos Aires",
+"stadium": "Jose Alberto Valle",
+"founded": 1921,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Douglas Haig": {
+"name": "Douglas Haig",
+"city": "Pergamino",
+"province": "Buenos Aires",
+"stadium": "Miguel Morales",
+"founded": 1918,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Defensores de Belgrano": {
+"name": "Defensores de Belgrano",
+"city": "Villa Ramallo",
+"province": "Buenos Aires",
+"stadium": "Salomon Boesledin",
+"founded": 1946,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARGF:Santamarina": {
+"name": "Santamarina",
+"city": "Tandil",
+"province": "Buenos Aires",
+"stadium": "Municipal General San Martin",
+"founded": 1913,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Argentino de Rosario": {
+"name": "Argentino de Rosario",
+"city": "Rosario",
+"province": "Santa Fe",
+"stadium": "Jose Martin Olaeta",
+"founded": 1912,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Central Cordoba (Rosario)": {
+"name": "Central Cordoba (Rosario)",
+"city": "Rosario",
+"province": "Santa Fe",
+"stadium": "Gabino Sosa",
+"founded": 1906,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Leones": {
+"name": "Leones",
+"city": "Rosario",
+"province": "Santa Fe",
+"stadium": "Antonio di Giacomo",
+"founded": 2015,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Estrella del Sur": {
+"name": "Estrella del Sur",
+"city": "Alejandro Korn",
+"province": "Buenos Aires",
+"stadium": "Chiqui Tapia",
+"founded": 2006,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Cambaceres": {
+"name": "Cambaceres",
+"city": "Ensenada",
+"province": "Buenos Aires",
+"stadium": "Doce de Octubre",
+"founded": 1921,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Mercedes": {
+"name": "Mercedes",
+"city": "Mercedes",
+"province": "Buenos Aires",
+"stadium": "Estadio de la Liga Mercedina",
+"founded": 1875,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Claypole": {
+"name": "Claypole",
+"city": "Claypole",
+"province": "Buenos Aires",
+"stadium": "Rodolfo Vicente Capocasa",
+"founded": 1923,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Deportivo Español": {
+"name": "Deportivo Español",
+"city": "Parque Avellaneda",
+"province": "CABA",
+"stadium": "Nueva España",
+"founded": 1956,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Lamadrid": {
+"name": "Lamadrid",
+"city": "Devoto",
+"province": "CABA",
+"stadium": "Enrique Sexto",
+"founded": 1950,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Sacachispas": {
+"name": "Sacachispas",
+"city": "Villa Soldati",
+"province": "CABA",
+"stadium": "Beto Larrosa",
+"founded": 1948,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Sportivo": {
+"name": "Sportivo",
+"city": "Barracas",
+"province": "CABA",
+"stadium": "Guillermo Laza",
+"founded": 1913,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Cañuelas": {
+"name": "Cañuelas",
+"city": "Cañuelas",
+"province": "Buenos Aires",
+"stadium": "Jorge Alfredo Arin",
+"founded": 1911,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Juventud Unida": {
+"name": "Juventud Unida",
+"city": "San Miguel",
+"province": "Buenos Aires",
+"stadium": "Ciudad de San Miguel",
+"founded": 1949,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Muñiz": {
+"name": "Muñiz",
+"city": "Muñiz",
+"province": "Buenos Aires",
+"stadium": "Polidpeortivo Santa Brigida",
+"founded": 1932,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Atletico Lugano": {
+"name": "Atletico Lugano",
+"city": "Tapiales",
+"province": "Buenos Aires",
+"stadium": "Jose Maria Moraños",
+"founded": 1915,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Deportivo Paraguayo": {
+"name": "Deportivo Paraguayo",
+"city": "Gonzalez Catan",
+"province": "Buenos Aires",
+"stadium": "Los Guaranies",
+"founded": 1961,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:El Porvenir": {
+"name": "El Porvenir",
+"city": "Gerli",
+"province": "Buenos Aires",
+"stadium": "Gildo Francisco Ghersinich",
+"founded": 1915,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Victoriano Arenas": {
+"name": "Victoriano Arenas",
+"city": "Valentin Alsina",
+"province": "Buenos Aires",
+"stadium": "Saturnino Moure",
+"founded": 1928,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Atlas": {
+"name": "Atlas",
+"city": "General Rodriguez",
+"province": "Buenos Aires",
+"stadium": "Ricardo Puga",
+"founded": 1951,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Fenix": {
+"name": "Fenix",
+"city": "Marcos Paz",
+"province": "Buenos Aires",
+"stadium": "Fenix",
+"founded": 1948,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Leandro N. Alem": {
+"name": "Leandro N. Alem",
+"city": "General Rodriguez",
+"province": "Buenos Aires",
+"stadium": "Leandro N. Alem",
+"founded": 1925,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Lujan": {
+"name": "Lujan",
+"city": "Lujan",
+"province": "Buenos Aires",
+"stadium": "1º de Abril",
+"founded": 1936,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Centro Español": {
+"name": "Centro Español",
+"city": "Villa Sarmiento",
+"province": "Buenos Aires",
+"stadium": "Carlos Alberto Sacaan",
+"founded": 1934,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Puerto Nuevo": {
+"name": "Puerto Nuevo",
+"city": "Campana",
+"province": "Buenos Aires",
+"stadium": "Ruben Carlos Vallejos",
+"founded": 1939,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Berazategui": {
+"name": "Berazategui",
+"city": "Berazategui",
+"province": "Buenos Aires",
+"stadium": "Norman Lee",
+"founded": 1975,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Central Ballester": {
+"name": "Central Ballester",
+"city": "Jose Leon Suarez",
+"province": "Buenos Aires",
+"stadium": "Central Ballester",
+"founded": 1974,
+"kits": [
+null,
+null,
+null
+]
+},
+"ARG4:Justo Jose de Urquiza": {
+"name": "Justo Jose de Urquiza",
+"city": "Loma Hermosa",
+"province": "Buenos Aires",
+"stadium": "Ramon Roque Martin",
+"founded": 1936,
+"kits": [
+null,
+null,
+null
+]
+}
+}

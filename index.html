@@ -3,66 +3,146 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Global Football Manager v0.04 - Football Manager Game Demo">
+    <meta name="description" content="Global Football Manager v0.05 - Football Manager Game Demo">
     <meta name="keywords" content="football, manager, game, soccer, español, english">
-    <title>Global Football Manager v0.04</title>
+    <title>Global Football Manager v0.30</title>
     
     <!-- Estilos -->
     <link rel="stylesheet" href="assets/styles/main-v3.css">
+    <link rel="stylesheet" href="assets/styles/main-menu.css">
+    <link rel="stylesheet" href="assets/styles/career.css">
 </head>
 <body>
     <!-- ========================================
          PANTALLA 1: MENÚ PRINCIPAL
          ======================================== -->
     <div id="mainMenu" class="screen">
-        <div class="main-menu-content">
-            <h1 class="game-logo">⚽ GLOBAL<br>FOOTBALL<br>MANAGER</h1>
-            <p class="logo-subtitle">v0.04 - DEMO</p>
-            
-            <div class="menu-buttons">
-                <button class="btn" id="btn-new-game">
-                    <span>▶ Nueva Partida</span>
-                </button>
-                <button class="btn" id="btn-load-game">
-                    <span>📂 Cargar Partida</span>
-                </button>
-                <button class="btn" id="btn-settings">
-                    <span>⚙ Ajustes</span>
-                </button>
-                <button class="btn" id="btn-changelog">
-                    <span>📝 Changelog</span>
-                </button>
-                <button class="btn btn-danger" id="btn-exit">
-                    <span>🔴 Salir</span>
-                </button>
-            </div>
-
-            <div style="margin-top: 60px; font-size: 0.85rem; color: var(--text-secondary); text-align: center;">
-                <p style="margin-bottom: 10px;">✨ Demo de Football Manager con Real Team Logos & Multiidioma</p>
-                <p>© 2026 Global Football Manager - v0.04</p>
-            </div>
+        <div class="mm-bg" aria-hidden="true">
+            <div class="mm-glow mm-glow-a"></div>
+            <div class="mm-glow mm-glow-b"></div>
+            <div class="mm-grid"></div>
         </div>
+
+        <main class="mm-hero">
+            <!-- Columna izquierda: marca + acciones -->
+            <section class="mm-left">
+                <span class="mm-badge"><span class="mm-dot"></span> <span id="mm-season">Temporada 2026/27</span> · v0.30</span>
+
+                <h1 class="mm-title">
+                    <span class="mm-title-top">Global</span>
+                    <span class="mm-title-main">Football Manager</span>
+                </h1>
+                <p class="mm-tagline" id="mm-tagline">Dirige a tu club, ficha estrellas y conquista la liga. Cada decisión cuenta.</p>
+
+                <!-- Continuar última partida (se rellena desde UIController) -->
+                <button class="mm-continue" id="mm-continue" hidden>
+                    <span class="mm-continue-crest" id="mm-continue-crest"></span>
+                    <span class="mm-continue-info">
+                        <span class="mm-continue-label" id="mm-continue-label">Continuar partida</span>
+                        <strong id="mm-continue-team">-</strong>
+                        <small id="mm-continue-meta">-</small>
+                    </span>
+                    <span class="mm-continue-arrow">→</span>
+                </button>
+
+                <div class="mm-actions">
+                    <button class="mm-btn mm-btn-primary" id="btn-new-game">
+                        <span class="mm-ico">▶</span><span class="mm-label">Nueva Partida</span>
+                    </button>
+                    <div class="mm-secondary">
+                        <button class="mm-btn" id="btn-load-game">
+                            <span class="mm-ico">📂</span><span class="mm-label">Cargar Partida</span>
+                        </button>
+                        <button class="mm-btn" id="btn-settings">
+                            <span class="mm-ico">⚙️</span><span class="mm-label">Ajustes</span>
+                        </button>
+                        <button class="mm-btn" id="btn-changelog">
+                            <span class="mm-ico">📝</span><span class="mm-label">Novedades</span>
+                        </button>
+                    </div>
+                </div>
+
+                <dl class="mm-stats" id="mm-stats">
+                    <div><dt id="mm-stat-clubs">4.111</dt><dd data-i18n-stat="clubs">Clubes</dd></div>
+                    <div><dt id="mm-stat-comps">320</dt><dd data-i18n-stat="comps">Competiciones</dd></div>
+                    <div><dt id="mm-stat-players">61.193</dt><dd data-i18n-stat="players">Jugadores</dd></div>
+                </dl>
+            </section>
+
+            <!-- Columna derecha: pizarra táctica -->
+            <section class="mm-right" aria-hidden="true">
+                <div class="mm-board">
+                    <div class="mm-board-head">
+                        <span>Pizarra táctica</span>
+                        <span class="mm-formation">4-3-3</span>
+                    </div>
+                    <svg class="mm-pitch" viewBox="0 0 300 420" preserveAspectRatio="xMidYMid meet">
+                        <g class="mm-lines" fill="none">
+                            <rect x="10" y="10" width="280" height="400" rx="4"/>
+                            <line x1="10" y1="210" x2="290" y2="210"/>
+                            <circle cx="150" cy="210" r="40"/>
+                            <circle cx="150" cy="210" r="2.5" class="mm-fill"/>
+                            <rect x="75" y="10" width="150" height="62"/>
+                            <rect x="115" y="10" width="70" height="22"/>
+                            <path d="M120 72 A40 40 0 0 0 180 72"/>
+                            <rect x="75" y="348" width="150" height="62"/>
+                            <rect x="115" y="388" width="70" height="22"/>
+                            <path d="M120 348 A40 40 0 0 1 180 348"/>
+                        </g>
+                        <g class="mm-runs">
+                            <path d="M150 300 C 120 250, 90 200, 70 140"/>
+                            <path d="M228 238 C 250 190, 245 140, 230 105"/>
+                        </g>
+                        <g class="mm-players">
+                            <circle cx="150" cy="385" r="9" class="gk" style="--d:0s"/>
+                            <circle cx="55"  cy="320" r="9" style="--d:.1s"/>
+                            <circle cx="112" cy="335" r="9" style="--d:.15s"/>
+                            <circle cx="188" cy="335" r="9" style="--d:.2s"/>
+                            <circle cx="245" cy="320" r="9" style="--d:.25s"/>
+                            <circle cx="90"  cy="240" r="9" style="--d:.3s"/>
+                            <circle cx="150" cy="260" r="9" style="--d:.35s"/>
+                            <circle cx="210" cy="240" r="9" style="--d:.4s"/>
+                            <circle cx="70"  cy="140" r="9" class="fw" style="--d:.45s"/>
+                            <circle cx="150" cy="115" r="9" class="fw" style="--d:.5s"/>
+                            <circle cx="230" cy="140" r="9" class="fw" style="--d:.55s"/>
+                        </g>
+                        <circle class="mm-ball" cx="150" cy="210" r="5"/>
+                    </svg>
+                </div>
+            </section>
+        </main>
+
+        <!-- Carrusel de escudos -->
+        <div class="mm-marquee" aria-hidden="true">
+            <div class="mm-marquee-track" id="mm-marquee-track"></div>
+        </div>
+
+        <footer class="mm-footer">© 2026 Global Football Manager · <span id="mm-footer-text">Demo con datos y escudos reales</span></footer>
     </div>
 
     <!-- ========================================
          PANTALLA 2: SELECCIÓN DE LIGAS
          ======================================== -->
     <div id="leagueSelection" class="screen hidden">
-        <div class="container">
-            <div class="league-selection-content">
-                <h1 id="league-title">⚽ Selecciona las Ligas</h1>
-                <p id="league-subtitle" style="text-align: center; margin-bottom: 40px; color: var(--text-secondary); font-size: 1.1rem;">
-                    Elige qué competencias deseas jugar
-                </p>
-
-                <div class="leagues-grid-modern" id="leagues-container">
-                    <!-- Auto-generado por JavaScript -->
+        <div class="sel-wrap">
+            <div class="sel-head">
+                <div>
+                    <span class="sel-step">Paso 1 de 2</span>
+                    <h1 id="league-title">Elige tu mundo</h1>
+                    <p id="league-subtitle">Selecciona las ligas que se simularán en tu partida. Podrás dirigir cualquier club de ellas.</p>
                 </div>
-
-                <div style="text-align: center; gap: 15px; display: flex; justify-content: center; flex-wrap: wrap; margin-top: 40px;">
-                    <button class="btn btn-success" id="btn-confirm-leagues">✓ Confirmar Selección</button>
-                    <button class="btn btn-secondary" id="btn-back-to-menu">← Atrás al Menú</button>
+                <div class="sel-tools">
+                    <button class="hub-btn ghost sm" id="btn-leagues-all">Seleccionar todas</button>
+                    <button class="hub-btn ghost sm" id="btn-leagues-none">Ninguna</button>
                 </div>
+            </div>
+            <div id="leagues-container"></div>
+        </div>
+        <div class="sel-bar">
+            <span class="count" id="leagues-count">0 ligas</span>
+            <div class="actions">
+                <button class="hub-btn ghost" id="btn-back-to-menu">← Menú</button>
+                <button class="hub-btn green" id="btn-confirm-leagues" disabled>Elegir equipo →</button>
             </div>
         </div>
     </div>
@@ -71,35 +151,37 @@
          PANTALLA 3: SELECCIÓN DE EQUIPO
          ======================================== -->
     <div id="teamSelection" class="screen hidden">
-        <div class="container">
-            <div class="team-selection-content">
-                <h1>👥 Selecciona tu Equipo</h1>
-                <p style="text-align: center; margin-bottom: 40px; color: var(--text-secondary); font-size: 1.1rem;">
-                    Elige el club que dirigirás esta temporada
-                </p>
-
-                <div id="teams-container" class="teams-grid-modern"></div>
-
-                <div style="text-align: center; margin-top: 40px;">
-                    <button class="btn btn-secondary" id="btn-back-team-selection">
-                        ← Volver a Ligas
-                    </button>
+        <div class="sel-wrap">
+            <div class="sel-head">
+                <div>
+                    <span class="sel-step">Paso 2 de 2</span>
+                    <h1>Elige tu club</h1>
+                    <p>Cada club tiene presupuesto, plantilla y expectativas distintas.</p>
                 </div>
+                <button class="hub-btn ghost" id="btn-back-team-selection">← Cambiar ligas</button>
             </div>
+            <div class="team-filters" id="team-filters"></div>
+            <div id="teams-container"></div>
         </div>
     </div>
+
+    <!-- Hub del modo carrera (lo rellena src/career/hub.js) -->
+    <div id="careerHub" class="screen hidden"></div>
 
     <!-- ========================================
          PANTALLA 4: CARGAR PARTIDA
          ======================================== -->
     <div id="loadGame" class="screen hidden">
-        <div class="container">
-            <div class="load-game-content">
-                <h1>Cargar Partida</h1>
-                <p style="text-align: center; margin-bottom: 30px; color: var(--text-secondary);">
-                    Selecciona una partida guardada
-                </p>
-
+        <div class="sel-wrap">
+            <div class="sel-head">
+                <div>
+                    <span class="sel-step">Tus carreras</span>
+                    <h1>Partidas guardadas</h1>
+                    <p>Carga, renombra, duplica, exporta o vuelve a una copia anterior.</p>
+                </div>
+                <button class="hub-btn ghost" onclick="uiController.showScreen('mainMenu')">← Menú</button>
+            </div>
+            <div>
                 <div id="save-slots-container"></div>
 
                 <div style="text-align: center;">
@@ -108,81 +190,6 @@
                     </button>
                 </div>
             </div>
-        </div>
-    </div>
-
-    <!-- ========================================
-         PANTALLA 5: JUEGO PRINCIPAL
-         ======================================== -->
-    <div id="mainGame" class="screen hidden">
-        <div class="container">
-            <div class="main-game-container">
-                <div class="game-header glass-card">
-                    <div class="player-info">
-                        <label>MANAGER</label>
-                        <p id="manager-name">-</p>
-                    </div>
-                    <div class="player-info">
-                        <label>CLUB</label>
-                        <p id="team-name">-</p>
-                    </div>
-                    <div class="player-info">
-                        <label>TEMPORADA</label>
-                        <p id="gameweek-info">Jornada: 1</p>
-                    </div>
-                </div>
-
-                <div class="game-actions" style="margin-top: 30px;">
-                    <button class="btn" id="btn-view-standings">📊 Ver Tabla</button>
-                    <button class="btn" id="btn-view-team">👥 Ver Plantilla</button>
-                    <button class="btn btn-success" id="btn-simulate-gameweek">▶ Simular Jornada</button>
-                    <button class="btn btn-secondary" id="btn-return-to-menu">← Menú Principal</button>
-                </div>
-
-                <div class="glass-card" style="margin-top: 40px;">
-                    <h3 style="margin-bottom: 15px; color: var(--accent-primary);">ℹ Información de la Demo v0.04</h3>
-                    <ul style="margin-top: 15px; line-height: 2; color: var(--text-secondary);">
-                        <li>✓ Simulación realista de partidos entre todos los equipos</li>
-                        <li>✓ Tabla de posiciones en tiempo real</li>
-                        <li>✓ Logos reales de los equipos principales</li>
-                        <li>✓ Soporte multiidioma (Español e Inglés)</li>
-                        <li>✓ Guardado automático en LocalStorage</li>
-                        <li>⚠ Próximas versiones: mercado de fichajes, tácticas avanzadas, más ligas</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ========================================
-         PANTALLA 6: TABLA DE POSICIONES
-         ======================================== -->
-    <div id="standings" class="screen hidden">
-        <div class="container">
-            <div class="standings-content">
-                <h1 style="margin-bottom: 30px;">📊 Tabla de Posiciones</h1>
-                <div id="standings-content"></div>
-            </div>
-
-            <button class="btn btn-secondary" id="btn-back-from-standings" style="margin-top: 20px;">
-                ← Atrás
-            </button>
-        </div>
-    </div>
-
-    <!-- ========================================
-         PANTALLA 7: VISTA DEL EQUIPO
-         ======================================== -->
-    <div id="teamView" class="screen hidden">
-        <div class="container">
-            <div class="team-view-content">
-                <h1 style="margin-bottom: 30px;">👥 Plantilla del Equipo</h1>
-                <div id="team-players-content"></div>
-            </div>
-
-            <button class="btn btn-secondary" id="btn-back-from-team" style="margin-top: 20px;">
-                ← Atrás
-            </button>
         </div>
     </div>
 
@@ -223,7 +230,7 @@
 
                 <!-- Información -->
                 <div class="glass-card" style="margin-top: 30px; background: rgba(51, 56, 255, 0.1); border-color: rgba(51, 56, 255, 0.3);">
-                    <h3 style="margin-bottom: 15px; color: var(--accent-tertiary);">ℹ️ Acerca de v0.04</h3>
+                    <h3 style="margin-bottom: 15px; color: var(--accent-tertiary);">ℹ️ Acerca de v0.05</h3>
                     <p style="margin-bottom: 10px;">Demo de Football Manager con diseño moderno, soporte multiidioma, logos reales y traduccion completa.</p>
                     <p style="font-size: 0.9rem; color: var(--text-muted);">
                         Construido con HTML5 + CSS3 + ES6 JavaScript | Datos en JSON | LocalStorage Persistence
@@ -246,11 +253,47 @@
                 <h1>📝 Changelog</h1>
                 <div id="changelog-content" style="margin-top: 30px; max-height: 600px; overflow-y: auto;">
                     <div class="glass-card">
-                        <h3 style="margin-bottom: 15px;">v0.04 - Versión Actual</h3>
+                        <h3 style="margin-bottom: 15px;">v0.20 - Copas, vestuario y club</h3>
                         <ul style="line-height: 2; color: var(--text-secondary);">
-                            <li>✓ Actualización de versión a v0.04</li>
-                            <li>✓ Botón de Changelog agregado</li>
-                            <li>✓ Arreglo de funcionalidad de botones</li>
+                            <li>✓ Copas nacionales y supercopas, Libertadores, Sudamericana, Recopa, Champions, Europa League, Supercopa de Europa, Concacaf, Copa Intercontinental y Mundial de Clubes</li>
+                            <li>✓ Partidos interactivos: charla previa, descanso y final, cambios y tácticas en directo o modo asistente</li>
+                            <li>✓ Unos 40 eventos por partido: penaltis, VAR, autogoles, faltas, córners, contragolpes, tiempo añadido…</li>
+                            <li>✓ Personalidad y moral de los jugadores que influyen en el rendimiento</li>
+                            <li>✓ Eventos inesperados con decisiones, redes sociales y noticias del mundo</li>
+                            <li>✓ Patrocinios por espacios, socios por niveles (mensual/anual) y precios por sector</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card" style="margin-top: 20px;">
+                        <h3 style="margin-bottom: 15px;">v0.10 - Modo Carrera</h3>
+                        <ul style="line-height: 2; color: var(--text-secondary);">
+                            <li>✓ Nuevo hub de modo carrera: inicio, bandeja, plantilla, tácticas, calendario, clasificación, mercado, estadísticas, entrenamiento, finanzas y club</li>
+                            <li>✓ Motor de partidos minuto a minuto con partido en directo, crónica, estadísticas y notas</li>
+                            <li>✓ 13 ligas completas (250 clubes reales de la temporada 2025/26) con escudos</li>
+                            <li>✓ Plantillas de 24 jugadores persistentes, con evolución, lesiones, sanciones, moral y físico</li>
+                            <li>✓ Mercado con ofertas, contraofertas, agentes libres, ventas y fichajes de la IA</li>
+                            <li>✓ Directiva con objetivos, temporadas encadenadas, canteranos y retiradas</li>
+                            <li>✓ Nueva pantalla de inicio y nuevas pantallas de selección de liga y club</li>
+                        </ul>
+                    </div>
+                    <div class="glass-card" style="margin-top: 20px;">
+                        <h3 style="margin-bottom: 15px;">v0.05</h3>
+                        <ul style="line-height: 2; color: var(--text-secondary);">
+                            <li>✓ Fix: Doble inicialización de UIController eliminada</li>
+                            <li>✓ Fix: Sistema i18n arreglado (traducciones funcionan correctamente)</li>
+                            <li>✓ Fix: Goles ya no generan decimales</li>
+                            <li>✓ Fix: Tabla de posiciones funciona sin crashes</li>
+                            <li>✓ Fix: Vista de plantilla funciona correctamente</li>
+                            <li>✓ Fix: Calendario persistente (no se regenera cada jornada)</li>
+                            <li>✓ Datos: 20 equipos con plantillas reales expandidas</li>
+                            <li>✓ Datos: IDs duplicados corregidos en leagues_real.json</li>
+                            <li>✓ Datos: Nuevas ligas añadidas (Serie A, Ligue 1, Bundesliga)</li>
+                            <li>✓ Nuevo: Mercado de Fichajes (comprar/vender jugadores)</li>
+                            <li>✓ Nuevo: Sistema de Entrenamiento (mejora automática por jornada)</li>
+                            <li>✓ Nuevo: Finanzas (presupuesto, salarios semanales)</li>
+                            <li>✓ Nuevo: Sistema de Moral de jugadores</li>
+                            <li>✓ Nuevo: Canteranos (generar juveniles por temporada)</li>
+                            <li>✓ Nuevo: Modal visual de resultados de jornada</li>
+                            <li>✓ UI: Pantalla principal mejorada con resumen del equipo</li>
                         </ul>
                     </div>
                     <div class="glass-card" style="margin-top: 20px;">
@@ -281,17 +324,23 @@
     <!-- Game Modules -->
     <script src="src/modules/SaveSystem.js"></script>
     <script src="src/modules/LogoManager.js"></script>
-    <script src="src/modules/TeamGenerator.js"></script>
     <script src="src/modules/DataManager.js"></script>
-    <script src="src/modules/MatchEngine.js"></script>
-    <script src="src/modules/LeagueManager.js"></script>
+    <!-- Modo carrera -->
+    <script src="src/career/core.js"></script>
+    <script src="src/career/depth.js"></script>
+    <script src="src/career/match.js"></script>
+    <script src="src/career/cups.js"></script>
+    <script src="src/career/career.js"></script>
+    <script src="src/career/pitch2d.js"></script>
+    <script src="src/career/hub.js"></script>
+
     <script src="src/modules/UIController.js"></script>
     
     <!-- App Initialization -->
     <script>
         let uiController;
         document.addEventListener('DOMContentLoaded', () => {
-            uiController = new UIController();
+            uiController = window.uiController = new UIController();
             uiController.init();
         });
     </script>
